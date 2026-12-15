@@ -1,0 +1,469 @@
+name: Split
+
+# The one split engine for every Nebula source repository. Each source repo calls it from a
+# few lines of its own .github/workflows/split.yml (see the README, "Package splits"); the
+# publication list is that repo's dev-tools/splits.json and nothing else.
+#
+# Plain `git subtree split`, no third-party splitter: it reproduces each mirror's history
+# exactly, so publishing fast-forwards and nothing is ever force pushed. A mirror that
+# carries a commit the source lacks fails its read-only ancestry step by design.
+#
+# A package that carries symlinks (nebula/sample-data links content/ to the repository root)
+# cannot be mirrored by subtree alone: the links would point at nothing. Such a package is
+# published as a snapshot commit with the links replaced by their files, parented on the
+# mirror's main, so the mirror stays fast-forward and an unchanged tree pushes nothing.
+#
+# Tags are immutable. A tag is pushed at the mirror commit that holds this tag's split (main
+# is published first if it does not hold it yet), and a mirror tag already pointing elsewhere
+# fails the job rather than being moved.
+#
+# Auth: a token minted per job from the Nebula-Suite App (SUITE_APP_ID and SUITE_APP_KEY,
+# secrets on the CALLING repository, passed with `secrets: inherit`), scoped to that job's
+# one mirror. Callers must not set a concurrency group of their own named like the one below:
+# a caller and callee waiting on the same group deadlock.
+#
+# Concurrency: groups are per ref so no queued tag push is dropped, and a lock ref on each
+# mirror (refs/locks/split) serializes the pushes to it. See the comments at both.
+
+on:
+  workflow_call:
+    inputs:
+      dry_run:
+        description: 'Split and verify, read the mirrors, push nothing'
+        type: boolean
+        default: false
+      splits_file:
+        description: 'The publication list, relative to the calling repository root'
+        type: string
+        default: dev-tools/splits.json
+      target_owner:
+        description: 'Push to this owner instead of Nebula-Suite (scratch-repo rehearsals)'
+        type: string
+        default: ''
+      target_suffix:
+        description: 'Append to each mirror name, e.g. "-splittest" (scratch-repo rehearsals)'
+        type: string
+        default: ''
+    secrets:
+      SUITE_APP_ID:
+        required: true
+      SUITE_APP_KEY:
+        required: true
+
+concurrency:
+  # GitHub keeps ONE pending run per group and cancels the older pending one, so a tag push
+  # queued behind a running split would be dropped by the next push to the same group. Each ref
+  # therefore gets its own group (a tag is never replaced by anything but itself, and a pending
+  # main run is only replaced by a newer main run, which splits everything the older one would),
+  # and a manual dispatch never shares a group with a push. Splits of different refs then run
+  # side by side; "Lock the mirror" below is what keeps them from pushing to one mirror at once.
+  group: split-${{ github.repository }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    name: Read ${{ inputs.splits_file }}
+    runs-on: [self-hosted, nebula]
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Validate the split map and build the matrix
+        id: plan
+        env:
+          SPLITS_FILE: ${{ inputs.splits_file }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, sys
+          path = os.environ['SPLITS_FILE']
+          try:
+              entries = json.load(open(path))['splits']
+          except (OSError, ValueError, KeyError) as e:
+              sys.exit(f"::error::{path} is missing or has no 'splits' list: {e}")
+          errors, include, seen = [], [], {}
+          for i, e in enumerate(entries):
+              missing = [k for k in ('prefix', 'package', 'repo') if not e.get(k)]
+              if missing:
+                  errors.append(f"entry {i} lacks {', '.join(missing)}")
+                  continue
+              owner, _, mirror = e['repo'].partition('/')
+              if owner != 'Nebula-Suite' or not mirror:
+                  errors.append(f"{e['package']}: repo must be Nebula-Suite/<name>, not {e['repo']!r}")
+              if not os.path.isdir(e['prefix']):
+                  errors.append(f"{e['package']}: prefix {e['prefix']} does not exist")
+              for key in ('prefix', 'repo', 'package'):
+                  if (key, e[key]) in seen:
+                      errors.append(f"{key} {e[key]} is listed twice")
+                  seen[(key, e[key])] = True
+              include.append({
+                  'name': e['package'].split('/')[-1],
+                  'prefix': e['prefix'],
+                  'mirror': mirror,
+                  'publish_workflows': bool(e.get('publish_workflows')),
+              })
+          if not include and not errors:
+              errors.append('the split map lists no packages')
+          for err in errors:
+              print(f"::error::{path}: {err}")
+          if errors:
+              sys.exit(1)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write('matrix=' + json.dumps({'include': include}) + '\n')
+          print(f"{len(include)} package(s) to split")
+          PY
+
+  split:
+    name: ${{ matrix.name }}
+    needs: plan
+    # Self-hosted: the org's hosted minutes are shared and nearly spent, and this matrix is the
+    # costliest workflow in the estate. The runner is a Mac, so `git subtree` comes from its git.
+    runs-on: [self-hosted, nebula]
+    # A job may wait for the mirror lock for up to an hour before it publishes.
+    timeout-minutes: 120
+    strategy:
+      # One failed mirror must not stop the others, or a transient failure on the first hides
+      # whether the rest are healthy. Report all, then fail the run.
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # subtree split walks the entire history; a shallow clone produces a truncated
+          # split that would not fast-forward onto the mirror.
+          fetch-depth: 0
+          # A persisted GITHUB_TOKEN extraheader outranks the App token in the mirror URLs,
+          # and it sees only the calling repository, so every mirror reads as "not found".
+          persist-credentials: false
+
+      - name: Resolve target
+        id: target
+        env:
+          TARGET_OWNER: ${{ inputs.target_owner }}
+          TARGET_SUFFIX: ${{ inputs.target_suffix }}
+          MIRROR: ${{ matrix.mirror }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          owner="${TARGET_OWNER:-Nebula-Suite}"
+          {
+            echo "owner=$owner"
+            echo "name=${MIRROR}${TARGET_SUFFIX}"
+            echo "repo=$owner/${MIRROR}${TARGET_SUFFIX}"
+            if [ "$DRY_RUN" = "true" ]; then echo "push=false"; else echo "push=true"; fi
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Require git subtree
+        # A contrib command: Homebrew's git ships it, the Xcode command line tools' git does not,
+        # and the failure is "git: 'subtree' is not a git command" once per package.
+        run: |
+          set -euo pipefail
+          if ! command -v git-subtree >/dev/null 2>&1 \
+             && ! test -x "$(git --exec-path)/git-subtree"; then
+            echo "::error::git subtree is missing on this runner. Install a git that ships it: brew install git"
+            exit 1
+          fi
+
+      - name: Mint Nebula-Suite App token
+        id: suite
+        uses: actions/create-github-app-token@v2.0.6
+        with:
+          app-id: ${{ secrets.SUITE_APP_ID }}
+          private-key: ${{ secrets.SUITE_APP_KEY }}
+          owner: ${{ steps.target.outputs.owner }}
+          repositories: ${{ steps.target.outputs.name }}
+
+      - name: Split
+        id: split
+        env:
+          PREFIX: ${{ matrix.prefix }}
+        run: |
+          set -euo pipefail
+          # stdout only: subtree writes its progress counter to stderr, and reading that as
+          # the sha is how nebula-status once reported every mirror behind.
+          sha="$(git subtree split --prefix "$PREFIX" 2>/dev/null)"
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::split did not return a sha ($sha)"; exit 1; }
+          links="$(git ls-tree -r "$sha" | awk '$1 == "120000"' | wc -l | tr -d ' ')"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "links=$links" >> "$GITHUB_OUTPUT"
+          echo "Split $PREFIX -> $sha ($links symlinks)"
+
+      - name: Verify the split tree matches ${{ matrix.prefix }}
+        # What makes a dry run meaningful: the split must be exactly what sits in the source,
+        # byte for byte. A mis-specified prefix publishes a plausible-looking subset.
+        env:
+          PREFIX: ${{ matrix.prefix }}
+          SHA: ${{ steps.split.outputs.sha }}
+        run: |
+          set -euo pipefail
+          git ls-tree -r "$SHA" > "$RUNNER_TEMP/split.tree"
+          git ls-tree -r "HEAD:$PREFIX" > "$RUNNER_TEMP/source.tree"
+          if ! diff -u "$RUNNER_TEMP/source.tree" "$RUNNER_TEMP/split.tree"; then
+            echo "::error::split output differs from $PREFIX"
+            exit 1
+          fi
+          echo "ok, $(wc -l < "$RUNNER_TEMP/split.tree" | tr -d ' ') entries identical"
+
+      - name: Guard, no undeclared workflows in the published tree
+        # At a mirror's root .github/workflows WOULD run, with the mirror's own permissions.
+        # Some Pro packages ship a self-gating CI on purpose; they say so in the split map.
+        env:
+          SHA: ${{ steps.split.outputs.sha }}
+          ALLOWED: ${{ matrix.publish_workflows }}
+          REPO: ${{ steps.target.outputs.repo }}
+        run: |
+          set -euo pipefail
+          count="$(git ls-tree -r --name-only "$SHA" | grep -c '^\.github/workflows/' || true)"
+          if [ "$count" -gt 0 ] && [ "$ALLOWED" != "true" ]; then
+            echo "::error::$REPO would publish $count workflow file(s). If intended, add \"publish_workflows\": true to its split map entry."
+            exit 1
+          fi
+          echo "ok, $count workflow file(s) in the published tree"
+
+      - name: Guard, README names the source
+        # Every mirror says where to edit, through the package's own README, so the line
+        # travels with the split and no bot commit is needed.
+        env:
+          PREFIX: ${{ matrix.prefix }}
+          SOURCE: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          link="github.com/$SOURCE/tree/main/$PREFIX"
+          readme="$(git show "HEAD:$PREFIX/README.md" 2>/dev/null || true)"
+          if ! grep -qF "$link" <<<"$readme"; then
+            echo "::error::$PREFIX/README.md must link its source, https://$link, so the mirror says where to edit"
+            exit 1
+          fi
+          echo "ok, README links $link"
+
+      - name: Lock the mirror
+        # Runs of different refs are not queued behind each other (see the concurrency group),
+        # so two of them can reach one mirror together, and the second push would be refused as
+        # a divergence or, worse, a tag would land on a main the other run is about to move. The
+        # lock is a ref on the mirror itself, created only if absent (a lease on "nothing"), so
+        # it is atomic on GitHub's side. Held for read, decide and push; a lock older than
+        # STALE seconds belongs to a runner that died and is taken over, again by lease.
+        id: lock
+        if: steps.target.outputs.push == 'true'
+        env:
+          TOKEN: ${{ steps.suite.outputs.token }}
+          REPO: ${{ steps.target.outputs.repo }}
+        run: |
+          set -euo pipefail
+          export GIT_AUTHOR_NAME=nebula-split GIT_AUTHOR_EMAIL=noreply@siteation.dev
+          export GIT_COMMITTER_NAME=nebula-split GIT_COMMITTER_EMAIL=noreply@siteation.dev
+          remote="https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+          lock=refs/locks/split
+          mine="$(git commit-tree "$(git hash-object -t tree -w /dev/null)" -m "split lock run $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT ref $GITHUB_REF")"
+          for _ in $(seq 1 "${LOCK_TRIES:-360}"); do
+            held="$(git -c credential.helper= ls-remote "$remote" "$lock" | cut -f1)"
+            if [ -n "$held" ]; then
+              # An unreadable age is a fresh lock: taking over a live one is the case the lock stops.
+              stamp=""
+              if git -c credential.helper= fetch --quiet "$remote" "$lock" 2>/dev/null; then
+                stamp="$(git log -1 --format=%ct "$held" 2>/dev/null || true)"
+              fi
+              case "$stamp" in
+                ''|*[!0-9]*) age=0 ;;
+                *) age=$(( $(date +%s) - stamp )) ;;
+              esac
+              if [ "$age" -lt "${LOCK_STALE:-2400}" ]; then
+                sleep "${LOCK_SLEEP:-10}"
+                continue
+              fi
+              echo "lock $held is ${age}s old, taking it over"
+            fi
+            if out="$(git -c credential.helper= push --quiet --force-with-lease="$lock:$held" "$remote" "$mine:$lock" 2>&1)"; then
+              { echo "held=true"; echo "sha=$mine"; } >> "$GITHUB_OUTPUT"
+              echo "holding $lock on $REPO"
+              exit 0
+            fi
+            if ! printf '%s' "$out" | grep -Eqi 'stale info|already exists'; then
+              echo "::error::pushing $lock to $REPO was refused, this is not contention:"
+              printf '%s\n' "$out"
+              exit 1
+            fi
+            sleep "${LOCK_SLEEP:-10}"
+          done
+          echo "::error::$REPO stayed locked by another split for too long ($lock). If no split is running, delete that ref on the mirror."
+          exit 1
+
+      - name: Read the mirror and decide what to publish
+        # Runs on dry runs too: without it a dry run proves tree fidelity while never asking
+        # whether the mirror would accept the push.
+        id: publish
+        env:
+          TOKEN: ${{ steps.suite.outputs.token }}
+          REPO: ${{ steps.target.outputs.repo }}
+          PREFIX: ${{ matrix.prefix }}
+          SHA: ${{ steps.split.outputs.sha }}
+          LINKS: ${{ steps.split.outputs.links }}
+          SOURCE: ${{ github.repository }}
+          IS_TAG: ${{ github.ref_type == 'tag' }}
+        run: |
+          set -euo pipefail
+          export GIT_AUTHOR_NAME=nebula-split GIT_AUTHOR_EMAIL=noreply@siteation.dev
+          export GIT_COMMITTER_NAME=nebula-split GIT_COMMITTER_EMAIL=noreply@siteation.dev
+          remote="https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+          # An unreachable mirror and an empty one both print nothing; only the exit status
+          # tells them apart. The token is in the URL, so the credential helper is bypassed.
+          git_err="$(mktemp)"
+          if ! ls_main="$(git -c credential.helper= ls-remote "$remote" refs/heads/main 2>"$git_err")"; then
+            echo "::error::$REPO could not be read. Either it does not exist or the App cannot see it. git said: $(cat "$git_err")"
+            exit 1
+          fi
+          remote_sha="$(printf '%s' "$ls_main" | cut -f1)"
+          if [ -n "$remote_sha" ] && ! git cat-file -e "${remote_sha}^{commit}" 2>/dev/null; then
+            git -c credential.helper= fetch --quiet "$remote" refs/heads/main
+          fi
+
+          publish="$SHA"
+          if [ "$LINKS" -gt 0 ]; then
+            # Replace every link with the files it points at, in a scratch index.
+            idx="$RUNNER_TEMP/materialize.index"
+            rm -f "$idx"
+            GIT_INDEX_FILE="$idx" git read-tree "$SHA"
+            while IFS=$'\t' read -r meta path; do
+              read -r mode _ blob <<<"$meta"
+              [ "$mode" = 120000 ] || continue
+              target="$(git cat-file blob "$blob")"
+              resolved="$(python3 -c 'import os,sys; print(os.path.normpath(os.path.join(sys.argv[1], sys.argv[2])))' "$(dirname "$PREFIX/$path")" "$target")"
+              GIT_INDEX_FILE="$idx" git update-index --force-remove -- "$path"
+              while IFS=$'\t' read -r fmeta fpath; do
+                read -r fmode _ fblob <<<"$fmeta"
+                [ "$fmode" != 120000 ] || { echo "::error::$fpath is a link inside a linked tree"; exit 1; }
+                GIT_INDEX_FILE="$idx" git update-index --add --cacheinfo "$fmode,$fblob,$path${fpath#"$resolved"}"
+              done < <(git ls-tree -r HEAD -- "$resolved")
+            done < <(git ls-tree -r "$SHA")
+            tree="$(GIT_INDEX_FILE="$idx" git write-tree)"
+            echo "links replaced by files, tree $tree"
+            # A tag may name an older snapshot; a branch push only reuses main's own tip, so a
+            # source that reverts to an earlier tree still gets a new commit on top.
+            held=""
+            if [ -n "$remote_sha" ]; then
+              if [ "$IS_TAG" = "true" ]; then
+                held="$(git log --format='%H %T' "$remote_sha" | awk -v t="$tree" '$2 == t {print $1; exit}')"
+              elif [ "$(git rev-parse "${remote_sha}^{tree}")" = "$tree" ]; then
+                held="$remote_sha"
+              fi
+            fi
+            if [ -n "$held" ]; then
+              publish="$held"
+            else
+              msg="Sync from $SOURCE $(git rev-parse --short HEAD)"
+              if [ -n "$remote_sha" ]; then
+                publish="$(git commit-tree "$tree" -p "$remote_sha" -m "$msg")"
+              else
+                publish="$(git commit-tree "$tree" -m "$msg")"
+              fi
+            fi
+          fi
+
+          if [ -z "$remote_sha" ]; then
+            echo "mirror has no main yet; this is its first publish"
+            push_main=true
+          elif [ "$remote_sha" = "$publish" ]; then
+            echo "mirror main is already $publish"
+            push_main=false
+          elif [ "$IS_TAG" = "true" ] && git merge-base --is-ancestor "$publish" "$remote_sha"; then
+            # A tag on an older commit: main moved on and already holds it. On a branch push
+            # the same shape means commits on the mirror that the source lacks, refused below.
+            echo "mirror main $remote_sha already holds $publish"
+            push_main=false
+          elif git merge-base --is-ancestor "$remote_sha" "$publish"; then
+            echo "ok, mirror main $remote_sha fast-forwards to $publish"
+            push_main=true
+          elif git merge-base --is-ancestor "$publish" "$remote_sha" \
+               && tip="$(git subtree split --prefix "$PREFIX" origin/main 2>/dev/null)" \
+               && git merge-base --is-ancestor "$remote_sha" "$tip"; then
+            # A tag run published a newer commit of main first (runs of different refs interleave,
+            # see the concurrency group). Mirror main is a split of this repository's own main, so
+            # nothing is lost and nothing is foreign; a commit the source lacks still fails below.
+            echo "mirror main $remote_sha is already ahead of $publish, on this repository's main"
+            push_main=false
+          else
+            echo "::error::$REPO main ($remote_sha) is NOT an ancestor of $publish. The mirror has diverged, and overwriting is forbidden. Find what was committed to the read-only mirror before publishing anything."
+            exit 1
+          fi
+
+          if [ "$IS_TAG" = "true" ]; then
+            have="$(git -c credential.helper= ls-remote "$remote" "refs/tags/$GITHUB_REF_NAME" | cut -f1)"
+            if [ -n "$have" ] && [ "$have" != "$publish" ]; then
+              echo "::error::$REPO already has tag $GITHUB_REF_NAME at $have, not $publish. Tags are immutable."
+              exit 1
+            fi
+            [ -z "$have" ] && push_tag=true || push_tag=false
+          else
+            push_tag=false
+          fi
+          {
+            echo "sha=$publish"
+            echo "main=$push_main"
+            echo "tag=$push_tag"
+            echo "before=$remote_sha"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Push main
+        if: steps.target.outputs.push == 'true' && steps.publish.outputs.main == 'true'
+        env:
+          TOKEN: ${{ steps.suite.outputs.token }}
+          REPO: ${{ steps.target.outputs.repo }}
+          PUBLISH: ${{ steps.publish.outputs.sha }}
+        run: |
+          set -euo pipefail
+          # No --force: a refused fast-forward means someone committed to a read-only mirror.
+          git -c credential.helper= push "https://x-access-token:${TOKEN}@github.com/${REPO}.git" \
+            "${PUBLISH}:refs/heads/main"
+
+      - name: Push tag
+        if: steps.target.outputs.push == 'true' && steps.publish.outputs.tag == 'true'
+        env:
+          TOKEN: ${{ steps.suite.outputs.token }}
+          REPO: ${{ steps.target.outputs.repo }}
+          PUBLISH: ${{ steps.publish.outputs.sha }}
+        run: |
+          set -euo pipefail
+          git -c credential.helper= push "https://x-access-token:${TOKEN}@github.com/${REPO}.git" \
+            "${PUBLISH}:refs/tags/${GITHUB_REF_NAME}"
+          echo "Tagged $REPO $GITHUB_REF_NAME at $PUBLISH"
+
+      - name: Unlock the mirror
+        # Only our own lock: after a takeover the ref names someone else's commit and the lease fails.
+        if: always() && steps.lock.outputs.held == 'true'
+        env:
+          TOKEN: ${{ steps.suite.outputs.token }}
+          REPO: ${{ steps.target.outputs.repo }}
+          MINE: ${{ steps.lock.outputs.sha }}
+        run: |
+          set -euo pipefail
+          git -c credential.helper= push --quiet --force-with-lease="refs/locks/split:$MINE" \
+            "https://x-access-token:${TOKEN}@github.com/${REPO}.git" ":refs/locks/split" \
+            || echo "::warning::could not release the lock on $REPO; it expires on its own"
+
+      - name: Summary
+        if: always()
+        env:
+          NAME: ${{ matrix.name }}
+          REPO: ${{ steps.target.outputs.repo }}
+          SPLIT: ${{ steps.split.outputs.sha }}
+          PUBLISH: ${{ steps.publish.outputs.sha }}
+          BEFORE: ${{ steps.publish.outputs.before }}
+          PUSH: ${{ steps.target.outputs.push }}
+          MAIN: ${{ steps.publish.outputs.main }}
+          TAG: ${{ steps.publish.outputs.tag }}
+        run: |
+          {
+            echo "### $NAME"
+            echo ""
+            echo "- target: \`$REPO\`"
+            echo "- split: \`$SPLIT\`, publishes \`$PUBLISH\`"
+            echo "- mirror main before: \`${BEFORE:-empty}\`"
+            echo "- push allowed: \`$PUSH\`, main moves: \`$MAIN\`, tag pushed: \`$TAG\`"
+          } >> "$GITHUB_STEP_SUMMARY"

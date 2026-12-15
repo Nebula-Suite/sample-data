@@ -1,0 +1,67 @@
+{
+    "name": "nebula/admin-dev-harness",
+    "description": "This repository's tool harness: installs nebula/dev-tools and its binaries, isolated from the package's runtime deps.",
+    "type": "project",
+    "license": "proprietary",
+    "_comment": [
+        "WHY THIS IS A SEPARATE COMPOSER PROJECT AND NOT require-dev IN THE ROOT MANIFEST.",
+        "",
+        "This package has no vendor/ of its own and must not grow one: it is installed into a",
+        "Magento root through a path repository, and its runtime dependencies come from there.",
+        "A require-dev block in the root manifest would either be ignored (a path-installed",
+        "package's dev deps are not installed) or, worse, resolved into the host install and",
+        "put phpstan and phpunit into a merchant's vendor tree. So the tools live in their own",
+        "project, here, and bootstrap.php walks up to find the Magento autoloader they need.",
+        "",
+        "WHAT CHANGED ON 2026-08-13. This file used to BE nebula/dev-tools: the tools,",
+        "the configs and the eight structural checks all lived in this repository, and reached",
+        "the nine Pro packages only because those happen to sit beside it in one developer",
+        "checkout. A Pro package cloned on its own had no gates at all. The shared half is now",
+        "the published nebula/dev-tools and this is only the harness that installs it,",
+        "renamed because a package cannot require itself.",
+        "",
+        "TWO REPOSITORIES, AND THE ORDER MATTERS. Composer prefers the path repository when the",
+        "sibling checkout exists, so a developer editing both at once gets a symlink and sees",
+        "changes immediately. A bare CI checkout has no sibling and falls through to the VCS entry.",
+        "One file, both places.",
+        "",
+        "THE TRAILING `*` IS LOAD-BEARING. A path repository whose url does not exist is a HARD",
+        "ERROR \u2014 `PathRepository.php line 163: The url supplied for the path repository does not",
+        "exist` \u2014 so without it, a bare checkout fails on the path entry and never reaches the VCS",
+        "one. A url containing a wildcard is allowed to match nothing. Measured both ways: with the",
+        "sibling present it symlinks, with it absent it installs dev-main from GitHub.",
+        "",
+        "dev-tools is private, so CI needs a credential that can read it \u2014 the",
+        "checkout token does not reach another repository. Give the workflow a token with read",
+        "access and hand it to Composer, e.g.:",
+        "",
+        "    - run: composer config --global github-oauth.github.com ${{ secrets.DEV_TOOLS_TOKEN }}",
+        "",
+        "Until that secret exists the dev-tools install step is the one thing in CI that cannot",
+        "resolve. Everything else in this repository is self-contained."
+    ],
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../../dev-tools*",
+            "options": {
+                "symlink": true
+            }
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/dev-tools.git"
+        }
+    ],
+    "require": {
+        "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
+        "nebula/dev-tools": "dev-main#8f56792f90dd73701910082677f54331caab0403"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
+        }
+    }
+}

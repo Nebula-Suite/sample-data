@@ -1,0 +1,48 @@
+# Every file in this repository that still contains live RequireJS, AMD or the
+# data-mage-init handshake, with the reason it is still there.
+#
+# Format: path :: reason. A line with no reason FAILS the gate, because an
+# allowlist you can append to silently is the mechanism that produced this
+# problem. The baseline below caps the number of entries, so the list can only
+# shrink: adding a line without lowering the baseline turns the gate red.
+#
+# A stale entry also fails. When the last live hit in a file goes, the line goes
+# with it and the baseline drops by one in the same commit.
+#
+# The full narrative, including the four layouts and the shim in root.phtml:
+# docs-repo:nebula-admin/modernization/requirejs-exceptions.md
+#
+# baseline: 5
+
+# --- The one conditional bootstrap left ---
+# Was four unconditional layouts. Phase 3 took invoice and credit memo, phase 4 took
+# Create Order, phase 5 took New Shipment. What is left is not a screen: it is one
+# dialog, and it is not loaded unless that dialog can be opened.
+#
+# `adminhtml_order_shipment_new.xml` carries no RequireJS. The handle below is added by
+# `Observer\ShipmentLabelBootstrap` only when the order's carrier answers yes to
+# `isShippingLabelsAvailable()`, which on flatrate, tablerate, freeshipping or instore is
+# never. Everywhere else New Shipment renders with zero RequireJS.
+#
+# Tracked as a 1.1 blocker in docs-repo:nebula-admin/planning, not a permanent exception.
+
+code/Nebula/Theme/view/adminhtml/layout/adminhtml_order_shipment_new_labels.xml :: Core's packaging dialog (module-shipping order/packaging.js, 919 lines) is the last genuine AMD dependency in the admin. Loaded ONLY when a carrier that can create shipping labels shipped the order. Converting it cannot be driven end to end without live carrier credentials, and this project does not ship conversions it has not completed in a browser.
+
+# --- Core mechanisms we do not own ---
+
+code/Nebula/Quill/view/adminhtml/web/js/wysiwyg/quill-adapter.js :: AMD by necessity. Magento's WYSIWYG registry loads an editor adapter by RequireJS module path (etc/adminhtml/di.xml, QuillConfig::EDITOR_ADAPTER_PATH). Core chooses the loader, not us. Removing it means owning editor registration, which is not in the phase 0 to 2 scope.
+code/Nebula/Passkey/view/frontend/templates/customer/login-form.phtml :: Luma STOREFRONT, not admin. On Luma, data-mage-init is the host theme's own validation mechanism and the module is a guest in it. The Hyva path for the same feature uses no RequireJS. Out of scope on purpose.
+
+# --- Read, not emitted. This is the desired end state, do not "clean up" ---
+# Core's system config renders these buttons with data-mage-init and we do not
+# control that markup. Rather than booting RequireJS to interpret the attribute,
+# the TypeScript parses the JSON payload itself and binds a native click handler,
+# and the CSS styles the button by the attribute core already put there.
+# Deleting either one would mean reintroducing RequireJS to do what native code
+# already does.
+
+design/adminhtml/Nebula/backend/web/ts/components/test-connection.ts :: READS core's data-mage-init payload and binds natively instead of booting RequireJS to interpret it. Desired end state, not debt.
+design/adminhtml/Nebula/backend/web/css/source/config/buttons.css :: Attribute selectors on the same core button markup test-connection.ts reads. Styling by an attribute core emits, not emitting one.
+
+# --- Provably dead, removed in phase 2 ---
+

@@ -23,7 +23,7 @@ permissions:
 
 jobs:
   split:
-    uses: Nebula-Suite/nebula-dev-tools/.github/workflows/split.yml@main
+    uses: ./.github/workflows/split-engine.yml
     with:
       dry_run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
     secrets: inherit

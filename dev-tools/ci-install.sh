@@ -194,7 +194,7 @@ baseline)
         "magento/project-community-edition=$MAGENTO_VERSION" "$SHOP" \
         --no-install --no-interaction --no-progress --ignore-platform-reqs
     # Magento 2.4.9 requires predis ^2.0 (every release blocked) and laminas-filter ^2.33 (fixed only in 3.x).
-    # Ignored by ID so block-insecure stays on for everything else. Owner call, see Nebula-Suite/nebula-dev-tools#69.
+    # Ignored by ID so block-insecure stays on for everything else. Owner call.
     composer config -d "$SHOP" --json policy.advisories.ignore-id '["PKSA-f9j7-4qg7-xnh7","PKSA-b567-hr8h-6y87","PKSA-xn7j-m1zk-v6f1"]'
     composer install -d "$SHOP" --no-dev --no-interaction --no-progress --ignore-platform-reqs --prefer-dist
     cd "$SHOP"

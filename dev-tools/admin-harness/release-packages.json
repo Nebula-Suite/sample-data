@@ -1,0 +1,267 @@
+[
+  {
+    "path": "code/Nebula/Core",
+    "package": "nebula/module-core",
+    "module": "Nebula_Core",
+    "legacy_package": "qoliber/module-nebula",
+    "legacy_module": "Qoliber_Nebula",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula.git"
+  },
+  {
+    "path": "code/Nebula/Component",
+    "package": "nebula/module-component",
+    "module": "Nebula_Component",
+    "legacy_package": "qoliber/module-nebula-component",
+    "legacy_module": "Qoliber_NebulaComponent",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-component.git"
+  },
+  {
+    "path": "code/Nebula/CrudFixture",
+    "package": "nebula/module-crud-fixture",
+    "module": "Nebula_CrudFixture",
+    "legacy_package": "qoliber/module-nebula-crud-fixture",
+    "legacy_module": "Qoliber_NebulaCrudFixture",
+    "publish": false
+  },
+  {
+    "path": "code/Nebula/CrudGenerator",
+    "package": "nebula/module-crud-generator",
+    "module": "Nebula_CrudGenerator",
+    "legacy_package": "qoliber/module-nebula-crud-generator",
+    "legacy_module": "Qoliber_NebulaCrudGenerator",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-crud-generator.git"
+  },
+  {
+    "path": "code/Nebula/Currency",
+    "package": "nebula/module-currency",
+    "module": "Nebula_Currency",
+    "legacy_package": "qoliber/module-nebula-currency",
+    "legacy_module": "Qoliber_NebulaCurrency",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-currency.git"
+  },
+  {
+    "path": "code/Nebula/Directive",
+    "package": "nebula/module-directive",
+    "module": "Nebula_Directive",
+    "legacy_package": "qoliber/module-nebula-directive",
+    "legacy_module": "Qoliber_NebulaDirective",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-directive.git"
+  },
+  {
+    "path": "code/Nebula/EmailTemplateEditor",
+    "package": "nebula/module-email-template-editor",
+    "module": "Nebula_EmailTemplateEditor",
+    "legacy_package": "qoliber/module-nebula-email-template-editor",
+    "legacy_module": "Qoliber_NebulaEmailTemplateEditor",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-email-template-editor.git"
+  },
+  {
+    "path": "code/Nebula/Form",
+    "package": "nebula/module-form",
+    "module": "Nebula_Form",
+    "legacy_package": "qoliber/module-nebula-form",
+    "legacy_module": "Qoliber_NebulaForm",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-form.git"
+  },
+  {
+    "path": "code/Nebula/Grid",
+    "package": "nebula/module-grid",
+    "module": "Nebula_Grid",
+    "legacy_package": "qoliber/module-nebula-grid",
+    "legacy_module": "Qoliber_NebulaGrid",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-grid.git"
+  },
+  {
+    "path": "code/Nebula/LandingPage",
+    "package": "nebula/module-landing-page",
+    "module": "Nebula_LandingPage",
+    "legacy_package": "qoliber/module-nebula-landing-page",
+    "legacy_module": "Qoliber_NebulaLandingPage",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-landing-page.git"
+  },
+  {
+    "path": "code/Nebula/Media",
+    "package": "nebula/module-media",
+    "module": "Nebula_Media",
+    "legacy_package": "qoliber/module-nebula-media",
+    "legacy_module": "Qoliber_NebulaMedia",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-media.git"
+  },
+  {
+    "path": "code/Nebula/Menu",
+    "package": "nebula/module-menu",
+    "module": "Nebula_Menu",
+    "legacy_package": "qoliber/module-nebula-menu",
+    "legacy_module": "Qoliber_NebulaMenu",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-menu.git"
+  },
+  {
+    "path": "code/Nebula/Merchandiser",
+    "package": "nebula/module-merchandiser",
+    "module": "Nebula_Merchandiser",
+    "legacy_package": "qoliber/module-nebula-merchandiser",
+    "legacy_module": "Qoliber_NebulaMerchandiser",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-merchandiser.git"
+  },
+  {
+    "path": "code/Nebula/Upgrade",
+    "package": "nebula/module-upgrade",
+    "module": "Nebula_Upgrade",
+    "legacy_package": "qoliber/module-nebula-pro-marketing",
+    "legacy_module": "Qoliber_NebulaProMarketing",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/nebula-module-upgrade.git"
+  },
+  {
+    "path": "code/Nebula/ProductLabel",
+    "package": "nebula/module-product-label",
+    "module": "Nebula_ProductLabel",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-product-label.git"
+  },
+  {
+    "path": "code/Nebula/ProductLabelStorefront",
+    "package": "nebula/module-product-label-storefront",
+    "module": "Nebula_ProductLabelStorefront",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-product-label-storefront.git"
+  },
+  {
+    "path": "code/Nebula/Quill",
+    "package": "nebula/module-quill",
+    "module": "Nebula_Quill",
+    "legacy_package": "qoliber/module-nebula-quill",
+    "legacy_module": "Qoliber_NebulaQuill",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-quill.git"
+  },
+  {
+    "path": "code/Nebula/Reports",
+    "package": "nebula/module-reports",
+    "module": "Nebula_Reports",
+    "legacy_package": "qoliber/module-nebula-reports",
+    "legacy_module": "Qoliber_NebulaReports",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-reports.git"
+  },
+  {
+    "path": "code/Nebula/Roles",
+    "package": "nebula/module-roles",
+    "module": "Nebula_Roles",
+    "legacy_package": "qoliber/module-nebula-roles",
+    "legacy_module": "Qoliber_NebulaRoles",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-roles.git"
+  },
+  {
+    "path": "code/Nebula/Skin",
+    "package": "nebula/module-skin",
+    "module": "Nebula_Skin",
+    "legacy_package": "qoliber/module-nebula-skin",
+    "legacy_module": "Qoliber_NebulaSkin",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-skin.git"
+  },
+  {
+    "path": "code/Nebula/Store",
+    "package": "nebula/module-store",
+    "module": "Nebula_Store",
+    "legacy_package": "qoliber/module-nebula-store",
+    "legacy_module": "Qoliber_NebulaStore",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-store.git"
+  },
+  {
+    "path": "code/Nebula/System",
+    "package": "nebula/module-system",
+    "module": "Nebula_System",
+    "legacy_package": "qoliber/module-nebula-system",
+    "legacy_module": "Qoliber_NebulaSystem",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-system.git"
+  },
+  {
+    "path": "code/Nebula/Theme",
+    "package": "nebula/module-theme",
+    "module": "Nebula_Theme",
+    "legacy_package": "qoliber/module-nebula-theme",
+    "legacy_module": "Qoliber_NebulaTheme",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-theme.git"
+  },
+  {
+    "path": "code/Nebula/UiRemoval",
+    "package": "nebula/module-ui-removal",
+    "module": "Nebula_UiRemoval",
+    "legacy_package": "qoliber/module-nebula-ui-removal",
+    "legacy_module": "Qoliber_NebulaUiRemoval",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-ui-removal.git"
+  },
+  {
+    "path": "code/Nebula/UiTransformer",
+    "package": "nebula/module-ui-transformer",
+    "module": "Nebula_UiTransformer",
+    "legacy_package": "qoliber/module-nebula-ui-transformer",
+    "legacy_module": "Qoliber_NebulaUiTransformer",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-ui-transformer.git"
+  },
+  {
+    "path": "code/Nebula/User",
+    "package": "nebula/module-user",
+    "module": "Nebula_User",
+    "legacy_package": "qoliber/module-nebula-user",
+    "legacy_module": "Qoliber_NebulaUser",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-user.git"
+  },
+  {
+    "path": "code/Nebula/ThemeSwitcher",
+    "package": "nebula/module-theme-switcher",
+    "module": "Nebula_ThemeSwitcher",
+    "legacy_package": "qoliber/magento2-nebula-theme-switcher",
+    "legacy_module": "Siteation_AdminNebulaThemeSwitcher",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/magento2-nebula-theme-switcher.git"
+  },
+  {
+    "path": "code/Nebula/Passkey",
+    "package": "nebula/module-passkey",
+    "module": "Nebula_Passkey",
+    "legacy_package": "qoliber/module-nebula-passkey",
+    "legacy_module": "Siteation_NebulaPasskey",
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/module-nebula-passkey.git"
+  },
+  {
+    "path": "design/adminhtml/Nebula/backend",
+    "package": "nebula/theme-adminhtml-backend",
+    "module": null,
+    "legacy_package": "qoliber/theme-adminhtml-nebula",
+    "legacy_module": null,
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/theme-adminhtml-nebula.git"
+  },
+  {
+    "path": ".",
+    "package": "nebula/admin",
+    "module": null,
+    "legacy_package": "qoliber/nebula-admin-theme",
+    "legacy_module": null,
+    "publish": true,
+    "repository": "https://github.com/Nebula-Suite/nebula-admin.git"
+  }
+]

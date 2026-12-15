@@ -1,0 +1,33 @@
+{
+    "name": "nebula/sample-data",
+    "description": "Brandt Supply sample data for Nebula Free: a magento2-seed profile, labels, landing pages and install commands.",
+    "type": "magento2-module",
+    "license": ["OSL-3.0", "AFL-3.0"],
+    "authors": [
+        {
+            "name": "Qoliber",
+            "homepage": "https://qoliber.com"
+        },
+        {
+            "name": "Siteation",
+            "homepage": "https://siteation.dev"
+        }
+    ],
+    "require": {
+        "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
+        "nebula/module-landing-page": "^1.0",
+        "nebula/module-product-label": "^1.0",
+        "nebula/sample-theme": "self.version",
+        "nebula/magento2-seed": "^1.1",
+        "siteation/magento2-storeinfo-menus": "^2.0",
+        "siteation/magento2-storeinfo-usps": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nebula\\SampleData\\": ""
+        },
+        "files": [
+            "registration.php"
+        ]
+    }
+}

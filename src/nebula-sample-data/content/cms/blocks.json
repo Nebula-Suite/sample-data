@@ -1,0 +1,100 @@
+{
+  "blocks": [
+    {
+      "identifier": "sample-banner-home-main",
+      "title": "Home banner: next day delivery",
+      "is_active": true,
+      "content_file": "blocks/banner-home-main.html"
+    },
+    {
+      "identifier": "sample-banner-home-secondary",
+      "title": "Home banner: trade account",
+      "is_active": true,
+      "content_file": "blocks/banner-home-secondary.html"
+    },
+    {
+      "identifier": "sample-banner-promo-strip",
+      "title": "Promo strip: free delivery",
+      "is_active": true,
+      "content_file": "blocks/banner-promo-strip.html"
+    },
+    {
+      "identifier": "sample-usp",
+      "title": "Unique selling points",
+      "is_active": true,
+      "content_file": "blocks/usp.html"
+    },
+    {
+      "identifier": "sample-footer-links",
+      "title": "Footer links",
+      "is_active": true,
+      "content_file": "blocks/footer-links.html"
+    },
+    {
+      "identifier": "sample-footer-contact",
+      "title": "Footer contact",
+      "is_active": true,
+      "content_file": "blocks/footer-contact.html"
+    },
+    {
+      "identifier": "sample-newsletter",
+      "title": "Newsletter pitch",
+      "is_active": true,
+      "content_file": "blocks/newsletter.html"
+    },
+    {
+      "identifier": "sample-cookie-notice",
+      "title": "Cookie notice",
+      "is_active": true,
+      "content_file": "blocks/cookie-notice.html"
+    },
+    {
+      "identifier": "sample-category-bottom",
+      "title": "Category footer: checklist and next steps",
+      "is_active": true,
+      "content_file": "blocks/category-bottom.html"
+    },
+    {
+      "identifier": "sample-category-tools-workshop",
+      "title": "Category intro: Tools and workshop",
+      "is_active": true,
+      "content_file": "blocks/category-tools-workshop.html"
+    },
+    {
+      "identifier": "sample-category-paint-decorating",
+      "title": "Category intro: Paint and decorating",
+      "is_active": true,
+      "content_file": "blocks/category-paint-decorating.html"
+    },
+    {
+      "identifier": "sample-category-building-materials",
+      "title": "Category intro: Building materials",
+      "is_active": true,
+      "content_file": "blocks/category-building-materials.html"
+    },
+    {
+      "identifier": "sample-category-garden-site",
+      "title": "Category intro: Garden and site",
+      "is_active": true,
+      "content_file": "blocks/category-garden-site.html"
+    },
+    {
+      "identifier": "sample-category-electrical-lighting",
+      "title": "Category intro: Electrical and lighting",
+      "is_active": true,
+      "content_file": "blocks/category-electrical-lighting.html"
+    },
+    {
+      "identifier": "sample-pdp-trust",
+      "title": "Product page: delivery, returns and help",
+      "is_active": true,
+      "content_file": "blocks/pdp-trust.html"
+    },
+    {
+      "identifier": "sample-pdp-notebook",
+      "title": "Product page: project notebook and next on your list",
+      "is_active": true,
+      "content_file": "blocks/pdp-notebook.html"
+    }
+  ]
+}

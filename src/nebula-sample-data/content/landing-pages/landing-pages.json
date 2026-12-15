@@ -1,0 +1,8 @@
+{
+  "note": "Free landing pages: HTML content only, no product rules.",
+  "pages": [
+    {"url_key": "landing/site-starter", "title": "Site starter lists", "is_active": true, "meta_title": "Site starter lists", "meta_description": "Ready made tool and kit lists for a new site.", "content_file": "site-starter.html"},
+    {"url_key": "landing/safety-first", "title": "Safety first", "is_active": true, "meta_title": "Safety first", "meta_description": "What to wear and carry before you step on site.", "content_file": "safety-first.html"},
+    {"url_key": "landing/winter-prep", "title": "Winter prep", "is_active": false, "meta_title": "Winter prep", "meta_description": "Cold weather kit. Disabled in the sample to show an inactive page.", "content_file": "winter-prep.html"}
+  ]
+}

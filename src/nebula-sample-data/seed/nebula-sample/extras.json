@@ -1,0 +1,93 @@
+{
+    "customer_groups": [
+        {"name": "Trade"},
+        {"name": "Trade Plus"},
+        {"name": "Contractor"},
+        {"name": "Public Sector"}
+    ],
+    "sales_extras": {
+        "transactions": true,
+        "gift_message_share": 0.1
+    },
+    "engagement": {
+        "wishlist_share": 1,
+        "wishlist_items": 3,
+        "compare_customers": 3,
+        "compare_items": 3,
+        "price_alerts": 3
+    },
+    "newsletter": {
+        "customer_share": 0.7,
+        "guests": 4,
+        "template_code": "sample-newsletter",
+        "template_subject": "News from Brandt Supply"
+    },
+    "marketing": {
+        "cart_rules": [
+            {
+                "name": "Trade welcome 10 percent",
+                "coupon": "WELCOME10",
+                "discount": 10,
+                "action": "by_percent",
+                "generated_coupons": {"prefix": "HY-", "count": 5}
+            },
+            {
+                "name": "Free delivery over 150",
+                "discount": 0,
+                "action": "by_percent",
+                "free_shipping": true,
+                "min_subtotal": 150
+            }
+        ],
+        "catalog_rules": [
+            {"name": "Site clearance 5 percent", "discount": 5, "action": "by_percent", "category": "garden-site/decking"}
+        ]
+    },
+    "search": {
+        "terms": [
+            {"text": "drill", "results": 6, "popularity": 64},
+            {"text": "cement", "results": 6, "popularity": 51},
+            {"text": "gloves", "results": 4, "popularity": 40},
+            {"text": "sealant", "results": 6, "popularity": 33},
+            {"text": "ladder", "results": 3, "popularity": 25},
+            {"text": "work light", "results": 6, "popularity": 22},
+            {"text": "decking", "results": 6, "popularity": 18},
+            {"text": "insulation", "results": 6, "popularity": 16},
+            {"text": "tape measure", "results": 4, "popularity": 12},
+            {"text": "paint", "results": 6, "popularity": 10}
+        ],
+        "zero_terms": ["scaffold tower", "cement mixer"],
+        "synonyms": [
+            ["drill", "driver", "cordless"],
+            ["plasterboard", "drywall", "gyproc"],
+            ["timber", "wood", "lumber"]
+        ]
+    },
+    "sitemap": {"filename": "sitemap_sample.xml", "path": "/"},
+    "variables": [
+        {
+            "code": "sample_trade_desk",
+            "name": "Sample trade desk email",
+            "html": "<a href=\"mailto:trade@example.com\">trade@example.com</a>",
+            "plain": "trade@example.com"
+        }
+    ],
+    "integrations": [
+        {"name": "Sample stock feed", "email": "feed@example.com", "endpoint": "https://example.com/sample-endpoint"}
+    ],
+    "reviews": {"count": 40, "pending_share": 0.1},
+    "abandoned_carts": {"count": 3, "items": [1, 3]},
+    "admin": {
+        "roles": [
+            {"name": "Sample Content", "resources": ["Magento_Cms::cms", "Magento_Cms::page", "Magento_Cms::block", "Magento_Catalog::catalog", "Magento_Catalog::categories", "Magento_Catalog::products"]},
+            {"name": "Sample Sales", "resources": ["Magento_Sales::sales", "Magento_Sales::sales_operation", "Magento_Sales::sales_order", "Magento_Sales::sales_invoice", "Magento_Sales::shipment", "Magento_Sales::sales_creditmemo"]},
+            {"name": "Sample Support", "resources": ["Magento_Customer::customer", "Magento_Customer::manage", "Magento_Sales::sales", "Magento_Sales::sales_order"]},
+            {"name": "Sample Marketing", "resources": ["Magento_Backend::marketing", "Magento_Review::reviews_all", "Magento_Newsletter::newsletter"]}
+        ],
+        "users": [
+            {"username": "sample_content", "role": "Sample Content"},
+            {"username": "sample_sales", "role": "Sample Sales"},
+            {"username": "sample_support", "role": "Sample Support"}
+        ]
+    }
+}

@@ -1,0 +1,168 @@
+{
+ "note": "Five top categories under the store root. url_key is the storefront path segment. Source keys point at Siteation/nebula-demos demo-data-construction.",
+ "categories": [
+  {
+   "url_key": "building-materials",
+   "name": "Building Materials",
+   "source_url_key": "building-materials",
+   "source_name": "Building Materials",
+   "intro_block": "sample-category-building-materials",
+   "image": "catalog/category/build-department-4.webp",
+   "description": "Bricks, blocks, timber, boards and insulation for the structural stage of a job.",
+   "children": [
+    {
+     "url_key": "cement-mortar",
+     "name": "Cement & Mortar",
+     "source_url_key": "cement-mortar",
+     "image": "catalog/category/build-department-5.webp"
+    },
+    {
+     "url_key": "timber-sheet-materials",
+     "name": "Timber & Sheet Materials",
+     "source_url_key": "timber-sheet-materials",
+     "image": "catalog/category/build-department-8.webp"
+    },
+    {
+     "url_key": "insulation",
+     "name": "Insulation",
+     "source_url_key": "insulation",
+     "image": "catalog/category/build-department-10.webp"
+    }
+   ]
+  },
+  {
+   "url_key": "tools-workshop",
+   "name": "Tools & Workshop",
+   "source_url_key": "tools-workshop",
+   "source_name": "Tools & Workshop",
+   "intro_block": "sample-category-tools-workshop",
+   "image": "catalog/category/build-department-15.webp",
+   "description": "Power tools, hand tools and measuring kit for the van and the bench.",
+   "children": [
+    {
+     "url_key": "cordless-drills-drivers",
+     "name": "Cordless Drills & Drivers",
+     "source_url_key": "cordless-drills-drivers",
+     "image": "catalog/category/build-department-16.webp"
+    },
+    {
+     "url_key": "saws-cutting-tools",
+     "name": "Saws & Cutting Tools",
+     "source_url_key": "saws-cutting-tools",
+     "image": "catalog/category/build-department-17.webp"
+    },
+    {
+     "url_key": "hand-tools",
+     "name": "Hand Tools",
+     "source_url_key": "hand-tools",
+     "image": "catalog/category/build-department-19.webp"
+    },
+    {
+     "url_key": "measuring-layout",
+     "name": "Measuring & Layout",
+     "source_url_key": "measuring-layout",
+     "image": "catalog/category/build-department-20.webp"
+    },
+    {
+     "url_key": "workshop-machinery",
+     "name": "Workshop Machinery",
+     "source_url_key": "workshop-machinery",
+     "image": "catalog/category/build-department-25.webp"
+    },
+    {
+     "url_key": "wall-plugs-anchors",
+     "name": "Wall Plugs & Anchors",
+     "source_url_key": "wall-plugs-anchors",
+     "image": "catalog/category/build-department-63.webp"
+    }
+   ]
+  },
+  {
+   "url_key": "paint-decorating",
+   "name": "Paint & Decorating",
+   "source_url_key": "paint-decorating",
+   "source_name": "Paint & Decorating",
+   "intro_block": "sample-category-paint-decorating",
+   "image": "catalog/category/build-department-26.webp",
+   "description": "Wall paint, sealants and the brushes and rollers to put them on.",
+   "children": [
+    {
+     "url_key": "interior-wall-paint",
+     "name": "Interior Wall Paint",
+     "source_url_key": "interior-wall-paint",
+     "image": "catalog/category/build-department-27.webp"
+    },
+    {
+     "url_key": "sealants-adhesives",
+     "name": "Sealants & Adhesives",
+     "source_url_key": "sealants-adhesives",
+     "image": "catalog/category/build-department-34.webp"
+    },
+    {
+     "url_key": "painting-tools",
+     "name": "Painting Tools",
+     "source_url_key": "painting-tools",
+     "image": "catalog/category/build-department-36.webp"
+    }
+   ]
+  },
+  {
+   "url_key": "electrical-lighting",
+   "name": "Electrical & Lighting",
+   "source_url_key": "electrical-lighting",
+   "source_name": "Electrical & Lighting",
+   "intro_block": "sample-category-electrical-lighting",
+   "image": "catalog/category/build-department-48.webp",
+   "description": "Sockets, switches and lighting for second fix and the site itself.",
+   "children": [
+    {
+     "url_key": "sockets-switches",
+     "name": "Sockets & Switches",
+     "source_url_key": "sockets-switches",
+     "image": "catalog/category/build-department-50.webp"
+    },
+    {
+     "url_key": "indoor-lighting",
+     "name": "Indoor Lighting",
+     "source_url_key": "indoor-lighting",
+     "image": "catalog/category/build-department-53.webp"
+    },
+    {
+     "url_key": "work-lights",
+     "name": "Work Lights",
+     "source_url_key": "work-lights",
+     "image": "catalog/category/build-department-55.webp"
+    }
+   ]
+  },
+  {
+   "url_key": "garden-site",
+   "name": "Garden & Site",
+   "source_url_key": "garden-site",
+   "source_name": "Garden Landscaping & Site",
+   "intro_block": "sample-category-garden-site",
+   "image": "catalog/category/build-department-81.webp",
+   "description": "Decking, garden tools and the workwear that keeps a crew protected outside.",
+   "children": [
+    {
+     "url_key": "decking",
+     "name": "Decking",
+     "source_url_key": "decking",
+     "image": "catalog/category/build-department-83.webp"
+    },
+    {
+     "url_key": "hand-garden-tools",
+     "name": "Hand Garden Tools",
+     "source_url_key": "hand-garden-tools",
+     "image": "catalog/category/build-department-87.webp"
+    },
+    {
+     "url_key": "safety-workwear-ppe",
+     "name": "Safety Workwear & PPE",
+     "source_url_key": "safety-workwear-ppe",
+     "image": "catalog/category/build-department-90.webp"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+  "note": "Engine neutral definitions. condition keys name the product data each automatic label reads. SKUs are the catalog SKUs in catalog/products.json; catalog/showcase.json lists which products trigger each automatic label.",
+  "labels": [
+    {
+      "code": "bestseller",
+      "text": "Bestseller",
+      "type": "manual",
+      "assign_skus": [
+        "HY-CDD-001",
+        "HY-HT-001",
+        "HY-SA-001"
+      ],
+      "position": "top-left",
+      "style": {
+        "background": "#1f4e79",
+        "color": "#ffffff"
+      },
+      "show_on": [
+        "listing",
+        "product"
+      ],
+      "is_active": true
+    },
+    {
+      "code": "new",
+      "text": "New",
+      "type": "automatic",
+      "condition": {
+        "field": "created_at",
+        "operator": "within_days",
+        "value": 30
+      },
+      "position": "top-left",
+      "style": {
+        "background": "#2e7d32",
+        "color": "#ffffff"
+      },
+      "show_on": [
+        "listing",
+        "product"
+      ],
+      "is_active": true
+    },
+    {
+      "code": "sale",
+      "text": "Save {{discount_percent}}%",
+      "type": "automatic",
+      "condition": {
+        "field": "discount_percent",
+        "operator": "gte",
+        "value": 20
+      },
+      "position": "top-right",
+      "style": {
+        "background": "#b3261e",
+        "color": "#ffffff"
+      },
+      "show_on": [
+        "listing",
+        "product"
+      ],
+      "is_active": true
+    },
+    {
+      "code": "out-of-stock",
+      "text": "Out of stock",
+      "type": "automatic",
+      "condition": {
+        "field": "is_in_stock",
+        "operator": "eq",
+        "value": false
+      },
+      "position": "bottom-left",
+      "style": {
+        "background": "#4a4a4a",
+        "color": "#ffffff"
+      },
+      "show_on": [
+        "listing",
+        "product"
+      ],
+      "is_active": true
+    }
+  ]
+}

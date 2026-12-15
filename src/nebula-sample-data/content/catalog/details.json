@@ -1,0 +1,323 @@
+{
+    "comment": "Filterable product details. Each product lists its own in products.json (details); the sidebar shows them in this order, after price and brand.",
+    "attributes": [
+        {
+            "code": "professional_grade",
+            "label": "Professional Grade",
+            "options": [
+                "Yes",
+                "No"
+            ]
+        },
+        {
+            "code": "project_area",
+            "label": "Project Area",
+            "options": [
+                "Walls",
+                "Floors",
+                "Ceilings",
+                "Roofs",
+                "Foundations",
+                "Garden",
+                "Kitchen and Bathroom",
+                "Woodwork"
+            ]
+        },
+        {
+            "code": "indoor_outdoor",
+            "label": "Indoor or Outdoor",
+            "options": [
+                "Indoor",
+                "Outdoor",
+                "Indoor and Outdoor"
+            ]
+        },
+        {
+            "code": "power_source",
+            "label": "Power Source",
+            "options": [
+                "Cordless",
+                "Corded",
+                "Manual"
+            ]
+        },
+        {
+            "code": "material",
+            "label": "Material",
+            "options": [
+                "Softwood",
+                "Hardwood",
+                "Plywood",
+                "Composite",
+                "Steel",
+                "Chrome Vanadium",
+                "Aluminium",
+                "Fibreglass",
+                "Plastic",
+                "Synthetic Bristle",
+                "Microfibre",
+                "Polymer and Steel"
+            ]
+        },
+        {
+            "code": "suitable_for",
+            "label": "Suitable For",
+            "options": [
+                "Wood",
+                "Metal",
+                "Masonry",
+                "Plastic",
+                "Tiles",
+                "Multi-material"
+            ]
+        },
+        {
+            "code": "finish",
+            "label": "Finish",
+            "options": [
+                "Matt",
+                "Eggshell",
+                "Satin",
+                "Silk",
+                "Gloss"
+            ]
+        },
+        {
+            "code": "coverage",
+            "label": "Coverage",
+            "options": [
+                "Up to 15 m²",
+                "15 to 50 m²",
+                "50 to 100 m²",
+                "Over 100 m²"
+            ]
+        },
+        {
+            "code": "drying_time",
+            "label": "Drying Time",
+            "options": [
+                "Under 1 hour",
+                "1 to 4 hours",
+                "4 to 24 hours",
+                "Over 24 hours"
+            ]
+        },
+        {
+            "code": "water_resistant",
+            "label": "Water Resistant",
+            "options": [
+                "Yes",
+                "No"
+            ]
+        },
+        {
+            "code": "fire_rating",
+            "label": "Fire Rating",
+            "options": [
+                "A1",
+                "A2",
+                "B",
+                "C",
+                "E"
+            ]
+        },
+        {
+            "code": "ip_rating",
+            "label": "IP Rating",
+            "options": [
+                "IP20",
+                "IP44",
+                "IP54",
+                "IP65",
+                "IP67"
+            ]
+        },
+        {
+            "code": "lamp_type",
+            "label": "Lamp Type",
+            "options": [
+                "Integrated LED",
+                "LED Bulb",
+                "Halogen"
+            ]
+        },
+        {
+            "code": "dimmable",
+            "label": "Dimmable",
+            "options": [
+                "Yes",
+                "No"
+            ]
+        },
+        {
+            "code": "safety_standard",
+            "label": "Safety Standard",
+            "options": [
+                "EN 166",
+                "EN 388",
+                "EN 397",
+                "EN 352",
+                "EN ISO 20345",
+                "EN ISO 20471"
+            ]
+        },
+        {
+            "code": "battery_included",
+            "label": "Battery Included",
+            "options": [
+                "Yes",
+                "No"
+            ]
+        },
+        {
+            "code": "case_included",
+            "label": "Case Included",
+            "options": [
+                "Yes",
+                "No"
+            ]
+        },
+        {
+            "code": "unit_of_sale",
+            "label": "Unit of Sale",
+            "options": [
+                "Single",
+                "Pack of 5",
+                "Pack of 10",
+                "Bag",
+                "Pallet"
+            ]
+        },
+        {
+            "code": "pack_weight",
+            "label": "Pack Weight",
+            "options": [
+                "Under 1 kg",
+                "1 to 5 kg",
+                "5 to 10 kg",
+                "10 to 25 kg",
+                "Over 25 kg"
+            ]
+        },
+        {
+            "code": "warranty",
+            "label": "Warranty",
+            "options": [
+                "1 Year",
+                "2 Years",
+                "3 Years",
+                "5 Years"
+            ]
+        },
+        {
+            "code": "colour",
+            "label": "Colour",
+            "options": [
+                "Anthracite",
+                "Black",
+                "Brushed Steel",
+                "Cement Grey",
+                "Chalk White",
+                "Deep Blue",
+                "Deep Ink",
+                "Forest Green",
+                "Galvanised",
+                "Graphite",
+                "Natural",
+                "Safety Yellow",
+                "Sage Leaf",
+                "Sandstone",
+                "Terracotta",
+                "Warm Stone",
+                "White"
+            ]
+        },
+        {
+            "code": "country_of_origin",
+            "label": "Country Of Origin",
+            "options": [
+                "Czech Republic",
+                "Finland",
+                "France",
+                "Germany",
+                "Italy",
+                "Netherlands",
+                "Poland",
+                "Spain",
+                "Sweden"
+            ]
+        },
+        {
+            "code": "hazard_class",
+            "label": "Hazard Class",
+            "options": [
+                "Dust Control",
+                "Electrical",
+                "General",
+                "Irritant",
+                "Ppe",
+                "Sharp Edge"
+            ]
+        },
+        {
+            "code": "metal_finish",
+            "label": "Metal Finish",
+            "options": [
+                "Antique Brass",
+                "Brushed Nickel",
+                "Matt Black",
+                "Polished Chrome"
+            ]
+        },
+        {
+            "code": "paint_colour",
+            "label": "Paint Colour",
+            "options": [
+                "Chalk White",
+                "Deep Ink",
+                "Sage Leaf",
+                "Warm Stone"
+            ]
+        },
+        {
+            "code": "power_platform",
+            "label": "Power Platform",
+            "options": [
+                "12 V Cordless",
+                "18 V Cordless",
+                "230 V Corded",
+                "40 V Cordless"
+            ]
+        },
+        {
+            "code": "protection_rating",
+            "label": "Protection Rating",
+            "options": [
+                "Ip20",
+                "Ip44",
+                "Ip54",
+                "Ip65"
+            ]
+        },
+        {
+            "code": "size",
+            "label": "Size",
+            "options": [
+                "Compact",
+                "Extra Large",
+                "Large",
+                "Standard"
+            ]
+        },
+        {
+            "code": "weight_option",
+            "label": "Weight Option",
+            "options": [
+                "10 kg",
+                "20 kg",
+                "25 kg",
+                "5 kg"
+            ]
+        }
+    ]
+}

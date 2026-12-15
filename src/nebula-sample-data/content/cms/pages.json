@@ -1,0 +1,13 @@
+{
+  "brand": "Brandt Supply",
+  "pages": [
+    {"identifier": "sample-home", "title": "Brandt Supply", "content_heading": "", "page_layout": "1column", "is_active": true, "meta_title": "Tools, materials and workwear for the job", "meta_description": "Power tools, hand tools, building materials, workwear and fixings. Order by 3 pm for next day delivery to site.", "content_file": "pages/home.html"},
+    {"identifier": "about-us", "title": "About us", "content_heading": "", "page_layout": "1column", "is_active": true, "meta_title": "About Brandt Supply", "meta_description": "A fictional trade supplier used as sample content.", "content_file": "pages/about-us.html"},
+    {"identifier": "privacy-policy", "title": "Privacy policy", "content_heading": "Privacy policy", "page_layout": "1column", "is_active": true, "meta_title": "Privacy policy", "meta_description": "Sample privacy policy text.", "content_file": "pages/privacy-policy.html"},
+    {"identifier": "cookie-policy", "title": "Cookie policy", "content_heading": "Cookie policy", "page_layout": "1column", "is_active": true, "meta_title": "Cookie policy", "meta_description": "Sample cookie policy text.", "content_file": "pages/cookie-policy.html"},
+    {"identifier": "returns", "title": "Returns", "content_heading": "Returns and refunds", "page_layout": "1column", "is_active": true, "meta_title": "Returns and refunds", "meta_description": "How to return tools, materials and workwear.", "content_file": "pages/returns.html"},
+    {"identifier": "terms-and-conditions", "title": "Terms and conditions", "content_heading": "Terms and conditions", "page_layout": "1column", "is_active": true, "meta_title": "Terms and conditions", "meta_description": "Sample terms and conditions text.", "content_file": "pages/terms-and-conditions.html"},
+    {"identifier": "delivery", "title": "Shipping and delivery", "content_heading": "Shipping and delivery", "page_layout": "1column", "is_active": true, "meta_title": "Shipping and delivery", "meta_description": "Parcel, pallet and site delivery options and prices.", "content_file": "pages/shipping.html"},
+    {"identifier": "sample-no-route", "title": "Page not found", "content_heading": "We cannot find that page", "page_layout": "1column", "is_active": true, "meta_title": "Page not found", "meta_description": "The page does not exist.", "content_file": "pages/no-route.html"}
+  ]
+}

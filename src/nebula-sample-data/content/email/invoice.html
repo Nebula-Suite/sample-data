@@ -1,0 +1,4 @@
+<p>Hello {{var order_data.customer_name}},</p>
+<p>The invoice for order <strong>{{var order.increment_id}}</strong> is below. Keep it for your records and for expense claims.</p>
+{{layout handle="sales_email_order_invoice_items" invoice=$invoice order=$order area="frontend"}}
+<p>Questions about an invoice? Reply to this email with the order number.</p>

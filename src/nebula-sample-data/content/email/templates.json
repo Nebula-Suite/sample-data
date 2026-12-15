@@ -1,0 +1,11 @@
+{
+  "note": "Variables use the common double brace syntax. Header and footer come from the store design configuration.",
+  "templates": [
+    {"code": "sample_new_order", "replaces": "sales_email_order_template", "subject": "Your Brandt order {{var order.increment_id}}", "content_file": "new-order.html"},
+    {"code": "sample_invoice", "replaces": "sales_email_invoice_template", "subject": "Invoice for order {{var order.increment_id}}", "content_file": "invoice.html"},
+    {"code": "sample_shipment", "replaces": "sales_email_shipment_template", "subject": "Your order {{var order.increment_id}} is on its way", "content_file": "shipment.html"},
+    {"code": "sample_credit_memo", "replaces": "sales_email_creditmemo_template", "subject": "Refund for order {{var order.increment_id}}", "content_file": "credit-memo.html"},
+    {"code": "sample_welcome", "replaces": "customer_create_account_email_template", "subject": "Welcome to Brandt Supply", "content_file": "welcome.html"},
+    {"code": "sample_password_reset", "replaces": "customer_password_forgot_email_template", "subject": "Reset your Brandt password", "content_file": "password-reset.html"}
+  ]
+}

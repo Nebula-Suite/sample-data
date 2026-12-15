@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Nebula\Seed\Model\Profile\ProfileLoader">
+        <arguments>
+            <argument name="profileSources" xsi:type="array">
+                <item name="nebula-sample" xsi:type="string">Nebula_SampleData::seed/nebula-sample</item>
+            </argument>
+        </arguments>
+    </type>
+    <type name="Nebula\Seed\Model\Profile\ProfileLoader">
+        <plugin name="nebula_sample_data_materialize" type="Nebula\SampleData\Plugin\MaterializeProfile"/>
+    </type>
+    <type name="Nebula\Seed\Model\Run\Reindexer">
+        <arguments>
+            <argument name="indexerIds" xsi:type="array">
+                <item name="nebulaLandingPage" xsi:type="string">nebula_landing_page</item>
+            </argument>
+        </arguments>
+    </type>
+    <type name="Nebula\Seed\Model\Generator\CmsGenerator">
+        <plugin name="nebula_sample_data_media_library" type="Nebula\SampleData\Plugin\SeedMediaLibrary" sortOrder="5"/>
+        <plugin name="nebula_sample_data_landing_pages" type="Nebula\SampleData\Plugin\SeedLandingPages"/>
+        <plugin name="nebula_sample_data_labels" type="Nebula\SampleData\Plugin\SeedLabels"/>
+        <plugin name="nebula_sample_data_url_rewrites" type="Nebula\SampleData\Plugin\SeedUrlRewrites"/>
+    </type>
+    <type name="Nebula\Seed\Model\Generator\MarketingGenerator">
+        <plugin name="nebula_sample_data_scope_catalog_rules" type="Nebula\SampleData\Plugin\ScopeCatalogRules"/>
+    </type>
+    <type name="Nebula\Seed\Model\Generator\EmailTemplateGenerator">
+        <plugin name="nebula_sample_data_email_bodies" type="Nebula\SampleData\Plugin\ApplyEmailBodies"/>
+    </type>
+    <type name="Nebula\Seed\Model\Generator\ConfigGenerator">
+        <plugin name="nebula_sample_data_refresh_config" type="Nebula\SampleData\Plugin\RefreshConfig"/>
+        <plugin name="nebula_sample_data_panel_display" type="Nebula\SampleData\Plugin\DefaultPanelDisplay"/>
+    </type>
+    <type name="Nebula\Seed\Model\ExtrasRemover">
+        <plugin name="nebula_sample_data_remove" type="Nebula\SampleData\Plugin\RemoveSampleExtras"/>
+    </type>
+    <type name="Siteation\StoreInfoMenus\ViewModel\StoreInfoMenus">
+        <plugin name="nebula_sample_data_trim_menu_url_slash" type="Nebula\SampleData\Plugin\TrimMenuUrlSlash"/>
+    </type>
+    <type name="Magento\Framework\Console\CommandListInterface">
+        <arguments>
+            <argument name="commands" xsi:type="array">
+                <item name="nebulaSampleInstall" xsi:type="object">Nebula\SampleData\Console\Command\Install</item>
+                <item name="nebulaSampleRemove" xsi:type="object">Nebula\SampleData\Console\Command\Remove</item>
+                <item name="nebulaSampleVerify" xsi:type="object">Nebula\SampleData\Console\Command\Verify</item>
+            </argument>
+        </arguments>
+    </type>
+</config>

@@ -1,0 +1,8 @@
+<p>Hello {{var order_data.customer_name}},</p>
+<p>Order <strong>{{var order.increment_id}}</strong> has left the yard.</p>
+<ul>
+  <li>Parcels: use the tracking link below.</li>
+  <li>Pallets: the driver phones about an hour before arrival. Someone must be on site to sign.</li>
+</ul>
+{{layout handle="sales_email_order_shipment_items" shipment=$shipment order=$order area="frontend"}}
+<p>Check the load on arrival and note any damage on the delivery note.</p>

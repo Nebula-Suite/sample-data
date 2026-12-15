@@ -1,0 +1,5 @@
+{
+    "rates": [
+        {"code": "IE-VAT-23", "country": "IE", "rate": 23.0, "class": "standard"}
+    ]
+}

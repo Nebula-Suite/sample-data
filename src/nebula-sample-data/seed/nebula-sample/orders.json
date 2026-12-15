@@ -1,0 +1,17 @@
+{
+    "items_per_order": [1, 4],
+    "date_spread_days": 90,
+    "per_customer": {"min": 2, "max": 30},
+    "payment_methods": ["checkmo", "banktransfer", "cashondelivery"],
+    "status_mix": {
+        "complete": 8,
+        "processing": 3,
+        "pending": 3,
+        "closed": 2,
+        "canceled": 2,
+        "holded": 2,
+        "partially_invoiced": 2,
+        "partially_shipped": 2,
+        "partially_refunded": 2
+    }
+}

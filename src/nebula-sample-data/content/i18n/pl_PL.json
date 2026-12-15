@@ -1,0 +1,3121 @@
+{
+  "locale": "pl_PL",
+  "entries": {
+    "attribute.battery_included.label": {
+      "source_hash": "1555a5f79145da4f",
+      "text": "Akumulator w zestawie"
+    },
+    "attribute.brand.label": {
+      "source_hash": "090ed4316f1d99fd",
+      "text": "Marka"
+    },
+    "attribute.case_included.label": {
+      "source_hash": "522715e444946216",
+      "text": "Walizka w zestawie"
+    },
+    "attribute.colour.label": {
+      "source_hash": "3a9dfa58df63e0dd",
+      "text": "Kolor"
+    },
+    "attribute.country_of_origin.label": {
+      "source_hash": "61168a84b533fa1e",
+      "text": "Kraj pochodzenia"
+    },
+    "attribute.coverage.label": {
+      "source_hash": "523487a5de21adb5",
+      "text": "Wydajność"
+    },
+    "attribute.dimmable.label": {
+      "source_hash": "8c556301bfc8e0f3",
+      "text": "Możliwość ściemniania"
+    },
+    "attribute.drying_time.label": {
+      "source_hash": "11f7a3a7f5960905",
+      "text": "Czas schnięcia"
+    },
+    "attribute.finish.label": {
+      "source_hash": "a6c7a84baa6750fc",
+      "text": "Wykończenie"
+    },
+    "attribute.fire_rating.label": {
+      "source_hash": "6bf5531cb5ffba53",
+      "text": "Klasa ogniowa"
+    },
+    "attribute.hazard_class.label": {
+      "source_hash": "0b951c5c9c1c8565",
+      "text": "Klasa zagrożenia"
+    },
+    "attribute.indoor_outdoor.label": {
+      "source_hash": "11d00ce06f87dee2",
+      "text": "Wewnątrz czy na zewnątrz"
+    },
+    "attribute.ip_rating.label": {
+      "source_hash": "113f6d483b62a747",
+      "text": "Stopień ochrony IP"
+    },
+    "attribute.lamp_type.label": {
+      "source_hash": "fb070d6a24ad8ba0",
+      "text": "Rodzaj źródła światła"
+    },
+    "attribute.length_mm.label": {
+      "source_hash": "adc95605a1b30c73",
+      "text": "Długość"
+    },
+    "attribute.material.label": {
+      "source_hash": "616cb218a65b982f",
+      "text": "Materiał"
+    },
+    "attribute.metal_finish.label": {
+      "source_hash": "0c91b8f2c419f999",
+      "text": "Wykończenie metalu"
+    },
+    "attribute.pack_quantity.label": {
+      "source_hash": "d5f9d0bd0ceb3780",
+      "text": "Ilość w opakowaniu"
+    },
+    "attribute.pack_weight.label": {
+      "source_hash": "6d290350f1209029",
+      "text": "Waga opakowania"
+    },
+    "attribute.paint_colour.label": {
+      "source_hash": "35397ceecebe64b2",
+      "text": "Kolor farby"
+    },
+    "attribute.power_platform.label": {
+      "source_hash": "cd3f48e6708df143",
+      "text": "Platforma zasilania"
+    },
+    "attribute.power_source.label": {
+      "source_hash": "2435dad7c41031b5",
+      "text": "Zasilanie"
+    },
+    "attribute.professional_grade.label": {
+      "source_hash": "735bd9c4efa55b24",
+      "text": "Klasa profesjonalna"
+    },
+    "attribute.project_area.label": {
+      "source_hash": "57c3f39d96804948",
+      "text": "Obszar prac"
+    },
+    "attribute.protection_rating.label": {
+      "source_hash": "747197a106d13f1b",
+      "text": "Stopień ochrony"
+    },
+    "attribute.safety_standard.label": {
+      "source_hash": "8ba16f0a8097bbfa",
+      "text": "Norma bezpieczeństwa"
+    },
+    "attribute.size.label": {
+      "source_hash": "1af851907331c0ed",
+      "text": "Rozmiar"
+    },
+    "attribute.suitable_for.label": {
+      "source_hash": "f4bc7ce01064aa96",
+      "text": "Przeznaczenie"
+    },
+    "attribute.unit_of_sale.label": {
+      "source_hash": "f42ef82d3ae958f7",
+      "text": "Jednostka sprzedaży"
+    },
+    "attribute.warranty.label": {
+      "source_hash": "4b721747570ac440",
+      "text": "Gwarancja"
+    },
+    "attribute.water_resistant.label": {
+      "source_hash": "15ea3be2af90ddd4",
+      "text": "Wodoodporność"
+    },
+    "attribute.weight_option.label": {
+      "source_hash": "4dc9548d02b82e63",
+      "text": "Waga"
+    },
+    "block.sample-banner-home-main.content": {
+      "source_hash": "9a3dce4abf2ef3df",
+      "text": "<div class=\"sample-banner\">\n  <img src=\"/media/sample/banner-next-day.webp\" alt=\"\" width=\"1200\" height=\"400\">\n  <h2>Zamów do 15:00, jutro na budowie</h2>\n  <p>Dostawa w następnym dniu roboczym na wszystko, co mamy na stanie.</p>\n  <a class=\"action primary\" href=\"/delivery\">Zobacz opcje dostawy</a>\n</div>\n"
+    },
+    "block.sample-banner-home-main.title": {
+      "source_hash": "e3979280e7feff11",
+      "text": "Baner strony głównej: dostawa na następny dzień"
+    },
+    "block.sample-banner-home-secondary.content": {
+      "source_hash": "99f1be9f796b1c4d",
+      "text": "<div class=\"sample-banner\">\n  <img src=\"/media/sample/banner-trade-account.webp\" alt=\"\" width=\"600\" height=\"400\">\n  <h2>Prowadzisz ekipę? Załóż konto firmowe</h2>\n  <p>Historia zamówień, listy do ponownego zamówienia i jedna faktura miesięcznie.</p>\n  <a class=\"action\" href=\"/customer/account/create\">Załóż konto</a>\n</div>\n"
+    },
+    "block.sample-banner-home-secondary.title": {
+      "source_hash": "324d34cfa34bd2a1",
+      "text": "Baner strony głównej: konto firmowe"
+    },
+    "block.sample-banner-promo-strip.content": {
+      "source_hash": "f233600963b86238",
+      "text": "<p class=\"sample-promo-strip\">Darmowa dostawa standardowa przy zamówieniach paczkowych powyżej 150. <a href=\"/delivery\">Szczegóły</a></p>\n"
+    },
+    "block.sample-banner-promo-strip.title": {
+      "source_hash": "c9ef1ee6d4c0cf5a",
+      "text": "Pasek promocyjny: darmowa dostawa"
+    },
+    "block.sample-category-bottom.content": {
+      "source_hash": "0b90d1e8837164b8",
+      "text": "<section class=\"sample-category-bottom\">\n  <div class=\"sample-category-bottom-intro\">\n    <p class=\"sample-category-bottom-eyebrow\">Notatnik projektu</p>\n    <h2>Zmierz raz. Zamów raz.</h2>\n    <p>Kilka spraw do ustalenia, zanim napełnisz koszyk, aby dostawa, która dotrze, była dokładnie tym, czego potrzebuje budowa.</p>\n    <a href=\"{{store url=\"delivery\"}}\">Sprawdź, jak działają dostawy i zwroty</a>\n  </div>\n  <div class=\"sample-category-bottom-checklist\">\n    <h2>Zanim zamówisz</h2>\n    <ol>\n      <li><strong>Zmierz zakres prac</strong> <span>Oblicz powierzchnię lub długość i dodaj 10% na docinki i odpady.</span></li>\n      <li><strong>Sprawdź platformę</strong> <span>Dopasuj napięcie lub platformę akumulatorową każdego elektronarzędzia do sprzętu, który już masz.</span></li>\n      <li><strong>Zaplanuj rozładunek</strong> <span>Potwierdź dojazd dla palet i dłużyc.</span></li>\n      <li><strong>Przygotuj konto</strong> <span>Miej pod ręką numer konta firmowego przy składaniu zamówienia.</span></li>\n    </ol>\n  </div>\n</section>\n<section class=\"sample-category-next\">\n  <h2>Kolejne na liście Twojego projektu</h2>\n  <ul>\n    <li>\n      <img src=\"/media/sample/cat-saws-cutting-tools.webp\" alt=\"\" width=\"400\" height=\"300\" loading=\"lazy\">\n      <p>Krok 01</p>\n      <a href=\"{{store url=\"tools-workshop/saws-cutting-tools.html\"}}\">Piły i narzędzia tnące</a>\n    </li>\n    <li>\n      <img src=\"/media/sample/cat-insulation.webp\" alt=\"\" width=\"400\" height=\"300\" loading=\"lazy\">\n      <p>Krok 02</p>\n      <a href=\"{{store url=\"building-materials/insulation.html\"}}\">Izolacje</a>\n    </li>\n    <li>\n      <img src=\"/media/sample/cat-safety-workwear-ppe.webp\" alt=\"\" width=\"400\" height=\"300\" loading=\"lazy\">\n      <p>Krok 03</p>\n      <a href=\"{{store url=\"garden-site/safety-workwear-ppe.html\"}}\">Odzież robocza i ŚOI</a>\n    </li>\n  </ul>\n</section>\n"
+    },
+    "block.sample-category-bottom.title": {
+      "source_hash": "fc864dd522e1e55d",
+      "text": "Stopka kategorii: lista kontrolna i kolejne kroki"
+    },
+    "block.sample-category-building-materials.content": {
+      "source_hash": "1898e25b41cd2a41",
+      "text": "<section class=\"sample-category-hero\">\n  <div class=\"sample-category-hero-body\">\n    <p class=\"sample-category-hero-eyebrow\">Dział 01</p>\n    <p class=\"sample-category-hero-intro\">Drewno konstrukcyjne, płyty, izolacje i beton. Duże produkty wysyłamy na palecie lub jako dłużycę, więc zadbaj o dojazd i rozładunek.</p>\n    <a class=\"sample-category-hero-link\" href=\"{{store url=\"delivery\"}}\">Jak działa dostawa paletowa</a>\n  </div>\n  <img src=\"/media/sample/cat-building-materials.webp\" alt=\"\" width=\"400\" height=\"300\">\n</section>\n<p class=\"sample-tip\"><strong>Rada fachowca</strong> <span>Zamów 10% więcej na docinki i odpady, a przed złożeniem zamówienia zarezerwuj termin dostawy palety.</span> <a href=\"{{store url=\"contact\"}}\">Zapytaj w punkcie obsługi</a></p>\n"
+    },
+    "block.sample-category-building-materials.title": {
+      "source_hash": "52ab28ea05e1ec7f",
+      "text": "Wstęp kategorii: Materiały budowlane"
+    },
+    "block.sample-category-electrical-lighting.content": {
+      "source_hash": "051ade795798b498",
+      "text": "<section class=\"sample-category-hero\">\n  <div class=\"sample-category-hero-body\">\n    <p class=\"sample-category-hero-eyebrow\">Dział 04</p>\n    <p class=\"sample-category-hero-intro\">Gniazdka, włączniki, oświetlenie wewnętrzne i lampy robocze. Prace przy instalacji stałej musi wykonać lub odebrać wykwalifikowany elektryk.</p>\n    <a class=\"sample-category-hero-link\" href=\"{{store url=\"contact\"}}\">Porozmawiaj z punktem obsługi</a>\n  </div>\n  <img src=\"/media/sample/cat-electrical-lighting.webp\" alt=\"\" width=\"400\" height=\"300\">\n</section>\n<p class=\"sample-tip\"><strong>Rada fachowca</strong> <span>Zanim wybierzesz oprawę, sprawdź stopień ochrony IP i obciążenie obwodu.</span> <a href=\"{{store url=\"contact\"}}\">Zapytaj w punkcie obsługi</a></p>\n"
+    },
+    "block.sample-category-electrical-lighting.title": {
+      "source_hash": "f8fc73ee091b1a99",
+      "text": "Wstęp kategorii: Elektryka i oświetlenie"
+    },
+    "block.sample-category-garden-site.content": {
+      "source_hash": "c4b400cd650569ab",
+      "text": "<section class=\"sample-category-hero\">\n  <div class=\"sample-category-hero-body\">\n    <p class=\"sample-category-hero-eyebrow\">Dział 05</p>\n    <p class=\"sample-category-hero-intro\">Deski tarasowe, ręczne narzędzia ogrodowe i odzież ochronna. Sprawdź, czy norma na etykiecie ŚOI, na przykład EN ISO 20345 dla obuwia ochronnego, spełnia zasady obowiązujące na Twojej budowie.</p>\n    <a class=\"sample-category-hero-link\" href=\"{{store url=\"delivery\"}}\">Zarezerwuj dostawę na budowę</a>\n  </div>\n  <img src=\"/media/sample/cat-garden-site.webp\" alt=\"\" width=\"400\" height=\"300\">\n</section>\n<p class=\"sample-tip\"><strong>Rada fachowca</strong> <span>Zanim zamówisz hurtowo, dopasuj klasę ŚOI do zasad obowiązujących na budowie.</span> <a href=\"{{store url=\"contact\"}}\">Zapytaj w punkcie obsługi</a></p>\n"
+    },
+    "block.sample-category-garden-site.title": {
+      "source_hash": "df5a09d7852d443c",
+      "text": "Wstęp kategorii: Ogród i budowa"
+    },
+    "block.sample-category-paint-decorating.content": {
+      "source_hash": "818da93ce64991fb",
+      "text": "<section class=\"sample-category-hero\">\n  <div class=\"sample-category-hero-body\">\n    <p class=\"sample-category-hero-eyebrow\">Dział 03</p>\n    <p class=\"sample-category-hero-intro\">Farby do ścian wewnętrznych, uszczelniacze i kleje oraz narzędzia do ich nakładania. Zanim zamówisz na cały pokój, sprawdź wydajność z litra na stronie produktu.</p>\n    <a class=\"sample-category-hero-link\" href=\"{{store url=\"contact\"}}\">Poproś o wycenę z doborem koloru</a>\n  </div>\n  <img src=\"/media/sample/cat-paint-decorating.webp\" alt=\"\" width=\"400\" height=\"300\">\n</section>\n<p class=\"sample-tip\"><strong>Rada fachowca</strong> <span>Jeden litr wystarcza na około 10 m² przy jednej warstwie. Zaplanuj dwie warstwy.</span> <a href=\"{{store url=\"contact\"}}\">Zapytaj w punkcie obsługi</a></p>\n"
+    },
+    "block.sample-category-paint-decorating.title": {
+      "source_hash": "7a4db0cfdadb9d28",
+      "text": "Wstęp kategorii: Farby i dekoracja"
+    },
+    "block.sample-category-tools-workshop.content": {
+      "source_hash": "eb2ffd3249a86a0b",
+      "text": "<section class=\"sample-category-hero\">\n  <div class=\"sample-category-hero-body\">\n    <p class=\"sample-category-hero-eyebrow\">Dział 02</p>\n    <p class=\"sample-category-hero-intro\">Wiertarki akumulatorowe, piły, narzędzia ręczne i sprzęt pomiarowy do busa i na stół warsztatowy. Większość serii akumulatorowych korzysta ze wspólnej platformy, więc sprawdź napięcie, zanim dodasz do koszyka narzędzie bez akumulatora.</p>\n    <a class=\"sample-category-hero-link\" href=\"{{store url=\"contact\"}}\">Zapytaj o ceny dla firm</a>\n  </div>\n  <img src=\"/media/sample/cat-tools-workshop.webp\" alt=\"\" width=\"400\" height=\"300\">\n</section>\n<p class=\"sample-tip\"><strong>Rada fachowca</strong> <span>Kupuj narzędzia bez akumulatora w platformie, którą już masz.</span> <a href=\"{{store url=\"contact\"}}\">Zapytaj w punkcie obsługi</a></p>\n"
+    },
+    "block.sample-category-tools-workshop.title": {
+      "source_hash": "75b9f5785d0fc5c7",
+      "text": "Wstęp kategorii: Narzędzia i warsztat"
+    },
+    "block.sample-cookie-notice.content": {
+      "source_hash": "b22ae5b2857c87f5",
+      "text": "<div class=\"sample-cookie-notice\" role=\"region\" aria-label=\"Pliki cookie\">\n  <p>Używamy niezbędnych plików cookie, aby działały koszyk i logowanie. Przeczytaj <a href=\"/cookie-policy\">politykę cookies</a>.</p>\n  <button type=\"button\" class=\"action primary\" data-sample-cookie=\"accept\">Rozumiem</button>\n</div>\n"
+    },
+    "block.sample-cookie-notice.title": {
+      "source_hash": "e35808743f53ccaa",
+      "text": "Informacja o cookies"
+    },
+    "block.sample-footer-contact.content": {
+      "source_hash": "6f48161f6afcc1ee",
+      "text": "<address>\n  <strong>Brandt Supply</strong><br>\n  1 Sample Road, Exampleton<br>\n  Pon.–pt. 6:30–17:30, sob. 7:00–12:00<br>\n  <a href=\"mailto:orders@example.com\">orders@example.com</a>\n</address>\n<p class=\"sample-footer-note\">Przykładowy sklep z fikcyjną treścią.</p>\n"
+    },
+    "block.sample-footer-contact.title": {
+      "source_hash": "ca2c102fe5d9af80",
+      "text": "Kontakt w stopce"
+    },
+    "block.sample-footer-links.content": {
+      "source_hash": "2296f08840629620",
+      "text": "<div class=\"sample-footer-columns\">\n  <nav aria-label=\"Sklep\"><h3>Sklep</h3><ul>\n    <li><a href=\"/tools-workshop.html\">Narzędzia i warsztat</a></li>\n    <li><a href=\"/paint-decorating.html\">Farby i dekoracja</a></li>\n    <li><a href=\"/building-materials.html\">Materiały budowlane</a></li>\n    <li><a href=\"/garden-site.html\">Ogród i budowa</a></li>\n    <li><a href=\"/electrical-lighting.html\">Elektryka i oświetlenie</a></li>\n  </ul></nav>\n  <nav aria-label=\"Pomoc\"><h3>Pomoc</h3><ul>\n    <li><a href=\"/delivery\">Wysyłka i dostawa</a></li>\n    <li><a href=\"/returns\">Zwroty</a></li>\n    <li><a href=\"/contact\">Kontakt</a></li>\n    <li><a href=\"/sales/guest/form\">Status zamówienia</a></li>\n  </ul></nav>\n  <nav aria-label=\"Firma\"><h3>Firma</h3><ul>\n    <li><a href=\"/about-us\">O nas</a></li>\n    <li><a href=\"/terms-and-conditions\">Regulamin</a></li>\n    <li><a href=\"/privacy-policy\">Polityka prywatności</a></li>\n    <li><a href=\"/cookie-policy\">Polityka cookies</a></li>\n  </ul></nav>\n</div>\n"
+    },
+    "block.sample-footer-links.title": {
+      "source_hash": "b8e78ad47ec6b1e4",
+      "text": "Linki w stopce"
+    },
+    "block.sample-newsletter.content": {
+      "source_hash": "763659e96abaaa61",
+      "text": "<div class=\"sample-newsletter\">\n  <h2>Powiadomienia o dostępności i oferty dla fachowców</h2>\n  <p>Jeden krótki e-mail co dwa tygodnie: uzupełnienia zapasów, oferty hurtowe i komunikaty o bezpieczeństwie. Możesz zrezygnować w każdej chwili.</p>\n</div>\n"
+    },
+    "block.sample-newsletter.title": {
+      "source_hash": "d2ff943d6ffdf298",
+      "text": "Zachęta do newslettera"
+    },
+    "block.sample-pdp-notebook.content": {
+      "source_hash": "2752be3d96f840dc",
+      "text": "<section class=\"sample-pdp-notebook\">\n  <div class=\"sample-pdp-notebook__panel\">\n    <h2>Notatnik projektu</h2>\n    <ul>\n      <li>Zmierz zakres prac i dodaj 10% na docinki i odpady.</li>\n      <li>Sprawdź, czy ten produkt pasuje do reszty zamówienia.</li>\n      <li>Potwierdź dojazd dla długich lub ciężkich ładunków.</li>\n    </ul>\n  </div>\n  <div class=\"sample-pdp-notebook__next\">\n    <h2>Kolejne na Twojej liście</h2>\n    <ul>\n      <li><a href=\"/tools-workshop.html\"><strong>Narzędzia i warsztat</strong><span>Elektronarzędzia, narzędzia ręczne i sprzęt pomiarowy</span></a></li>\n      <li><a href=\"/building-materials.html\"><strong>Materiały budowlane</strong><span>Drewno, płyty, izolacje i zaprawy</span></a></li>\n      <li><a href=\"/electrical-lighting.html\"><strong>Elektryka i oświetlenie</strong><span>Przewody, gniazdka, włączniki i lampy</span></a></li>\n    </ul>\n  </div>\n</section>\n"
+    },
+    "block.sample-pdp-notebook.title": {
+      "source_hash": "6614b0bad829b78d",
+      "text": "Strona produktu: notatnik projektu i kolejne pozycje na liście"
+    },
+    "block.sample-pdp-trust.content": {
+      "source_hash": "a2058b0c2d6afd4d",
+      "text": "<section class=\"sample-pdp-trust\">\n<h2>Dostawa, zwroty i pomoc</h2>\n<ul>\n  <li><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8.25 18.75a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 0 1-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 0 0-3.213-9.193 2.056 2.056 0 0 0-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 0 0-10.026 0 1.106 1.106 0 0 0-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12\"/></svg><p><a href=\"/delivery\"><strong>Dostawa na następny dzień</strong><br>Zamów do 15:00 w dni robocze</a></p></li>\n  <li><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99\"/></svg><p><a href=\"/returns\"><strong>30 dni na zwrot</strong><br>Nieużywanych produktów</a></p></li>\n  <li><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155\"/></svg><p><a href=\"/contact\"><strong>Pomoc punktu obsługi</strong><br>Prawdziwi ludzie przy telefonie</a></p></li>\n</ul>\n</section>\n"
+    },
+    "block.sample-pdp-trust.title": {
+      "source_hash": "edb26b3eccc67076",
+      "text": "Strona produktu: dostawa, zwroty i pomoc"
+    },
+    "block.sample-usp.content": {
+      "source_hash": "1426f51c649793ca",
+      "text": "<ul class=\"sample-usp\">\n  <li><strong>Dostawa na następny dzień</strong><span>Zamów do 15:00 w dni robocze</span></li>\n  <li><strong>Palety na budowę</strong><span>W 2-godzinnym oknie dostawy</span></li>\n  <li><strong>30 dni na zwrot</strong><span>Nieużywanych produktów</span></li>\n  <li><strong>Pomoc punktu obsługi</strong><span>Prawdziwi ludzie przy telefonie</span></li>\n</ul>\n"
+    },
+    "block.sample-usp.title": {
+      "source_hash": "9ec5e97df7fe2f0e",
+      "text": "Nasze atuty"
+    },
+    "category.building-materials.name": {
+      "source_hash": "90d0f1ba8b96860c",
+      "text": "Materiały budowlane"
+    },
+    "category.building-materials/cement-mortar.name": {
+      "source_hash": "b43f4e9872227598",
+      "text": "Cement i zaprawy"
+    },
+    "category.building-materials/insulation.name": {
+      "source_hash": "38068e280bf795da",
+      "text": "Izolacje"
+    },
+    "category.building-materials/timber-sheet-materials.name": {
+      "source_hash": "fee2119f6f397c41",
+      "text": "Drewno i płyty drewnopochodne"
+    },
+    "category.electrical-lighting.name": {
+      "source_hash": "ee82fd9805f2f185",
+      "text": "Elektryka i oświetlenie"
+    },
+    "category.electrical-lighting/indoor-lighting.name": {
+      "source_hash": "e6012c00bcbe5bdb",
+      "text": "Oświetlenie wewnętrzne"
+    },
+    "category.electrical-lighting/sockets-switches.name": {
+      "source_hash": "911cf522ea5ca98f",
+      "text": "Gniazdka i włączniki"
+    },
+    "category.electrical-lighting/work-lights.name": {
+      "source_hash": "5dd68779a534055c",
+      "text": "Lampy robocze"
+    },
+    "category.garden-site.name": {
+      "source_hash": "8363b73002eb001a",
+      "text": "Ogród i budowa"
+    },
+    "category.garden-site/decking.name": {
+      "source_hash": "05df8c680ce8bb0d",
+      "text": "Deski tarasowe"
+    },
+    "category.garden-site/hand-garden-tools.name": {
+      "source_hash": "cfeca3dfd1097141",
+      "text": "Ręczne narzędzia ogrodowe"
+    },
+    "category.garden-site/safety-workwear-ppe.name": {
+      "source_hash": "cc2f777cf5bb4eba",
+      "text": "Odzież robocza i ŚOI"
+    },
+    "category.paint-decorating.name": {
+      "source_hash": "6b228901a05a9693",
+      "text": "Farby i dekoracja"
+    },
+    "category.paint-decorating/interior-wall-paint.name": {
+      "source_hash": "ee846407ca196f4e",
+      "text": "Farby do wnętrz"
+    },
+    "category.paint-decorating/painting-tools.name": {
+      "source_hash": "736aa93ba7dfba5e",
+      "text": "Narzędzia malarskie"
+    },
+    "category.paint-decorating/sealants-adhesives.name": {
+      "source_hash": "344889397a1bdceb",
+      "text": "Uszczelniacze i kleje"
+    },
+    "category.tools-workshop.name": {
+      "source_hash": "3b7417c756aeb28f",
+      "text": "Narzędzia i warsztat"
+    },
+    "category.tools-workshop/cordless-drills-drivers.name": {
+      "source_hash": "44762b26b6804d49",
+      "text": "Wiertarki i wkrętarki akumulatorowe"
+    },
+    "category.tools-workshop/hand-tools.name": {
+      "source_hash": "c24e127902388ac6",
+      "text": "Narzędzia ręczne"
+    },
+    "category.tools-workshop/measuring-layout.name": {
+      "source_hash": "3f755c2777a9c2e2",
+      "text": "Pomiary i trasowanie"
+    },
+    "category.tools-workshop/saws-cutting-tools.name": {
+      "source_hash": "72ab6f4957606b8a",
+      "text": "Piły i narzędzia tnące"
+    },
+    "category.tools-workshop/wall-plugs-anchors.name": {
+      "source_hash": "512e24326d51ebd8",
+      "text": "Kołki i kotwy"
+    },
+    "category.tools-workshop/workshop-machinery.name": {
+      "source_hash": "a67d110bf2b9adba",
+      "text": "Maszyny warsztatowe"
+    },
+    "config.design/footer/copyright": {
+      "source_hash": "8d8501443e6b330c",
+      "text": "Brandt Supply to fikcyjna firma, użyta jako przykładowa treść."
+    },
+    "config.design/head/default_description": {
+      "source_hash": "322e90ad4f44ed70",
+      "text": "Elektronarzędzia, narzędzia ręczne, materiały budowlane, odzież robocza i mocowania. Zamów do 15:00, a dostawa dotrze w następnym dniu roboczym."
+    },
+    "config.general/store_information/hours": {
+      "source_hash": "a5c3347922540e19",
+      "text": "Pon.–pt. 06:30–17:30, sob. 07:00–12:00"
+    },
+    "config.nebula_storefront/appearance/footer_centre_text": {
+      "source_hash": "2c2e811f31994270",
+      "text": "Kompletujemy na zamówienie. Dowozimy na budowę."
+    },
+    "config.nebula_storefront/appearance/footer_tagline": {
+      "source_hash": "d0924f060c2da98a",
+      "text": "Zaopatrzenie dla fachowców.|Z dostawą na budowę."
+    },
+    "config.nebula_storefront/catalog/in_stock_text": {
+      "source_hash": "7269dfd4af13cb8a",
+      "text": "Można zamówić"
+    },
+    "config.nebula_storefront/catalog/review_form_disclosure_label": {
+      "source_hash": "7afc4ab53a6d62fc",
+      "text": "Podziel się opinią"
+    },
+    "config.nebula_storefront/components/header_search_placeholder": {
+      "source_hash": "8e4c31f5871811e8",
+      "text": "Szukaj narzędzi, materiałów, marek..."
+    },
+    "config.nebula_storefront/contact/eyebrow": {
+      "source_hash": "11298b7530ec8b7d",
+      "text": "Porozmawiajmy o Twoim kolejnym zleceniu"
+    },
+    "config.nebula_storefront/contact/heading": {
+      "source_hash": "966aea125d273621",
+      "text": "Dobre pytanie to dobry początek."
+    },
+    "config.nebula_storefront/contact/intro": {
+      "source_hash": "a7efec554028eb19",
+      "text": "Potrzebujesz pomocy w wyborze produktu, zaplanowaniu dostawy albo w sprawie zamówienia? Napisz, nad czym pracujesz."
+    },
+    "config.nebula_storefront/newsletter_band/heading": {
+      "source_hash": "c3056e5ef1eeeee8",
+      "text": "Niech Twoja kolejna budowa idzie sprawnie."
+    },
+    "config.nebula_storefront/newsletter_band/text": {
+      "source_hash": "d03e330091ee19a5",
+      "text": "Wieści z budowy, powiadomienia o dostępności i oferty dla klientów firmowych."
+    },
+    "config.siteation_storeinfo_menus/about/menu#_1.text": {
+      "source_hash": "6f010792b184802c",
+      "text": "Narzędzia i warsztat"
+    },
+    "config.siteation_storeinfo_menus/about/menu#_2.text": {
+      "source_hash": "9682d9ec114a999e",
+      "text": "Farby i dekoracja"
+    },
+    "config.siteation_storeinfo_menus/about/menu#_3.text": {
+      "source_hash": "67949efa79853489",
+      "text": "Materiały budowlane"
+    },
+    "config.siteation_storeinfo_menus/about/menu#_4.text": {
+      "source_hash": "4b5da71e200d8fc7",
+      "text": "Ogród i budowa"
+    },
+    "config.siteation_storeinfo_menus/about/menu#_5.text": {
+      "source_hash": "06685ea834757172",
+      "text": "Elektryka i oświetlenie"
+    },
+    "config.siteation_storeinfo_menus/about/menu_heading": {
+      "source_hash": "d00aae6b7fbf77a4",
+      "text": "Sklep"
+    },
+    "config.siteation_storeinfo_menus/custom_1/menu#_1.text": {
+      "source_hash": "b4b580a9ad8c344f",
+      "text": "O nas"
+    },
+    "config.siteation_storeinfo_menus/custom_1/menu#_2.text": {
+      "source_hash": "c3e3a6edeaa57632",
+      "text": "Regulamin"
+    },
+    "config.siteation_storeinfo_menus/custom_1/menu_heading": {
+      "source_hash": "de4743c879734dc3",
+      "text": "Firma"
+    },
+    "config.siteation_storeinfo_menus/legal/menu#_1.text": {
+      "source_hash": "ba445cff3898a3f2",
+      "text": "Polityka prywatności"
+    },
+    "config.siteation_storeinfo_menus/legal/menu#_2.text": {
+      "source_hash": "edd5b2fd9f741478",
+      "text": "Polityka cookies"
+    },
+    "config.siteation_storeinfo_menus/services/menu#_1.text": {
+      "source_hash": "f11dcd3962359fe0",
+      "text": "Wysyłka i dostawa"
+    },
+    "config.siteation_storeinfo_menus/services/menu#_2.text": {
+      "source_hash": "16dcaa923f16b449",
+      "text": "Zwroty"
+    },
+    "config.siteation_storeinfo_menus/services/menu#_3.text": {
+      "source_hash": "2b5c3d26721ae9c3",
+      "text": "Kontakt"
+    },
+    "config.siteation_storeinfo_menus/services/menu#_4.text": {
+      "source_hash": "5e1495103435d0c3",
+      "text": "Status zamówienia"
+    },
+    "config.siteation_storeinfo_menus/services/menu#_5.text": {
+      "source_hash": "dbb5f6371b6a2a67",
+      "text": "Twoje konto"
+    },
+    "config.siteation_storeinfo_menus/services/menu#_6.text": {
+      "source_hash": "9000c7d9c98befa4",
+      "text": "Twoje zamówienia"
+    },
+    "config.siteation_storeinfo_menus/services/menu_heading": {
+      "source_hash": "b79cac926e0b2e34",
+      "text": "Pomoc"
+    },
+    "config.siteation_storeinfo_usps/header/usps#_1.content": {
+      "source_hash": "8539717662483739",
+      "text": "Zamów do 15:00, a dostawa dotrze w następnym dniu roboczym."
+    },
+    "config.siteation_storeinfo_usps/header/usps#_2.content": {
+      "source_hash": "8332b1f0ab7d64b3",
+      "text": "<a href=\"/delivery\">Dostawa</a>"
+    },
+    "config.siteation_storeinfo_usps/header/usps#_3.content": {
+      "source_hash": "d911ec49eb272c72",
+      "text": "<a href=\"/sales/guest/form\">Status zamówienia</a>"
+    },
+    "label.bestseller.text": {
+      "source_hash": "ed12ffaf116a193b",
+      "text": "Bestseller"
+    },
+    "label.new.text": {
+      "source_hash": "18fdd549b2ed367a",
+      "text": "Nowość"
+    },
+    "label.out-of-stock.text": {
+      "source_hash": "b804f4350903a467",
+      "text": "Brak w magazynie"
+    },
+    "label.sale.text": {
+      "source_hash": "be9ed7b09d89f1c7",
+      "text": "Taniej o {{discount_percent}}%"
+    },
+    "landing.landing/safety-first.content": {
+      "source_hash": "2cf602aad4c9e03b",
+      "text": "<section class=\"sample-landing\">\n  <img src=\"/media/sample/landing-safety-first.webp\" alt=\"Materiały budowlane na paletach w regale magazynowym\" width=\"500\" height=\"500\">\n  <h1>Bezpieczeństwo przede wszystkim</h1>\n  <p>Większości urazów na budowie można uniknąć. Zanim zaczniesz, miej przy sobie przynajmniej to.</p>\n  <ul>\n    <li>Obuwie ochronne z podnoskiem i wkładką antyprzebiciową ze stali lub kompozytu.</li>\n    <li>Odzież o intensywnej widzialności zgodną z zasadami na budowie.</li>\n    <li>Ochronę oczu do cięcia, szlifowania i wiercenia.</li>\n    <li>Rękawice o klasie dopasowanej do materiału, z którym pracujesz.</li>\n    <li>Ochronę słuchu przy głośnych narzędziach.</li>\n  </ul>\n  <p><a class=\"action primary\" href=\"/garden-site/safety-workwear-ppe.html\">Kup odzież roboczą i ŚOI</a></p>\n</section>\n"
+    },
+    "landing.landing/safety-first.meta_description": {
+      "source_hash": "7fc68cbcfc31cbf5",
+      "text": "Co założyć i zabrać ze sobą, zanim wejdziesz na budowę."
+    },
+    "landing.landing/safety-first.meta_title": {
+      "source_hash": "b96f63b0b40146a8",
+      "text": "Bezpieczeństwo przede wszystkim"
+    },
+    "landing.landing/safety-first.title": {
+      "source_hash": "b96f63b0b40146a8",
+      "text": "Bezpieczeństwo przede wszystkim"
+    },
+    "landing.landing/site-starter.content": {
+      "source_hash": "e70651f63ca56924",
+      "text": "<section class=\"sample-landing\">\n  <img src=\"/media/sample/landing-site-starter.webp\" alt=\"Piła formatowa i składowane drewno w warsztacie stolarskim\" width=\"500\" height=\"500\">\n  <h1>Listy startowe na budowę</h1>\n  <p>Otwierasz nową budowę? Zacznij od listy i dopasuj ilości.</p>\n  <h2>Zestaw stolarski</h2>\n  <p>Akumulatorowa wiertarko-wkrętarka, zakrętarka udarowa, pilarka tarczowa, poziomice i komplet ścisków. Zacznij od <a href=\"/tools-workshop/cordless-drills-drivers.html\">wiertarek akumulatorowych</a>, <a href=\"/tools-workshop/saws-cutting-tools.html\">pił</a> i <a href=\"/tools-workshop/hand-tools.html\">narzędzi ręcznych</a>.</p>\n  <h2>Zestaw do robót ziemnych</h2>\n  <p>Łopaty, taczka, sznurek murarski, paliki i mieszanka betonowa. Zobacz <a href=\"/building-materials/cement-mortar.html\">cement i zaprawy</a>.</p>\n  <h2>Mocowania do stanu surowego</h2>\n  <p>Wkręty do drewna, kotwy ramowe i pistolet do kartuszy z uszczelniaczem. Przejrzyj <a href=\"/paint-decorating/sealants-adhesives.html\">uszczelniacze i kleje</a>.</p>\n</section>\n"
+    },
+    "landing.landing/site-starter.meta_description": {
+      "source_hash": "1028f11330d4c2c9",
+      "text": "Gotowe listy narzędzi i wyposażenia na nową budowę."
+    },
+    "landing.landing/site-starter.meta_title": {
+      "source_hash": "46b1bf9751dbe101",
+      "text": "Listy startowe na budowę"
+    },
+    "landing.landing/site-starter.title": {
+      "source_hash": "46b1bf9751dbe101",
+      "text": "Listy startowe na budowę"
+    },
+    "landing.landing/winter-prep.content": {
+      "source_hash": "fbc8b818d7678af5",
+      "text": "<section class=\"sample-landing\">\n  <h1>Przygotowanie do zimy</h1>\n  <p>Ocieplane rękawice, bielizna termoaktywna i podgrzewane kurtki, a do tego mrozoodporne uszczelniacze i domieszki. W przykładowych danych ta strona jest wyłączona.</p>\n</section>\n"
+    },
+    "landing.landing/winter-prep.meta_description": {
+      "source_hash": "75c86b1f2a4b8611",
+      "text": "Wyposażenie na mrozy. W przykładowych danych strona jest wyłączona, aby pokazać nieaktywną stronę."
+    },
+    "landing.landing/winter-prep.meta_title": {
+      "source_hash": "6b92a01ba28bfb18",
+      "text": "Przygotowanie do zimy"
+    },
+    "landing.landing/winter-prep.title": {
+      "source_hash": "6b92a01ba28bfb18",
+      "text": "Przygotowanie do zimy"
+    },
+    "option.battery_included.No": {
+      "source_hash": "1ea442a134b2a184",
+      "text": "Nie"
+    },
+    "option.battery_included.Yes": {
+      "source_hash": "85a39ab345d672ff",
+      "text": "Tak"
+    },
+    "option.case_included.No": {
+      "source_hash": "1ea442a134b2a184",
+      "text": "Nie"
+    },
+    "option.case_included.Yes": {
+      "source_hash": "85a39ab345d672ff",
+      "text": "Tak"
+    },
+    "option.colour.Anthracite": {
+      "source_hash": "6c13e2d6e6f4d003",
+      "text": "Antracytowy"
+    },
+    "option.colour.Black": {
+      "source_hash": "c6cfe6e4f129a346",
+      "text": "Czarny"
+    },
+    "option.colour.Brushed Steel": {
+      "source_hash": "b90b550541c0f8a0",
+      "text": "Stal szczotkowana"
+    },
+    "option.colour.Cement Grey": {
+      "source_hash": "16b7c4592f84de7f",
+      "text": "Szary cementowy"
+    },
+    "option.colour.Chalk White": {
+      "source_hash": "5926edff9941b870",
+      "text": "Kredowa biel"
+    },
+    "option.colour.Deep Blue": {
+      "source_hash": "0ff7eddf4138c3c3",
+      "text": "Głęboki niebieski"
+    },
+    "option.colour.Deep Ink": {
+      "source_hash": "ace4a189519b1d84",
+      "text": "Głęboki atrament"
+    },
+    "option.colour.Forest Green": {
+      "source_hash": "a729f77a9bb87247",
+      "text": "Leśna zieleń"
+    },
+    "option.colour.Galvanised": {
+      "source_hash": "d143075775cab415",
+      "text": "Ocynkowany"
+    },
+    "option.colour.Graphite": {
+      "source_hash": "1d261a8554d2da69",
+      "text": "Grafitowy"
+    },
+    "option.colour.Natural": {
+      "source_hash": "d6acb6d51cfc5749",
+      "text": "Naturalny"
+    },
+    "option.colour.Safety Yellow": {
+      "source_hash": "64c94613565c1ada",
+      "text": "Żółty sygnałowy"
+    },
+    "option.colour.Sage Leaf": {
+      "source_hash": "8fc294cda7835222",
+      "text": "Liść szałwii"
+    },
+    "option.colour.Sandstone": {
+      "source_hash": "9e51f828316a737b",
+      "text": "Piaskowiec"
+    },
+    "option.colour.Terracotta": {
+      "source_hash": "433d669dcf6e6be8",
+      "text": "Terakota"
+    },
+    "option.colour.Warm Stone": {
+      "source_hash": "ca681ff83b33ec81",
+      "text": "Ciepły kamień"
+    },
+    "option.colour.White": {
+      "source_hash": "3495e757855a5c67",
+      "text": "Biały"
+    },
+    "option.country_of_origin.Czech Republic": {
+      "source_hash": "1c769ecb9e80202f",
+      "text": "Czechy"
+    },
+    "option.country_of_origin.Finland": {
+      "source_hash": "aed8f531aa7e785b",
+      "text": "Finlandia"
+    },
+    "option.country_of_origin.France": {
+      "source_hash": "7a1ca4ef7515f727",
+      "text": "Francja"
+    },
+    "option.country_of_origin.Germany": {
+      "source_hash": "80db4ccdca106d37",
+      "text": "Niemcy"
+    },
+    "option.country_of_origin.Italy": {
+      "source_hash": "5a9cf672c8be6b5a",
+      "text": "Włochy"
+    },
+    "option.country_of_origin.Netherlands": {
+      "source_hash": "3a386c13d283dc2e",
+      "text": "Holandia"
+    },
+    "option.country_of_origin.Poland": {
+      "source_hash": "7f69649ad70496d4",
+      "text": "Polska"
+    },
+    "option.country_of_origin.Spain": {
+      "source_hash": "8ef41e6f4b07432a",
+      "text": "Hiszpania"
+    },
+    "option.country_of_origin.Sweden": {
+      "source_hash": "853637136575897a",
+      "text": "Szwecja"
+    },
+    "option.coverage.15 to 50 m²": {
+      "source_hash": "965e2e5fc44cdb36",
+      "text": "Od 15 do 50 m²"
+    },
+    "option.coverage.50 to 100 m²": {
+      "source_hash": "02dd1398828ca38e",
+      "text": "Od 50 do 100 m²"
+    },
+    "option.coverage.Over 100 m²": {
+      "source_hash": "e3d76c94fd099b3b",
+      "text": "Ponad 100 m²"
+    },
+    "option.coverage.Up to 15 m²": {
+      "source_hash": "b8d3f74b69355ba2",
+      "text": "Do 15 m²"
+    },
+    "option.dimmable.No": {
+      "source_hash": "1ea442a134b2a184",
+      "text": "Nie"
+    },
+    "option.dimmable.Yes": {
+      "source_hash": "85a39ab345d672ff",
+      "text": "Tak"
+    },
+    "option.drying_time.1 to 4 hours": {
+      "source_hash": "52c84508b9128396",
+      "text": "Od 1 do 4 godzin"
+    },
+    "option.drying_time.4 to 24 hours": {
+      "source_hash": "5482457b52cefc98",
+      "text": "Od 4 do 24 godzin"
+    },
+    "option.drying_time.Over 24 hours": {
+      "source_hash": "6863dc12ac438de6",
+      "text": "Ponad 24 godziny"
+    },
+    "option.drying_time.Under 1 hour": {
+      "source_hash": "11153e1a4ffeb109",
+      "text": "Poniżej 1 godziny"
+    },
+    "option.finish.Brushed": {
+      "source_hash": "a7aa46969528a6f3",
+      "text": "Szczotkowane"
+    },
+    "option.finish.Clear": {
+      "source_hash": "83b12c2216efb4fd",
+      "text": "Bezbarwne"
+    },
+    "option.finish.Eggshell": {
+      "source_hash": "36000b2dad4bc4c2",
+      "text": "Półmatowe"
+    },
+    "option.finish.Galvanised": {
+      "source_hash": "d143075775cab415",
+      "text": "Ocynkowane"
+    },
+    "option.finish.Gloss": {
+      "source_hash": "839990c6da4aaf97",
+      "text": "Błyszczące"
+    },
+    "option.finish.Matt": {
+      "source_hash": "84a4b19e19aa4e2a",
+      "text": "Matowe"
+    },
+    "option.finish.Matte": {
+      "source_hash": "07d8eb6678c99a1d",
+      "text": "Matowe"
+    },
+    "option.finish.Mineral Matt": {
+      "source_hash": "127874d48317d337",
+      "text": "Mineralne matowe"
+    },
+    "option.finish.Natural": {
+      "source_hash": "d6acb6d51cfc5749",
+      "text": "Naturalne"
+    },
+    "option.finish.Oiled": {
+      "source_hash": "09748541aadb43ba",
+      "text": "Olejowane"
+    },
+    "option.finish.Polished": {
+      "source_hash": "9fd26cbc58186a56",
+      "text": "Polerowane"
+    },
+    "option.finish.Powder Coated": {
+      "source_hash": "8da720323e201c98",
+      "text": "Malowane proszkowo"
+    },
+    "option.finish.Rubber Overmould": {
+      "source_hash": "abbec148be143c77",
+      "text": "Gumowane"
+    },
+    "option.finish.Satin": {
+      "source_hash": "0bb6e61ef2b0be59",
+      "text": "Satynowe"
+    },
+    "option.finish.Sawn": {
+      "source_hash": "001a67243384dbe9",
+      "text": "Piłowane"
+    },
+    "option.finish.Silk": {
+      "source_hash": "6600bcecc950dac9",
+      "text": "Półpołyskowe"
+    },
+    "option.finish.Smooth": {
+      "source_hash": "da51938777726566",
+      "text": "Gładkie"
+    },
+    "option.finish.Textured": {
+      "source_hash": "b29877fb90e6f701",
+      "text": "Strukturalne"
+    },
+    "option.finish.Ultra Matt": {
+      "source_hash": "9405ef2aad4ae987",
+      "text": "Głęboko matowe"
+    },
+    "option.fire_rating.A1": {
+      "source_hash": "16a36e86f6fed5d4",
+      "text": "A1"
+    },
+    "option.fire_rating.A2": {
+      "source_hash": "c8361f9b468e68c8",
+      "text": "A2"
+    },
+    "option.fire_rating.B": {
+      "source_hash": "df7e70e5021544f4",
+      "text": "B"
+    },
+    "option.fire_rating.C": {
+      "source_hash": "6b23c0d5f35d1b11",
+      "text": "C"
+    },
+    "option.fire_rating.E": {
+      "source_hash": "a9f51566bd6705f7",
+      "text": "E"
+    },
+    "option.hazard_class.Dust Control": {
+      "source_hash": "ef4042b7cb15abc1",
+      "text": "Ochrona przed pyłem"
+    },
+    "option.hazard_class.Electrical": {
+      "source_hash": "a2eefbcb6bbec8b4",
+      "text": "Elektryczne"
+    },
+    "option.hazard_class.General": {
+      "source_hash": "c910d474dcd724bf",
+      "text": "Ogólne"
+    },
+    "option.hazard_class.Irritant": {
+      "source_hash": "d8c2cd7061ee88b5",
+      "text": "Drażniące"
+    },
+    "option.hazard_class.Ppe": {
+      "source_hash": "3e5eb237d9bb65b9",
+      "text": "ŚOI"
+    },
+    "option.hazard_class.Sharp Edge": {
+      "source_hash": "c6eff4310d976d2e",
+      "text": "Ostre krawędzie"
+    },
+    "option.indoor_outdoor.Indoor": {
+      "source_hash": "a9cb38b7dd3c8aa6",
+      "text": "Do wnętrz"
+    },
+    "option.indoor_outdoor.Indoor and Outdoor": {
+      "source_hash": "34ed600bc70fee2c",
+      "text": "Wewnątrz i na zewnątrz"
+    },
+    "option.indoor_outdoor.Outdoor": {
+      "source_hash": "9aac1455b8cf2c41",
+      "text": "Na zewnątrz"
+    },
+    "option.ip_rating.IP20": {
+      "source_hash": "b79b481c68c687be",
+      "text": "IP20"
+    },
+    "option.ip_rating.IP44": {
+      "source_hash": "4e6a6cd6392130ca",
+      "text": "IP44"
+    },
+    "option.ip_rating.IP54": {
+      "source_hash": "42f48a8ac6e6d326",
+      "text": "IP54"
+    },
+    "option.ip_rating.IP65": {
+      "source_hash": "edfd150916cce899",
+      "text": "IP65"
+    },
+    "option.ip_rating.IP67": {
+      "source_hash": "8db31d210c802589",
+      "text": "IP67"
+    },
+    "option.lamp_type.Halogen": {
+      "source_hash": "527962f199ac9cda",
+      "text": "Halogen"
+    },
+    "option.lamp_type.Integrated LED": {
+      "source_hash": "0050c3de61bad37b",
+      "text": "Zintegrowany LED"
+    },
+    "option.lamp_type.LED Bulb": {
+      "source_hash": "b4daa2e5aafaf58e",
+      "text": "Żarówka LED"
+    },
+    "option.material.Aluminium": {
+      "source_hash": "3266ed9804f031b7",
+      "text": "Aluminium"
+    },
+    "option.material.Chrome Vanadium": {
+      "source_hash": "8b9b21cbdaefd0f0",
+      "text": "Stal chromowo-wanadowa"
+    },
+    "option.material.Composite": {
+      "source_hash": "8e3588157fcf8d7c",
+      "text": "Kompozyt"
+    },
+    "option.material.Fibreglass": {
+      "source_hash": "861623ba7ee28a82",
+      "text": "Włókno szklane"
+    },
+    "option.material.Hardwood": {
+      "source_hash": "7d540a95c1bc7d06",
+      "text": "Drewno liściaste"
+    },
+    "option.material.Microfibre": {
+      "source_hash": "e11fd596849e1b75",
+      "text": "Mikrofibra"
+    },
+    "option.material.Plastic": {
+      "source_hash": "b83700147fd748ac",
+      "text": "Tworzywo sztuczne"
+    },
+    "option.material.Plywood": {
+      "source_hash": "7aaa37a14e7695bc",
+      "text": "Sklejka"
+    },
+    "option.material.Polymer and Steel": {
+      "source_hash": "5520890d2cc9f462",
+      "text": "Polimer i stal"
+    },
+    "option.material.Softwood": {
+      "source_hash": "cd3a31270e4e78e5",
+      "text": "Drewno iglaste"
+    },
+    "option.material.Steel": {
+      "source_hash": "ea9973d1460ee95c",
+      "text": "Stal"
+    },
+    "option.material.Synthetic Bristle": {
+      "source_hash": "80c9d16f3e61eaf3",
+      "text": "Włosie syntetyczne"
+    },
+    "option.metal_finish.Antique Brass": {
+      "source_hash": "56cabaf1546193d8",
+      "text": "Mosiądz antyczny"
+    },
+    "option.metal_finish.Brushed Nickel": {
+      "source_hash": "f56784f42f49b447",
+      "text": "Nikiel szczotkowany"
+    },
+    "option.metal_finish.Matt Black": {
+      "source_hash": "297ad6de246a823d",
+      "text": "Czarny mat"
+    },
+    "option.metal_finish.Polished Chrome": {
+      "source_hash": "fe6866e99e569ea8",
+      "text": "Chrom polerowany"
+    },
+    "option.pack_weight.1 to 5 kg": {
+      "source_hash": "5eeea80fecd026d4",
+      "text": "Od 1 do 5 kg"
+    },
+    "option.pack_weight.10 to 25 kg": {
+      "source_hash": "8cfb7a1900ac23e4",
+      "text": "Od 10 do 25 kg"
+    },
+    "option.pack_weight.5 to 10 kg": {
+      "source_hash": "1f18428d07679af1",
+      "text": "Od 5 do 10 kg"
+    },
+    "option.pack_weight.Over 25 kg": {
+      "source_hash": "8114299366a1d01e",
+      "text": "Ponad 25 kg"
+    },
+    "option.pack_weight.Under 1 kg": {
+      "source_hash": "6b41c3170cf1a8b2",
+      "text": "Poniżej 1 kg"
+    },
+    "option.paint_colour.Chalk White": {
+      "source_hash": "5926edff9941b870",
+      "text": "Kredowa biel"
+    },
+    "option.paint_colour.Deep Ink": {
+      "source_hash": "ace4a189519b1d84",
+      "text": "Głęboki atrament"
+    },
+    "option.paint_colour.Sage Leaf": {
+      "source_hash": "8fc294cda7835222",
+      "text": "Liść szałwii"
+    },
+    "option.paint_colour.Warm Stone": {
+      "source_hash": "ca681ff83b33ec81",
+      "text": "Ciepły kamień"
+    },
+    "option.power_platform.12 V Cordless": {
+      "source_hash": "54add1f3255cdef8",
+      "text": "Akumulator 12 V"
+    },
+    "option.power_platform.18 V Cordless": {
+      "source_hash": "e59e1091c265a892",
+      "text": "Akumulator 18 V"
+    },
+    "option.power_platform.230 V Corded": {
+      "source_hash": "1c6f8c14a5b111c6",
+      "text": "Sieć 230 V"
+    },
+    "option.power_platform.40 V Cordless": {
+      "source_hash": "63c7043ed674687f",
+      "text": "Akumulator 40 V"
+    },
+    "option.power_source.Corded": {
+      "source_hash": "e974aec9d4eb532b",
+      "text": "Sieciowe"
+    },
+    "option.power_source.Cordless": {
+      "source_hash": "e6fd6e65d34276ca",
+      "text": "Akumulatorowe"
+    },
+    "option.power_source.Manual": {
+      "source_hash": "b0b9fe24ffa96291",
+      "text": "Ręczne"
+    },
+    "option.professional_grade.No": {
+      "source_hash": "1ea442a134b2a184",
+      "text": "Nie"
+    },
+    "option.professional_grade.Yes": {
+      "source_hash": "85a39ab345d672ff",
+      "text": "Tak"
+    },
+    "option.project_area.Ceilings": {
+      "source_hash": "ef020ef9d18e1706",
+      "text": "Sufity"
+    },
+    "option.project_area.Floors": {
+      "source_hash": "f20080f987706c5a",
+      "text": "Podłogi"
+    },
+    "option.project_area.Foundations": {
+      "source_hash": "1157606ee47522a8",
+      "text": "Fundamenty"
+    },
+    "option.project_area.Garden": {
+      "source_hash": "e462ccce40514da7",
+      "text": "Ogród"
+    },
+    "option.project_area.Kitchen and Bathroom": {
+      "source_hash": "2ce7383909b1df96",
+      "text": "Kuchnia i łazienka"
+    },
+    "option.project_area.Roofs": {
+      "source_hash": "bb73277bb57bed63",
+      "text": "Dachy"
+    },
+    "option.project_area.Walls": {
+      "source_hash": "0cd15f93dcf38bbd",
+      "text": "Ściany"
+    },
+    "option.project_area.Woodwork": {
+      "source_hash": "8e4547650ccb9779",
+      "text": "Stolarka"
+    },
+    "option.protection_rating.Ip20": {
+      "source_hash": "6ceae2f3065278ce",
+      "text": "Ip20"
+    },
+    "option.protection_rating.Ip44": {
+      "source_hash": "24680476ec50fc2f",
+      "text": "Ip44"
+    },
+    "option.protection_rating.Ip54": {
+      "source_hash": "b791551259d5972f",
+      "text": "Ip54"
+    },
+    "option.protection_rating.Ip65": {
+      "source_hash": "dfcd948dbb42b6af",
+      "text": "Ip65"
+    },
+    "option.safety_standard.EN 166": {
+      "source_hash": "645ee0c7f485dc5a",
+      "text": "EN 166"
+    },
+    "option.safety_standard.EN 352": {
+      "source_hash": "8153861284f849b2",
+      "text": "EN 352"
+    },
+    "option.safety_standard.EN 388": {
+      "source_hash": "fee9175f6f39bb14",
+      "text": "EN 388"
+    },
+    "option.safety_standard.EN 397": {
+      "source_hash": "87a7d6d2c9249cf8",
+      "text": "EN 397"
+    },
+    "option.safety_standard.EN ISO 20345": {
+      "source_hash": "80107442c56a9757",
+      "text": "EN ISO 20345"
+    },
+    "option.safety_standard.EN ISO 20471": {
+      "source_hash": "528b8cee9c63fbdc",
+      "text": "EN ISO 20471"
+    },
+    "option.size.Compact": {
+      "source_hash": "99452646e34b6970",
+      "text": "Kompaktowy"
+    },
+    "option.size.Extra Large": {
+      "source_hash": "f44f24c71f1f594c",
+      "text": "Bardzo duży"
+    },
+    "option.size.Large": {
+      "source_hash": "ab80540d98d27456",
+      "text": "Duży"
+    },
+    "option.size.Standard": {
+      "source_hash": "ef6691545d2c5523",
+      "text": "Standardowy"
+    },
+    "option.suitable_for.Masonry": {
+      "source_hash": "25db51b563687562",
+      "text": "Mur"
+    },
+    "option.suitable_for.Metal": {
+      "source_hash": "ecf783a585cbdf92",
+      "text": "Metal"
+    },
+    "option.suitable_for.Multi-material": {
+      "source_hash": "cc045946a5e781db",
+      "text": "Wiele materiałów"
+    },
+    "option.suitable_for.Plastic": {
+      "source_hash": "b83700147fd748ac",
+      "text": "Tworzywo sztuczne"
+    },
+    "option.suitable_for.Tiles": {
+      "source_hash": "4da22a362d386464",
+      "text": "Płytki"
+    },
+    "option.suitable_for.Wood": {
+      "source_hash": "731140284eac4aca",
+      "text": "Drewno"
+    },
+    "option.unit_of_sale.Bag": {
+      "source_hash": "b053c961f2acb0b9",
+      "text": "Worek"
+    },
+    "option.unit_of_sale.Cartridge": {
+      "source_hash": "af85365331ce1973",
+      "text": "Kartusz"
+    },
+    "option.unit_of_sale.Each": {
+      "source_hash": "a9531f64027967a0",
+      "text": "Sztuka"
+    },
+    "option.unit_of_sale.Pack": {
+      "source_hash": "80dc21673e554c7b",
+      "text": "Opakowanie"
+    },
+    "option.unit_of_sale.Pack of 10": {
+      "source_hash": "03fa9d10f591ad56",
+      "text": "Opak. 10 szt."
+    },
+    "option.unit_of_sale.Pack of 5": {
+      "source_hash": "d37a9788d04e3d30",
+      "text": "Opak. 5 szt."
+    },
+    "option.unit_of_sale.Pallet": {
+      "source_hash": "78c4dc4ee168ffe0",
+      "text": "Paleta"
+    },
+    "option.unit_of_sale.Set": {
+      "source_hash": "b6f6f3ad07b3c05f",
+      "text": "Zestaw"
+    },
+    "option.unit_of_sale.Single": {
+      "source_hash": "8888a029aaf60b70",
+      "text": "Sztuka"
+    },
+    "option.unit_of_sale.Tin": {
+      "source_hash": "6377a61141439508",
+      "text": "Puszka"
+    },
+    "option.warranty.1 Year": {
+      "source_hash": "e1aa5e87f470bd74",
+      "text": "1 rok"
+    },
+    "option.warranty.2 Years": {
+      "source_hash": "88051e974e5dbd5a",
+      "text": "2 lata"
+    },
+    "option.warranty.3 Years": {
+      "source_hash": "e61e5215724d3b5a",
+      "text": "3 lata"
+    },
+    "option.warranty.5 Years": {
+      "source_hash": "62e2a32fe814cf83",
+      "text": "5 lat"
+    },
+    "option.water_resistant.No": {
+      "source_hash": "1ea442a134b2a184",
+      "text": "Nie"
+    },
+    "option.water_resistant.Yes": {
+      "source_hash": "85a39ab345d672ff",
+      "text": "Tak"
+    },
+    "option.weight_option.10 kg": {
+      "source_hash": "b6dd0942aab55bb3",
+      "text": "10 kg"
+    },
+    "option.weight_option.20 kg": {
+      "source_hash": "3b5e97992359016b",
+      "text": "20 kg"
+    },
+    "option.weight_option.25 kg": {
+      "source_hash": "412ace17e7b925e9",
+      "text": "25 kg"
+    },
+    "option.weight_option.5 kg": {
+      "source_hash": "4020fc5605ac30d0",
+      "text": "5 kg"
+    },
+    "page.about-us.content": {
+      "source_hash": "00ad242b6c007db0",
+      "text": "<section class=\"nebula-banner relative isolate overflow-hidden grid grid-cols-1 md:grid-cols-2 nebula-banner-h-md mx-auto max-w-7xl nebula-banner-ink--light\" aria-label=\"Wszystko kręci się wokół punktu obsługi\">\n  <picture class=\"nebula-banner-media relative block aspect-[4/3] md:aspect-auto md:order-last\">\n    <img src=\"/media/sample/about-hero.webp\" alt=\"Skład Brandt Supply z ułożonym drewnem i wózkiem widłowym\" width=\"1600\" height=\"900\" fetchpriority=\"high\" class=\"nebula-banner-img absolute inset-0 h-full w-full object-cover object-center\">\n  </picture>\n  <div class=\"nebula-banner-content relative flex flex-1 flex-col gap-4 p-6 sm:p-8 items-start text-start justify-center\">\n    <p class=\"nebula-banner-lead-in text-sm font-semibold uppercase tracking-wider\">Fikcyjny dostawca dla fachowców</p>\n    <h1 class=\"nebula-banner-headline max-w-3xl text-3xl font-bold sm:text-5xl\">Sprzęt do pracy prosto ze składu.</h1>\n    <div class=\"nebula-banner-intro max-w-2xl text-lg\">Brandt Supply to przykładowa treść sklepu demonstracyjnego i nie opisuje żadnej prawdziwej firmy.</div>\n    <div class=\"nebula-banner-actions mt-2 flex flex-wrap gap-3\">\n      <a href=\"/tools-workshop.html\" class=\"nebula-btn inline-block px-4 py-2 font-semibold nebula-btn--primary\">Kup narzędzia</a>\n    </div>\n  </div>\n</section>\n<div class=\"nebula-row flex flex-col max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-8\">\n  <div class=\"nebula-columns grid grid-cols-1 md:grid-cols-[1fr_2fr] gap-8 items-start\">\n    <div class=\"nebula-column p-2 w-full\">\n      <div class=\"nebula-card flex flex-col nebula-card--boxed\">\n        <div class=\"nebula-card-body p-5 flex-1\">\n          <p class=\"nebula-card-eyebrow\">W tym przewodniku</p>\n          <div class=\"nebula-card-text\"><ol><li><a href=\"#section-1\">Co sprzedajemy</a></li><li><a href=\"#section-2\">Jak pracujemy</a></li><li><a href=\"#section-3\">Specyfikacje, na których możesz polegać</a></li><li><a href=\"#section-4\">Partner przy Twoim kolejnym zleceniu</a></li></ol></div>\n          <a href=\"/contact\" class=\"nebula-card-link\">Potrzebujesz pomocy? Skontaktuj się z nami</a>\n        </div>\n      </div>\n    </div>\n    <div class=\"nebula-column p-2 w-full sample-about-text\">\n      <h2 id=\"section-1\" class=\"nebula-heading font-bold\">Co sprzedajemy</h2>\n      <div class=\"nebula-text\"><p>Mamy na stanie codzienny sprzęt dla budowlańców, stolarzy i kierowników budów: elektronarzędzia i akumulatory, narzędzia ręczne, drewno konstrukcyjne i płyty drewnopochodne, odzież roboczą i sprzęt ochronny oraz mocowania, które trzymają to wszystko w całości.</p></div>\n      <h2 id=\"section-2\" class=\"nebula-heading font-bold\">Jak pracujemy</h2>\n      <div class=\"nebula-text\"><ul>\n        <li>Jeden skład i jedna lista stanów, więc to, co widzisz online, leży na półce.</li>\n        <li>Jasne okna dostawy dla paczek, palet i dłużyc.</li>\n        <li>Konkretne odpowiedzi w sprawie specyfikacji i karta techniczna na każdej stronie produktu.</li>\n      </ul></div>\n      <h2 id=\"section-3\" class=\"nebula-heading font-bold\">Specyfikacje, na których możesz polegać</h2>\n      <div class=\"nebula-text\"><p>Wymiary, materiały i klasy znajdziesz na każdej stronie produktu, więc możesz porównać je przed zakupem. Sprawdź zgodność z resztą zamówienia, a gdy potrzebujesz drugiej opinii, zapytaj w punkcie obsługi.</p></div>\n      <h2 id=\"section-4\" class=\"nebula-heading font-bold\">Partner przy Twoim kolejnym zleceniu</h2>\n      <div class=\"nebula-text\"><p>Niezależnie od tego, czy Twoja lista ma pięć pozycji, czy wystarczy na całą budowę, informacje o koncie firmowym, dostawie i odbiorze pomogą Ci zaplanować, jak dotrą do Ciebie materiały.</p></div>\n    </div>\n  </div>\n</div>\n<div class=\"nebula-row flex flex-col max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-8\">\n  <section class=\"nebula-banner relative isolate overflow-hidden flex flex-col mx-auto max-w-7xl nebula-banner-ink--light nebula-banner-backdrop--dark\" aria-label=\"Gotowy do pracy?\">\n    <div class=\"nebula-banner-content relative flex flex-1 flex-col gap-4 p-6 sm:p-8 items-start text-start justify-center\">\n      <h2 class=\"nebula-banner-headline max-w-3xl text-3xl font-bold sm:text-5xl\">Gotowy do pracy?</h2>\n      <div class=\"nebula-banner-intro max-w-2xl text-lg\">Znajdź narzędzia i materiały do kolejnego zlecenia.</div>\n      <div class=\"nebula-banner-actions mt-2 flex flex-wrap gap-3\">\n        <a href=\"/tools-workshop.html\" class=\"nebula-btn inline-block px-4 py-2 font-semibold nebula-btn--primary\">Kup narzędzia</a>\n      </div>\n    </div>\n  </section>\n</div>\n"
+    },
+    "page.about-us.meta_description": {
+      "source_hash": "843fd007e0cb9020",
+      "text": "Fikcyjny dostawca dla fachowców, użyty jako przykładowa treść."
+    },
+    "page.about-us.meta_title": {
+      "source_hash": "d9829045b4e81f49",
+      "text": "O Brandt Supply"
+    },
+    "page.about-us.title": {
+      "source_hash": "b4b580a9ad8c344f",
+      "text": "O nas"
+    },
+    "page.cookie-policy.content": {
+      "source_hash": "ddd19670e7ac4168",
+      "text": "<p><strong>Tekst przykładowy.</strong> Tekst zastępczy dla sklepu demonstracyjnego. Zastąp go listą plików cookie, które Twój sklep faktycznie ustawia.</p>\n<h2>Niezbędne pliki cookie</h2>\n<p>Dzięki nim działają koszyk, logowanie i kasa. Sklep nie może bez nich działać.</p>\n<table>\n  <thead><tr><th>Nazwa</th><th>Cel</th><th>Czas przechowywania</th></tr></thead>\n  <tbody>\n    <tr><td>PHPSESSID</td><td>Utrzymuje Twoją sesję</td><td>Sesja</td></tr>\n    <tr><td>form_key</td><td>Chroni formularze przed sfałszowaniem</td><td>Sesja</td></tr>\n    <tr><td>mage-cache-sessid</td><td>Odświeża Twoje dane prywatne</td><td>Sesja</td></tr>\n  </tbody>\n</table>\n<h2>Opcjonalne pliki cookie</h2>\n<p>Przykładowy sklep nie ustawia analitycznych ani reklamowych plików cookie. Jeśli je dodasz, wymień je tutaj i najpierw poproś o zgodę.</p>\n<p>Swój wybór możesz zmienić w dowolnym momencie za pomocą linku do ustawień cookies w stopce.</p>\n"
+    },
+    "page.cookie-policy.content_heading": {
+      "source_hash": "edd5b2fd9f741478",
+      "text": "Polityka cookies"
+    },
+    "page.cookie-policy.meta_description": {
+      "source_hash": "291d235af4b92a93",
+      "text": "Przykładowy tekst polityki cookies."
+    },
+    "page.cookie-policy.meta_title": {
+      "source_hash": "edd5b2fd9f741478",
+      "text": "Polityka cookies"
+    },
+    "page.cookie-policy.title": {
+      "source_hash": "edd5b2fd9f741478",
+      "text": "Polityka cookies"
+    },
+    "page.delivery.content": {
+      "source_hash": "83f910f478d488d6",
+      "text": "<h2>Opcje dostawy</h2>\n<table>\n  <thead><tr><th>Metoda</th><th>Dla</th><th>Czas realizacji</th><th>Cena</th></tr></thead>\n  <tbody>\n    <tr><td>Paczka standardowa</td><td>Narzędzia ręczne, mocowania, odzież robocza</td><td>2 do 3 dni roboczych</td><td>6,95</td></tr>\n    <tr><td>Paczka na następny dzień</td><td>Zamów do 15:00</td><td>Następny dzień roboczy</td><td>9,95</td></tr>\n    <tr><td>Paleta na budowę</td><td>Płyty, worki, izolacje</td><td>Następny dzień roboczy, okno 2-godzinne</td><td>39,00</td></tr>\n    <tr><td>Dłużyca</td><td>Drewno powyżej 3 m</td><td>2 dni robocze</td><td>59,00</td></tr>\n    <tr><td>Odbiór w punkcie obsługi</td><td>Wszystko, co jest na stanie</td><td>Gotowe w 1 godzinę</td><td>Gratis</td></tr>\n  </tbody>\n</table>\n<h2>Darmowa dostawa</h2>\n<p>Zamówienia paczkowe powyżej 150 wysyłamy gratis paczką standardową.</p>\n<h2>Odbiór palety</h2>\n<ul>\n  <li>Na budowie musi być ktoś, kto pokwituje odbiór ładunku.</li>\n  <li>Pojazd potrzebuje równego, utwardzonego dojazdu. O ograniczeniach wysokości lub masy poinformuj nas przy zamówieniu.</li>\n  <li>Sprawdź ładunek, zanim kierowca odjedzie, i odnotuj uszkodzenia na liście przewozowym.</li>\n</ul>\n"
+    },
+    "page.delivery.content_heading": {
+      "source_hash": "f11dcd3962359fe0",
+      "text": "Wysyłka i dostawa"
+    },
+    "page.delivery.meta_description": {
+      "source_hash": "9a5eba8e2e70941f",
+      "text": "Opcje i ceny dostawy paczek, palet i dostaw na budowę."
+    },
+    "page.delivery.meta_title": {
+      "source_hash": "f11dcd3962359fe0",
+      "text": "Wysyłka i dostawa"
+    },
+    "page.delivery.title": {
+      "source_hash": "f11dcd3962359fe0",
+      "text": "Wysyłka i dostawa"
+    },
+    "page.privacy-policy.content": {
+      "source_hash": "66601951720810d6",
+      "text": "<p><strong>Tekst przykładowy.</strong> Ta polityka to tylko tekst zastępczy dla sklepu demonstracyjnego. Nie stanowi porady prawnej. Zastąp ją, zanim zaczniesz przyjmować prawdziwe zamówienia.</p>\n<h2>Jakie dane zbieramy</h2>\n<p>Gdy składasz zamówienie lub zakładasz konto, przechowujemy Twoje imię i nazwisko, adres dostawy i adres rozliczeniowy, adres e-mail, numer telefonu oraz historię zamówień. Wykorzystujemy je do realizacji zamówień, wysyłania e-maili dotyczących zamówień i obsługi zwrotów.</p>\n<h2>Jak długo je przechowujemy</h2>\n<p>Dane zamówień przechowujemy przez okres wymagany przepisami podatkowymi. Dane konta przechowujemy, dopóki nie poprosisz nas o jego zamknięcie.</p>\n<h2>Kto ma do nich dostęp</h2>\n<p>Operatorzy płatności i przewoźnicy otrzymują tylko to, czego potrzebują do obsługi płatności lub doręczenia paczki. Nie sprzedajemy danych osobowych.</p>\n<h2>Twoje prawa</h2>\n<p>Możesz poprosić o wgląd w swoje dane, ich poprawienie lub usunięcie, pisząc na adres <a href=\"mailto:privacy@example.com\">privacy@example.com</a>.</p>\n"
+    },
+    "page.privacy-policy.content_heading": {
+      "source_hash": "ba445cff3898a3f2",
+      "text": "Polityka prywatności"
+    },
+    "page.privacy-policy.meta_description": {
+      "source_hash": "7eb57b16fd795f5f",
+      "text": "Przykładowy tekst polityki prywatności."
+    },
+    "page.privacy-policy.meta_title": {
+      "source_hash": "ba445cff3898a3f2",
+      "text": "Polityka prywatności"
+    },
+    "page.privacy-policy.title": {
+      "source_hash": "ba445cff3898a3f2",
+      "text": "Polityka prywatności"
+    },
+    "page.returns.content": {
+      "source_hash": "a6b28387f85141fe",
+      "text": "<h2>Nieużywane produkty</h2>\n<p>Nieużywane produkty w oryginalnym opakowaniu możesz zwrócić w ciągu 30 dni od dostawy, a pieniądze wrócą na pierwotną metodę płatności. Koszt odesłania pokrywa klient, chyba że produkt jest wadliwy lub niezgodny z zamówieniem.</p>\n<h2>Czego nie przyjmujemy z powrotem</h2>\n<ul>\n  <li>Drewna i płyt drewnopochodnych przyciętych na wymiar.</li>\n  <li>Otwartych klejów, uszczelniaczy i farb.</li>\n  <li>Noszonej lub pranej odzieży roboczej.</li>\n  <li>Akumulatorów ze śladami niewłaściwego użytkowania.</li>\n</ul>\n<h2>Produkt wadliwy lub uszkodzony przy dostawie</h2>\n<p>Zrób zdjęcie produktu i opakowania, a następnie napisz na adres <a href=\"mailto:returns@example.com\">returns@example.com</a> w ciągu 7 dni. Zorganizujemy odbiór i wyślemy produkt zastępczy albo zwrócimy pieniądze.</p>\n<h2>Jak zwracamy pieniądze</h2>\n<p>Pieniądze zwracamy po sprawdzeniu towaru na składzie, zwykle w ciągu 3 dni roboczych. Gdy wystawimy korektę faktury, dostaniesz e-mail.</p>\n"
+    },
+    "page.returns.content_heading": {
+      "source_hash": "c2d527ba45d2153b",
+      "text": "Zwroty i zwrot pieniędzy"
+    },
+    "page.returns.meta_description": {
+      "source_hash": "72f8aaf398544fd9",
+      "text": "Jak zwrócić narzędzia, materiały i odzież roboczą."
+    },
+    "page.returns.meta_title": {
+      "source_hash": "c2d527ba45d2153b",
+      "text": "Zwroty i zwrot pieniędzy"
+    },
+    "page.returns.title": {
+      "source_hash": "16dcaa923f16b449",
+      "text": "Zwroty"
+    },
+    "page.sample-home.content": {
+      "source_hash": "4a739d1f9b07acdf",
+      "text": "<section class=\"nebula-banner relative isolate overflow-hidden grid grid-cols-1 md:grid-cols-2 nebula-banner-h-lg mx-auto max-w-7xl nebula-banner-ink--light\" aria-label=\"Wszystko do pracy, z dostawą na budowę\">\n  <picture class=\"nebula-banner-media relative block aspect-[4/3] md:aspect-auto md:order-last\">\n    <img src=\"/media/sample/home-hero.webp\" alt=\"Ekipa rozładowuje paletę drewna i płyt\" width=\"1600\" height=\"640\" fetchpriority=\"high\" class=\"nebula-banner-img absolute inset-0 h-full w-full object-cover object-center\">\n  </picture>\n  <div class=\"nebula-banner-content relative flex flex-1 flex-col gap-4 p-8 sm:p-12 items-start text-start justify-center nebula-banner-backdrop--dark\">\n    <p class=\"nebula-banner-lead-in text-sm font-semibold uppercase tracking-wider\">Dla fachowców. Prosto ze składu.</p>\n    <h1 class=\"nebula-banner-headline max-w-3xl text-3xl font-bold sm:text-5xl\">Wszystko do pracy, <em class=\"nebula-title-accent\">z dostawą na budowę.</em></h1>\n    <div class=\"nebula-banner-intro max-w-2xl text-lg\">Elektronarzędzia, narzędzia ręczne, materiały budowlane, odzież robocza i mocowania z jednego konta firmowego. Zamów do 15:00, a dostawa dotrze w następnym dniu roboczym.</div>\n    <div class=\"nebula-banner-actions mt-2 flex flex-wrap gap-3\">\n      <a href=\"/tools-workshop.html\" class=\"nebula-btn inline-block px-4 py-2 font-semibold nebula-btn--primary\">Kup narzędzia</a>\n      <a href=\"/landing/site-starter\" class=\"nebula-btn inline-block px-4 py-2 font-semibold nebula-btn--secondary\">Listy startowe na budowę</a>\n    </div>\n  </div>\n</section>\n<div class=\"nebula-row flex flex-col w-full py-4 construction-benefits\">\n  <div class=\"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full\">\n    <div class=\"nebula-columns grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 items-center\">\n      <div class=\"nebula-text\"><span class=\"nebula-text-icon\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8.25 18.75a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 0 1-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 0 0-3.213-9.193 2.056 2.056 0 0 0-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 0 0-10.026 0 1.106 1.106 0 0 0-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12\"/></svg></span><p><a href=\"/delivery\"><strong>Dostawa na następny dzień</strong><br>Zamów do 15:00 w dni robocze</a></p></div>\n      <div class=\"nebula-text\"><span class=\"nebula-text-icon\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M13.5 21v-7.5a.75.75 0 0 1 .75-.75h3a.75.75 0 0 1 .75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349M3.75 21V9.349m0 0a3.001 3.001 0 0 0 3.75-.615A2.993 2.993 0 0 0 9.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 0 0 2.25 1.016c.896 0 1.7-.393 2.25-1.015a3.001 3.001 0 0 0 3.75.614m-16.5 0a3.004 3.004 0 0 1-.621-4.72l1.189-1.19A1.5 1.5 0 0 1 5.378 3h13.243a1.5 1.5 0 0 1 1.06.44l1.19 1.189a3 3 0 0 1-.621 4.72m-13.5 8.65h3.75a.75.75 0 0 0 .75-.75V13.5a.75.75 0 0 0-.75-.75H6.75a.75.75 0 0 0-.75.75v3.15c0 .415.336.75.75.75Z\"/></svg></span><p><a href=\"/delivery\"><strong>Palety na budowę</strong><br>W 2-godzinnym oknie dostawy</a></p></div>\n      <div class=\"nebula-text\"><span class=\"nebula-text-icon\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99\"/></svg></span><p><a href=\"/returns\"><strong>30 dni na zwrot</strong><br>Nieużywanych produktów</a></p></div>\n      <div class=\"nebula-text\"><span class=\"nebula-text-icon\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155\"/></svg></span><p><a href=\"/contact\"><strong>Pomoc punktu obsługi</strong><br>Prawdziwi ludzie przy telefonie</a></p></div>\n    </div>\n  </div>\n</div>\n<div class=\"nebula-row flex flex-col max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-16\">\n  <div class=\"w-full\">\n    <div class=\"nebula-text\"><p class=\"text-sm uppercase tracking-widest\">Dobre miejsce na start</p></div>\n    <h2 class=\"nebula-heading font-bold\">Wybierz według potrzeb.</h2>\n    <nav class=\"nebula-link-row\">\n      <div class=\"nebula-button\"><a href=\"/tools-workshop.html\" class=\"font-semibold nebula-btn--icon nebula-btn--link\">Zobacz cały asortyment</a></div>\n    </nav>\n    <div class=\"nebula-category-slider\">\n      <div class=\"nebula-category-grid grid grid-cols-2 md:grid-cols-4 gap-4\">\n        <a href=\"/building-materials.html\" class=\"nebula-category-card group block\">\n          <span class=\"nebula-category-card-media block aspect-video w-full overflow-hidden rounded-lg\"><img src=\"/media/sample/cat-building-materials.webp\" alt=\"Materiały budowlane\" width=\"400\" height=\"300\" class=\"h-full w-full object-cover transition duration-300 group-hover:scale-105\" loading=\"lazy\"></span>\n          <span class=\"nebula-category-card-name mt-2 block text-center text-sm font-medium\">Materiały budowlane</span>\n          <svg class=\"nebula-category-card-arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg>\n        </a>\n        <a href=\"/tools-workshop.html\" class=\"nebula-category-card group block\">\n          <span class=\"nebula-category-card-media block aspect-video w-full overflow-hidden rounded-lg\"><img src=\"/media/sample/cat-tools-workshop.webp\" alt=\"Narzędzia i warsztat\" width=\"400\" height=\"300\" class=\"h-full w-full object-cover transition duration-300 group-hover:scale-105\" loading=\"lazy\"></span>\n          <span class=\"nebula-category-card-name mt-2 block text-center text-sm font-medium\">Narzędzia i warsztat</span>\n          <svg class=\"nebula-category-card-arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg>\n        </a>\n        <a href=\"/paint-decorating.html\" class=\"nebula-category-card group block\">\n          <span class=\"nebula-category-card-media block aspect-video w-full overflow-hidden rounded-lg\"><img src=\"/media/sample/cat-paint-decorating.webp\" alt=\"Farby i dekoracja\" width=\"400\" height=\"300\" class=\"h-full w-full object-cover transition duration-300 group-hover:scale-105\" loading=\"lazy\"></span>\n          <span class=\"nebula-category-card-name mt-2 block text-center text-sm font-medium\">Farby i dekoracja</span>\n          <svg class=\"nebula-category-card-arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg>\n        </a>\n        <a href=\"/electrical-lighting.html\" class=\"nebula-category-card group block\">\n          <span class=\"nebula-category-card-media block aspect-video w-full overflow-hidden rounded-lg\"><img src=\"/media/sample/cat-electrical-lighting.webp\" alt=\"Elektryka i oświetlenie\" width=\"400\" height=\"300\" class=\"h-full w-full object-cover transition duration-300 group-hover:scale-105\" loading=\"lazy\"></span>\n          <span class=\"nebula-category-card-name mt-2 block text-center text-sm font-medium\">Elektryka i oświetlenie</span>\n          <svg class=\"nebula-category-card-arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg>\n        </a>\n        <a href=\"/garden-site.html\" class=\"nebula-category-card group block\">\n          <span class=\"nebula-category-card-media block aspect-video w-full overflow-hidden rounded-lg\"><img src=\"/media/sample/cat-garden-site.webp\" alt=\"Ogród i budowa\" width=\"400\" height=\"300\" class=\"h-full w-full object-cover transition duration-300 group-hover:scale-105\" loading=\"lazy\"></span>\n          <span class=\"nebula-category-card-name mt-2 block text-center text-sm font-medium\">Ogród i budowa</span>\n          <svg class=\"nebula-category-card-arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg>\n        </a>\n        <a href=\"/building-materials/insulation.html\" class=\"nebula-category-card group block\">\n          <span class=\"nebula-category-card-media block aspect-video w-full overflow-hidden rounded-lg\"><img src=\"/media/sample/cat-insulation.webp\" alt=\"Izolacje\" width=\"400\" height=\"300\" class=\"h-full w-full object-cover transition duration-300 group-hover:scale-105\" loading=\"lazy\"></span>\n          <span class=\"nebula-category-card-name mt-2 block text-center text-sm font-medium\">Izolacje</span>\n          <svg class=\"nebula-category-card-arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg>\n        </a>\n        <a href=\"/tools-workshop/saws-cutting-tools.html\" class=\"nebula-category-card group block\">\n          <span class=\"nebula-category-card-media block aspect-video w-full overflow-hidden rounded-lg\"><img src=\"/media/sample/cat-saws-cutting-tools.webp\" alt=\"Piły i narzędzia tnące\" width=\"400\" height=\"300\" class=\"h-full w-full object-cover transition duration-300 group-hover:scale-105\" loading=\"lazy\"></span>\n          <span class=\"nebula-category-card-name mt-2 block text-center text-sm font-medium\">Piły i narzędzia tnące</span>\n          <svg class=\"nebula-category-card-arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg>\n        </a>\n        <a href=\"/garden-site/safety-workwear-ppe.html\" class=\"nebula-category-card group block\">\n          <span class=\"nebula-category-card-media block aspect-video w-full overflow-hidden rounded-lg\"><img src=\"/media/sample/cat-safety-workwear-ppe.webp\" alt=\"Odzież robocza i ŚOI\" width=\"400\" height=\"300\" class=\"h-full w-full object-cover transition duration-300 group-hover:scale-105\" loading=\"lazy\"></span>\n          <span class=\"nebula-category-card-name mt-2 block text-center text-sm font-medium\">Odzież robocza i ŚOI</span>\n          <svg class=\"nebula-category-card-arrow\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg>\n        </a>\n      </div>\n    </div>\n  </div>\n</div>\n<div class=\"nebula-row flex flex-col w-full py-16\">\n  <div class=\"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full\">\n    <div class=\"nebula-text\"><p class=\"text-sm uppercase tracking-widest\">Gotowe do pracy</p></div>\n    <h2 class=\"nebula-heading font-bold\">Poznaj swoje nowe niezbędniki.</h2>\n    <nav class=\"nebula-link-row\">\n      <div class=\"nebula-button\"><a href=\"/tools-workshop.html\" class=\"font-semibold nebula-btn--icon nebula-btn--link\">Narzędzia i warsztat</a></div>\n    </nav>\n    <div class=\"nebula-product-slider\">\n      {{widget type=\"Magento\\CatalogWidget\\Block\\Product\\ProductsList\" show_pager=\"0\" products_count=\"4\" template=\"Magento_CatalogWidget::product/widget/content/grid.phtml\" conditions_encoded=\"^[`1`:^[`type`:`Magento||CatalogWidget||Model||Rule||Condition||Combine`,`aggregator`:`all`,`value`:`1`,`new_child`:``^],`1--1`:^[`type`:`Magento||CatalogWidget||Model||Rule||Condition||Product`,`attribute`:`sku`,`operator`:`()`,`value`:`HY-CDD-001, HY-HT-001, HY-SA-001, HY-IWP-001`^]^]\"}}\n    </div>\n  </div>\n</div>\n<div class=\"nebula-row flex flex-col max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-16\">\n  <div class=\"w-full\">\n    <div class=\"nebula-text\"><p class=\"text-sm uppercase tracking-widest\">Mniej zgadywania. Więcej dobrej roboty.</p></div>\n    <h2 class=\"nebula-heading font-bold\">Zacznij pracę z dobrą listą.</h2>\n    <nav class=\"nebula-link-row\">\n      <div class=\"nebula-button\"><a href=\"/landing/site-starter\" class=\"font-semibold nebula-btn--icon nebula-btn--link\">Wszystkie listy startowe</a></div>\n    </nav>\n    <div class=\"nebula-columns grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch\">\n      <article class=\"nebula-card construction-project\">\n        <img class=\"nebula-card-image\" src=\"/media/sample/landing-site-starter.webp\" alt=\"\" width=\"500\" height=\"500\" loading=\"lazy\">\n        <div class=\"nebula-card-body\">\n          <p class=\"nebula-card-eyebrow\">Pierwszy dzień na budowie</p>\n          <h3 class=\"nebula-card-title\">Narzędzia rozłożone i gotowe do pracy.</h3>\n          <div class=\"nebula-card-text\"><p>Wiertarko-wkrętarka, piła, mieszanka cementowa i uszczelniacz w jednym zamówieniu.</p></div>\n          <a class=\"nebula-card-link\" href=\"/landing/site-starter\">Zobacz listę startową na budowę</a>\n        </div>\n      </article>\n      <article class=\"nebula-card construction-project\">\n        <img class=\"nebula-card-image\" src=\"/media/sample/landing-safety-first.webp\" alt=\"\" width=\"500\" height=\"500\" loading=\"lazy\">\n        <div class=\"nebula-card-body\">\n          <p class=\"nebula-card-eyebrow\">Bezpiecznie od pierwszego dnia</p>\n          <h3 class=\"nebula-card-title\">Odzież odblaskowa, kask i buty z głowy.</h3>\n          <div class=\"nebula-card-text\"><p>Odzież robocza i środki ochrony dla całej ekipy.</p></div>\n          <a class=\"nebula-card-link\" href=\"/landing/safety-first\">Zobacz listę bezpieczeństwa</a>\n        </div>\n      </article>\n    </div>\n  </div>\n</div>\n<div class=\"nebula-row flex flex-col w-full py-16 construction-about\">\n  <div class=\"max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full\">\n    <div class=\"nebula-columns grid grid-cols-1 lg:grid-cols-2 gap-10 items-center\">\n      <div class=\"nebula-column\">\n        <img src=\"/media/sample/banner-trade-account.webp\" alt=\"Drewno, materiały murowe i budowlane na składzie Brandt\" width=\"600\" height=\"400\" class=\"w-full aspect-video object-cover\" loading=\"lazy\">\n      </div>\n      <div class=\"nebula-column\">\n        <p class=\"construction-about-eyebrow\">Twoje kolejne zlecenie. Nasza specjalność.</p>\n        <h2 class=\"nebula-heading font-bold\">Dlaczego fachowcy zamawiają u nas.</h2>\n        <div class=\"nebula-text\"><p>Cały towar trzymamy w jednym składzie, więc zamówienie z różnych działów wysyłamy razem. Dostawy paletowe rezerwujemy w dwugodzinnym oknie, a zespół punktu obsługi odbiera telefon.</p></div>\n        <div class=\"nebula-button\"><a href=\"/about-us\" class=\"font-semibold nebula-btn--icon nebula-btn--link\">Poznaj Brandt Supply</a></div>\n      </div>\n    </div>\n  </div>\n</div>\n"
+    },
+    "page.sample-home.meta_description": {
+      "source_hash": "6129e36b85605639",
+      "text": "Elektronarzędzia, narzędzia ręczne, materiały budowlane, odzież robocza i mocowania. Zamów do 15:00, a dostawa dotrze na budowę następnego dnia."
+    },
+    "page.sample-home.meta_title": {
+      "source_hash": "0812d3af1ea53290",
+      "text": "Narzędzia, materiały i odzież robocza do każdej pracy"
+    },
+    "page.sample-home.title": {
+      "source_hash": "8561f45e1c5c7641",
+      "text": "Brandt Supply"
+    },
+    "page.sample-no-route.content": {
+      "source_hash": "19e8e1bd9110f814",
+      "text": "<p>Strona mogła zostać przeniesiona albo adres zawiera literówkę.</p>\n<ul>\n  <li><a href=\"/\">Wróć na stronę główną</a></li>\n  <li><a href=\"/catalogsearch/result/?q=drill\">Wyszukaj produkt</a></li>\n  <li><a href=\"/contact\">Zapytaj w punkcie obsługi</a></li>\n</ul>\n"
+    },
+    "page.sample-no-route.content_heading": {
+      "source_hash": "7bac3e0656163881",
+      "text": "Nie możemy znaleźć tej strony"
+    },
+    "page.sample-no-route.meta_description": {
+      "source_hash": "13aeb892dc23547d",
+      "text": "Ta strona nie istnieje."
+    },
+    "page.sample-no-route.meta_title": {
+      "source_hash": "a469ab4ca4e55bf5",
+      "text": "Nie znaleziono strony"
+    },
+    "page.sample-no-route.title": {
+      "source_hash": "a469ab4ca4e55bf5",
+      "text": "Nie znaleziono strony"
+    },
+    "page.terms-and-conditions.content": {
+      "source_hash": "3b14e385c3acee06",
+      "text": "<p><strong>Tekst przykładowy.</strong> Tekst zastępczy dla sklepu demonstracyjnego. Nie stanowi porady prawnej. Zastąp go, zanim zaczniesz przyjmować prawdziwe zamówienia.</p>\n<h2>1. Zamówienia</h2>\n<p>Zamówienie zostaje przyjęte, gdy wyślemy potwierdzenie wysyłki. Możemy anulować zamówienie, jeśli towar jest niedostępny, i zwrócimy wtedy całą wpłaconą kwotę.</p>\n<h2>2. Ceny</h2>\n<p>Ceny są podawane z podatkiem lub bez, zależnie od ustawień sklepu. Dostawa jest płatna osobno, a jej koszt widzisz przed zapłatą.</p>\n<h2>3. Dostawa</h2>\n<p>Terminy dostawy są szacunkowe. Okna i warunki dostawy na budowę znajdziesz na stronie o wysyłce.</p>\n<h2>4. Zwroty</h2>\n<p>Zwroty odbywają się według zasad ze strony o zwrotach, która stanowi część tego regulaminu.</p>\n<h2>5. Bezpieczeństwo</h2>\n<p>Narzędzi i materiałów należy używać zgodnie z opisem producenta. Przeczytaj kartę techniczną i noś wskazane w niej środki ochrony.</p>\n<h2>6. Odpowiedzialność</h2>\n<p>Żadne z postanowień regulaminu nie ogranicza odpowiedzialności, której nie można ograniczyć zgodnie z prawem.</p>\n"
+    },
+    "page.terms-and-conditions.content_heading": {
+      "source_hash": "c3e3a6edeaa57632",
+      "text": "Regulamin"
+    },
+    "page.terms-and-conditions.meta_description": {
+      "source_hash": "47aa0b53a8e49931",
+      "text": "Przykładowy tekst regulaminu."
+    },
+    "page.terms-and-conditions.meta_title": {
+      "source_hash": "c3e3a6edeaa57632",
+      "text": "Regulamin"
+    },
+    "page.terms-and-conditions.title": {
+      "source_hash": "c3e3a6edeaa57632",
+      "text": "Regulamin"
+    },
+    "product.HY-CDD-001.name": {
+      "source_hash": "db2d4fd551023c4f",
+      "text": "Wiertarko-wkrętarka Brackwater Plus 40 V, akumulatorowa"
+    },
+    "product.HY-CDD-001.short_description": {
+      "source_hash": "b61f6a62ca1b474a",
+      "text": "Nasza wiertarko-wkrętarka Brackwater nadaje się do wiercenia i wkręcania w drewnie, murze i stali, a przy tym jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 40 V, akumulatorowa."
+    },
+    "product.HY-CDD-002.name": {
+      "source_hash": "4654c83b0479b139",
+      "text": "Wiertarko-wkrętarka Stonerow Plus 12 V, akumulatorowa"
+    },
+    "product.HY-CDD-002.short_description": {
+      "source_hash": "f359c5786741313d",
+      "text": "Do wiercenia i wkręcania w drewnie, murze i stali: wiertarko-wkrętarka, która jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 12 V, akumulatorowa."
+    },
+    "product.HY-CDD-003.name": {
+      "source_hash": "b24feca875fb2d87",
+      "text": "Wiertarko-wkrętarka Brandt Pro 18 V, akumulatorowa"
+    },
+    "product.HY-CDD-003.short_description": {
+      "source_hash": "e7db60f4b5ab4157",
+      "text": "Stworzona do wiercenia i wkręcania w drewnie, murze i stali, ta wiertarko-wkrętarka wytrzyma codzienną pracę na budowie. Specyfikacja: 18 V, akumulatorowa."
+    },
+    "product.HY-CDD-004.name": {
+      "source_hash": "7583e0ff8e5dcff6",
+      "text": "Wiertarko-wkrętarka Yardline Pro 18 V, akumulatorowa"
+    },
+    "product.HY-CDD-004.short_description": {
+      "source_hash": "4f58f965414490e3",
+      "text": "Wiertarko-wkrętarka do wiercenia i wkręcania w drewnie, murze i stali, wytrzymała na codzienną pracę na budowie. Specyfikacja: 18 V, akumulatorowa."
+    },
+    "product.HY-CDD-005.name": {
+      "source_hash": "1d12b3848ccb3481",
+      "text": "Wiertarko-wkrętarka Fellcraft Pro, akumulatorowa"
+    },
+    "product.HY-CDD-005.short_description": {
+      "source_hash": "af90cd8d13be22bd",
+      "text": "Nasza wiertarko-wkrętarka Fellcraft nadaje się do wiercenia i wkręcania w drewnie, murze i stali, a przy tym wytrzyma codzienną pracę na budowie. Specyfikacja: akumulatorowa."
+    },
+    "product.HY-CDD-006.name": {
+      "source_hash": "722894da9cf00a5d",
+      "text": "Wiertarko-wkrętarka Brackwater Pro 40 V, akumulatorowa"
+    },
+    "product.HY-CDD-006.short_description": {
+      "source_hash": "643de74bc373b1e1",
+      "text": "Do wiercenia i wkręcania w drewnie, murze i stali: wiertarko-wkrętarka, która wytrzyma codzienną pracę na budowie. Specyfikacja: 40 V, akumulatorowa."
+    },
+    "product.HY-CDD-007.name": {
+      "source_hash": "0f7ace5e29a28902",
+      "text": "Wiertarko-wkrętarka Brandt Plus 12 V, akumulatorowa"
+    },
+    "product.HY-CDD-007.short_description": {
+      "source_hash": "4d8644fafb2c4695",
+      "text": "Nasza wiertarko-wkrętarka Brandt nadaje się do wiercenia i wkręcania w drewnie, murze i stali, a przy tym jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 12 V, akumulatorowa."
+    },
+    "product.HY-CDD-008.name": {
+      "source_hash": "ca2d9988fcacea4f",
+      "text": "Wiertarko-wkrętarka Yardline Plus 40 V, akumulatorowa"
+    },
+    "product.HY-CDD-008.short_description": {
+      "source_hash": "72fa1a7a0cab154b",
+      "text": "Do wiercenia i wkręcania w drewnie, murze i stali: wiertarko-wkrętarka, która jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 40 V, akumulatorowa."
+    },
+    "product.HY-CDD-009.name": {
+      "source_hash": "459e6ac77f654854",
+      "text": "Wiertarko-wkrętarka Fellcraft Pro 230 V, sieciowa"
+    },
+    "product.HY-CDD-009.short_description": {
+      "source_hash": "35085af391546083",
+      "text": "Nasza wiertarko-wkrętarka Fellcraft nadaje się do wiercenia i wkręcania w drewnie, murze i stali, a przy tym jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 230 V, sieciowa."
+    },
+    "product.HY-CDD-010.name": {
+      "source_hash": "e9479fc38701c857",
+      "text": "Wiertarko-wkrętarka Brackwater Trade 40 V, akumulatorowa"
+    },
+    "product.HY-CDD-010.short_description": {
+      "source_hash": "72fa1a7a0cab154b",
+      "text": "Do wiercenia i wkręcania w drewnie, murze i stali: wiertarko-wkrętarka, która jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 40 V, akumulatorowa."
+    },
+    "product.HY-CDD-011.name": {
+      "source_hash": "2dff289b325332f3",
+      "text": "Wiertarko-wkrętarka Stonerow Plus 230 V, sieciowa"
+    },
+    "product.HY-CDD-011.short_description": {
+      "source_hash": "b30b16ffac4d8060",
+      "text": "Nasza wiertarko-wkrętarka Stonerow nadaje się do wiercenia i wkręcania w drewnie, murze i stali, a przy tym jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 230 V, sieciowa."
+    },
+    "product.HY-CDD-012.name": {
+      "source_hash": "ac69c1d81893f6ac",
+      "text": "Wiertarko-wkrętarka Brandt Plus 18 V, akumulatorowa"
+    },
+    "product.HY-CDD-012.short_description": {
+      "source_hash": "927e976a171eb7f8",
+      "text": "Do wiercenia i wkręcania w drewnie, murze i stali: wiertarko-wkrętarka, która jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 18 V, akumulatorowa."
+    },
+    "product.HY-CM-001.name": {
+      "source_hash": "2556c7a323ac236c",
+      "text": "Sucha mieszanka cementowa Brandt Trade 15,2 L"
+    },
+    "product.HY-CM-001.short_description": {
+      "source_hash": "33f72f839f1e6ad5",
+      "text": "Stworzona do murowania, tynkowania i drobnych napraw betonu, ta sucha mieszanka cementowa jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 15,2 L."
+    },
+    "product.HY-CM-002.name": {
+      "source_hash": "526a5aa6fbb3ff58",
+      "text": "Sucha mieszanka cementowa Yardline Trade 12,9 L"
+    },
+    "product.HY-CM-002.short_description": {
+      "source_hash": "b9ccbafe7db3d7db",
+      "text": "Sucha mieszanka cementowa do murowania, tynkowania i drobnych napraw betonu, łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 12,9 L."
+    },
+    "product.HY-CM-003.name": {
+      "source_hash": "efc565ae9d1b0cea",
+      "text": "Sucha mieszanka cementowa Fellcraft Trade 1,5 L"
+    },
+    "product.HY-CM-003.short_description": {
+      "source_hash": "8741a2ec19de52a2",
+      "text": "Nasza sucha mieszanka cementowa Fellcraft nadaje się do murowania, tynkowania i drobnych napraw betonu, a przy tym jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 1,5 L."
+    },
+    "product.HY-CM-004.name": {
+      "source_hash": "50a518389bb952ac",
+      "text": "Sucha mieszanka cementowa Brackwater Trade 19,8 L"
+    },
+    "product.HY-CM-004.short_description": {
+      "source_hash": "eedb12c6769ba922",
+      "text": "Do murowania, tynkowania i drobnych napraw betonu: sucha mieszanka cementowa, która jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 19,8 L."
+    },
+    "product.HY-CM-005.name": {
+      "source_hash": "ba29206e8f5a0abb",
+      "text": "Sucha mieszanka cementowa Stonerow Trade 9,7 L"
+    },
+    "product.HY-CM-005.short_description": {
+      "source_hash": "e9650a5c6f5c47ec",
+      "text": "Stworzona do murowania, tynkowania i drobnych napraw betonu, ta sucha mieszanka cementowa wytrzyma codzienną pracę na budowie. Specyfikacja: 9,7 L."
+    },
+    "product.HY-CM-006.name": {
+      "source_hash": "d239fa735715619e",
+      "text": "Sucha mieszanka cementowa Brandt Site 10,4 L"
+    },
+    "product.HY-CM-006.short_description": {
+      "source_hash": "63fe3db88bb4782f",
+      "text": "Sucha mieszanka cementowa do murowania, tynkowania i drobnych napraw betonu, wytrzymała na codzienną pracę na budowie. Specyfikacja: 10,4 L."
+    },
+    "product.HY-CM-007.name": {
+      "source_hash": "5a82316925af3c14",
+      "text": "Sucha mieszanka cementowa Fellcraft Trade 3,4 L"
+    },
+    "product.HY-CM-007.short_description": {
+      "source_hash": "31d65d0eacbff5cb",
+      "text": "Stworzona do murowania, tynkowania i drobnych napraw betonu, ta sucha mieszanka cementowa jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 3,4 L."
+    },
+    "product.HY-CM-008.name": {
+      "source_hash": "741893869249ea32",
+      "text": "Sucha mieszanka cementowa Brackwater Trade 8,5 L"
+    },
+    "product.HY-CM-008.short_description": {
+      "source_hash": "a67904879901d454",
+      "text": "Sucha mieszanka cementowa do murowania, tynkowania i drobnych napraw betonu, łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 8,5 L."
+    },
+    "product.HY-CM-009.name": {
+      "source_hash": "e61a9b5d5737921e",
+      "text": "Sucha mieszanka cementowa Stonerow Trade 7,6 L"
+    },
+    "product.HY-CM-009.short_description": {
+      "source_hash": "78cff8c35a16d11a",
+      "text": "Stworzona do murowania, tynkowania i drobnych napraw betonu, ta sucha mieszanka cementowa jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 7,6 L."
+    },
+    "product.HY-CM-010.name": {
+      "source_hash": "3c6077dc9898423a",
+      "text": "Sucha mieszanka cementowa Brandt Trade 12,2 L"
+    },
+    "product.HY-CM-010.short_description": {
+      "source_hash": "412df27dc94ad776",
+      "text": "Sucha mieszanka cementowa do murowania, tynkowania i drobnych napraw betonu, łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 12,2 L."
+    },
+    "product.HY-CM-011.name": {
+      "source_hash": "644919b5eddb020d",
+      "text": "Sucha mieszanka cementowa Yardline Trade 7,4 L"
+    },
+    "product.HY-CM-011.short_description": {
+      "source_hash": "66edbaf0b9bf931a",
+      "text": "Stworzona do murowania, tynkowania i drobnych napraw betonu, ta sucha mieszanka cementowa jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 7,4 L."
+    },
+    "product.HY-CM-012.name": {
+      "source_hash": "a585110f3ef0d57b",
+      "text": "Sucha mieszanka cementowa Fellcraft Trade 7,4 L"
+    },
+    "product.HY-CM-012.short_description": {
+      "source_hash": "9702fcf42b85cdf0",
+      "text": "Sucha mieszanka cementowa do murowania, tynkowania i drobnych napraw betonu, łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 7,4 L."
+    },
+    "product.HY-D-001.name": {
+      "source_hash": "ce85b5297efdc5ea",
+      "text": "Deska tarasowa lub zestaw Brackwater Trade 2062 mm"
+    },
+    "product.HY-D-001.short_description": {
+      "source_hash": "14c93cad8dfab28b",
+      "text": "Nasza deska tarasowa lub zestaw Brackwater nadaje się do patio, podwyższonych tarasów i ścieżek ogrodowych, a przy tym ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 2062 mm."
+    },
+    "product.HY-D-002.name": {
+      "source_hash": "aed5537bac4e654b",
+      "text": "Deska tarasowa lub zestaw Stonerow Trade 1065 mm"
+    },
+    "product.HY-D-002.short_description": {
+      "source_hash": "57677f24c9e71705",
+      "text": "Do patio, podwyższonych tarasów i ścieżek ogrodowych: deska tarasowa lub zestaw, która ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 1065 mm."
+    },
+    "product.HY-D-003.name": {
+      "source_hash": "bbfdf72b13e9101b",
+      "text": "Deska tarasowa lub zestaw Brandt Site 1658 mm"
+    },
+    "product.HY-D-003.short_description": {
+      "source_hash": "c3bf14b4af5c2650",
+      "text": "Stworzona do patio, podwyższonych tarasów i ścieżek ogrodowych, ta deska tarasowa lub zestaw jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 1658 mm."
+    },
+    "product.HY-D-004.name": {
+      "source_hash": "004c9b5e68ac98e2",
+      "text": "Deska tarasowa lub zestaw Yardline Site 2689 mm"
+    },
+    "product.HY-D-004.short_description": {
+      "source_hash": "4477f001f15780ff",
+      "text": "Deska tarasowa lub zestaw do patio, podwyższonych tarasów i ścieżek ogrodowych, łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 2689 mm."
+    },
+    "product.HY-D-005.name": {
+      "source_hash": "7e79dacdb360051e",
+      "text": "Deska tarasowa lub zestaw Fellcraft Site 1288 mm"
+    },
+    "product.HY-D-005.short_description": {
+      "source_hash": "0cccd8dba2ef4fd9",
+      "text": "Nasza deska tarasowa lub zestaw Fellcraft nadaje się do patio, podwyższonych tarasów i ścieżek ogrodowych, a przy tym jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 1288 mm."
+    },
+    "product.HY-D-006.name": {
+      "source_hash": "519a32aff883d506",
+      "text": "Deska tarasowa lub zestaw Brackwater Site 2542 mm"
+    },
+    "product.HY-D-006.short_description": {
+      "source_hash": "83ca9b65ba5ba692",
+      "text": "Do patio, podwyższonych tarasów i ścieżek ogrodowych: deska tarasowa lub zestaw, która jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 2542 mm."
+    },
+    "product.HY-D-007.name": {
+      "source_hash": "80bcf9183b408420",
+      "text": "Deska tarasowa lub zestaw Brandt Trade 1234 mm"
+    },
+    "product.HY-D-007.short_description": {
+      "source_hash": "15006f4b4a61c8f0",
+      "text": "Nasza deska tarasowa lub zestaw Brandt nadaje się do patio, podwyższonych tarasów i ścieżek ogrodowych, a przy tym ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 1234 mm."
+    },
+    "product.HY-D-008.name": {
+      "source_hash": "73de19ec3be50ede",
+      "text": "Deska tarasowa lub zestaw Yardline Trade 2675 mm"
+    },
+    "product.HY-D-008.short_description": {
+      "source_hash": "ac1d51dc8429a284",
+      "text": "Do patio, podwyższonych tarasów i ścieżek ogrodowych: deska tarasowa lub zestaw, która ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 2675 mm."
+    },
+    "product.HY-D-009.name": {
+      "source_hash": "ce847fda543c58d6",
+      "text": "Deska tarasowa lub zestaw Fellcraft Site 2719 mm"
+    },
+    "product.HY-D-009.short_description": {
+      "source_hash": "922790690f290a44",
+      "text": "Nasza deska tarasowa lub zestaw Fellcraft nadaje się do patio, podwyższonych tarasów i ścieżek ogrodowych, a przy tym ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 2719 mm."
+    },
+    "product.HY-D-010.name": {
+      "source_hash": "5888960200c3a088",
+      "text": "Deska tarasowa lub zestaw Brackwater Site 1907 mm"
+    },
+    "product.HY-D-010.short_description": {
+      "source_hash": "47423b4e6d2a00e3",
+      "text": "Do patio, podwyższonych tarasów i ścieżek ogrodowych: deska tarasowa lub zestaw, która ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 1907 mm."
+    },
+    "product.HY-D-011.name": {
+      "source_hash": "eeeba0646ba6425c",
+      "text": "Deska tarasowa lub zestaw Stonerow Trade 1160 mm"
+    },
+    "product.HY-D-011.short_description": {
+      "source_hash": "587aee03ce7656e5",
+      "text": "Nasza deska tarasowa lub zestaw Stonerow nadaje się do patio, podwyższonych tarasów i ścieżek ogrodowych, a przy tym ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 1160 mm."
+    },
+    "product.HY-D-012.name": {
+      "source_hash": "e1a15c3579c659c3",
+      "text": "Deska tarasowa lub zestaw Brandt Trade 1337 mm"
+    },
+    "product.HY-D-012.short_description": {
+      "source_hash": "a391fd4f4e65b900",
+      "text": "Do patio, podwyższonych tarasów i ścieżek ogrodowych: deska tarasowa lub zestaw, która ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 1337 mm."
+    },
+    "product.HY-HGT-001.name": {
+      "source_hash": "6f5a7d16bbf46d64",
+      "text": "Ręczne narzędzie ogrodowe Stonerow Site, rozmiar kompaktowy"
+    },
+    "product.HY-HGT-001.short_description": {
+      "source_hash": "64100006c08b47aa",
+      "text": "Stworzone do kopania, przycinania i porządków w ogrodzie, to ręczne narzędzie ogrodowe wytrzyma codzienną pracę na budowie. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-HGT-002.name": {
+      "source_hash": "0aace6b8f267e6fc",
+      "text": "Ręczne narzędzie ogrodowe Brandt Compact, rozmiar duży"
+    },
+    "product.HY-HGT-002.short_description": {
+      "source_hash": "07441e72255ac504",
+      "text": "Ręczne narzędzie ogrodowe do kopania, przycinania i porządków w ogrodzie, wytrzymałe na codzienną pracę na budowie. Specyfikacja: Duży."
+    },
+    "product.HY-HGT-003.name": {
+      "source_hash": "dc9bce123a440b99",
+      "text": "Ręczne narzędzie ogrodowe Yardline Compact, rozmiar bardzo duży"
+    },
+    "product.HY-HGT-003.short_description": {
+      "source_hash": "c16ac3623b5ad34c",
+      "text": "Nasze ręczne narzędzie ogrodowe Yardline nadaje się do kopania, przycinania i porządków w ogrodzie, a przy tym wytrzyma codzienną pracę na budowie. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-HGT-004.name": {
+      "source_hash": "39a5398120fdf82b",
+      "text": "Ręczne narzędzie ogrodowe Fellcraft Compact, rozmiar bardzo duży"
+    },
+    "product.HY-HGT-004.short_description": {
+      "source_hash": "212e9da3ab822a22",
+      "text": "Do kopania, przycinania i porządków w ogrodzie: ręczne narzędzie ogrodowe, które wytrzyma codzienną pracę na budowie. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-HGT-005.name": {
+      "source_hash": "a9a83faf4bcfd8f8",
+      "text": "Ręczne narzędzie ogrodowe Brackwater Compact, rozmiar kompaktowy"
+    },
+    "product.HY-HGT-005.short_description": {
+      "source_hash": "ab5f771c292ef5a0",
+      "text": "Stworzone do kopania, przycinania i porządków w ogrodzie, to ręczne narzędzie ogrodowe jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-HGT-006.name": {
+      "source_hash": "0a5edd219d408df8",
+      "text": "Ręczne narzędzie ogrodowe Stonerow Compact, rozmiar bardzo duży"
+    },
+    "product.HY-HGT-006.short_description": {
+      "source_hash": "d2d023251f5dd3dd",
+      "text": "Ręczne narzędzie ogrodowe do kopania, przycinania i porządków w ogrodzie, niezawodny wybór dla fachowców i wymagających majsterkowiczów. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-HGT-007.name": {
+      "source_hash": "765cee47a612823a",
+      "text": "Ręczne narzędzie ogrodowe Yardline Site, rozmiar duży"
+    },
+    "product.HY-HGT-007.short_description": {
+      "source_hash": "ee811e32314afa80",
+      "text": "Stworzone do kopania, przycinania i porządków w ogrodzie, to ręczne narzędzie ogrodowe wytrzyma codzienną pracę na budowie. Specyfikacja: Duży."
+    },
+    "product.HY-HGT-008.name": {
+      "source_hash": "cceb65a737a4ec4b",
+      "text": "Ręczne narzędzie ogrodowe Fellcraft Compact, rozmiar kompaktowy"
+    },
+    "product.HY-HGT-008.short_description": {
+      "source_hash": "3fd1a47c8fed9a6c",
+      "text": "Ręczne narzędzie ogrodowe do kopania, przycinania i porządków w ogrodzie, wytrzymałe na codzienną pracę na budowie. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-HGT-009.name": {
+      "source_hash": "2976dcb0f2f51dbb",
+      "text": "Ręczne narzędzie ogrodowe Brackwater Compact, rozmiar standardowy"
+    },
+    "product.HY-HGT-009.short_description": {
+      "source_hash": "c5de5e606bde2030",
+      "text": "Stworzone do kopania, przycinania i porządków w ogrodzie, to ręczne narzędzie ogrodowe wytrzyma codzienną pracę na budowie. Specyfikacja: Standardowy."
+    },
+    "product.HY-HGT-010.name": {
+      "source_hash": "5621fb3d1dcf0ff8",
+      "text": "Ręczne narzędzie ogrodowe Stonerow Compact, rozmiar kompaktowy"
+    },
+    "product.HY-HGT-010.short_description": {
+      "source_hash": "3fd1a47c8fed9a6c",
+      "text": "Ręczne narzędzie ogrodowe do kopania, przycinania i porządków w ogrodzie, wytrzymałe na codzienną pracę na budowie. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-HGT-011.name": {
+      "source_hash": "76da4b0e04ee433c",
+      "text": "Ręczne narzędzie ogrodowe Brandt Site, rozmiar standardowy"
+    },
+    "product.HY-HGT-011.short_description": {
+      "source_hash": "c5de5e606bde2030",
+      "text": "Stworzone do kopania, przycinania i porządków w ogrodzie, to ręczne narzędzie ogrodowe wytrzyma codzienną pracę na budowie. Specyfikacja: Standardowy."
+    },
+    "product.HY-HGT-012.name": {
+      "source_hash": "79f6081b6ecb3a1e",
+      "text": "Ręczne narzędzie ogrodowe Yardline Plus, rozmiar bardzo duży"
+    },
+    "product.HY-HGT-012.short_description": {
+      "source_hash": "bda284f6c80709f2",
+      "text": "Ręczne narzędzie ogrodowe do kopania, przycinania i porządków w ogrodzie, wytrzymałe na codzienną pracę na budowie. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-HT-001.name": {
+      "source_hash": "bbb9b922d67684ca",
+      "text": "Narzędzie ręczne Brandt Site, rozmiar standardowy"
+    },
+    "product.HY-HT-001.short_description": {
+      "source_hash": "521ead17e73c6fc7",
+      "text": "Nasze narzędzie ręczne Brandt nadaje się do codziennego wyposażenia busa, a przy tym ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Standardowy."
+    },
+    "product.HY-HT-002.name": {
+      "source_hash": "237f58f6d9e477d5",
+      "text": "Narzędzie ręczne Yardline Site, rozmiar bardzo duży"
+    },
+    "product.HY-HT-002.short_description": {
+      "source_hash": "036a0f2c3d0eb990",
+      "text": "Do codziennego wyposażenia busa: narzędzie ręczne, które ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-HT-003.name": {
+      "source_hash": "135924609784aaf5",
+      "text": "Narzędzie ręczne Fellcraft Site, rozmiar duży"
+    },
+    "product.HY-HT-003.short_description": {
+      "source_hash": "d896ce782ad797ab",
+      "text": "Stworzone do codziennego wyposażenia busa, to narzędzie ręczne jest łatwe w użyciu i proste w przechowywaniu. Specyfikacja: Duży."
+    },
+    "product.HY-HT-004.name": {
+      "source_hash": "e4d1b2800544fc60",
+      "text": "Narzędzie ręczne Brackwater Site, rozmiar duży"
+    },
+    "product.HY-HT-004.short_description": {
+      "source_hash": "45dcb6e3248bab54",
+      "text": "Narzędzie ręczne do codziennego wyposażenia busa, łatwe w użyciu i proste w przechowywaniu. Specyfikacja: Duży."
+    },
+    "product.HY-HT-005.name": {
+      "source_hash": "cdbaf34ecc70e156",
+      "text": "Narzędzie ręczne Stonerow Site, rozmiar duży"
+    },
+    "product.HY-HT-005.short_description": {
+      "source_hash": "0c4cc5e395a09620",
+      "text": "Nasze narzędzie ręczne Stonerow nadaje się do codziennego wyposażenia busa, a przy tym jest łatwe w użyciu i proste w przechowywaniu. Specyfikacja: Duży."
+    },
+    "product.HY-HT-006.name": {
+      "source_hash": "bf61f1d758f3f379",
+      "text": "Narzędzie ręczne Brandt Compact"
+    },
+    "product.HY-HT-006.short_description": {
+      "source_hash": "ec1a615aea60c0f1",
+      "text": "Do codziennego wyposażenia busa: narzędzie ręczne, które jest łatwe w użyciu i proste w przechowywaniu."
+    },
+    "product.HY-HT-007.name": {
+      "source_hash": "bd14d3901bf0c38c",
+      "text": "Narzędzie ręczne Fellcraft Site, rozmiar bardzo duży"
+    },
+    "product.HY-HT-007.short_description": {
+      "source_hash": "044888b7d10a0ff9",
+      "text": "Nasze narzędzie ręczne Fellcraft nadaje się do codziennego wyposażenia busa, a przy tym ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-HT-008.name": {
+      "source_hash": "a9dcdf24960cb9b6",
+      "text": "Narzędzie ręczne Brackwater Site, rozmiar standardowy"
+    },
+    "product.HY-HT-008.short_description": {
+      "source_hash": "e77f620d68e3a658",
+      "text": "Do codziennego wyposażenia busa: narzędzie ręczne, które ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Standardowy."
+    },
+    "product.HY-HT-009.name": {
+      "source_hash": "2df5c05b6732a1b0",
+      "text": "Narzędzie ręczne Stonerow Site, rozmiar kompaktowy"
+    },
+    "product.HY-HT-009.short_description": {
+      "source_hash": "9c26abed712dcf21",
+      "text": "Nasze narzędzie ręczne Stonerow nadaje się do codziennego wyposażenia busa, a przy tym ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-HT-010.name": {
+      "source_hash": "7272b72ec91f018d",
+      "text": "Narzędzie ręczne Brandt Compact, rozmiar standardowy"
+    },
+    "product.HY-HT-010.short_description": {
+      "source_hash": "e77f620d68e3a658",
+      "text": "Do codziennego wyposażenia busa: narzędzie ręczne, które ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Standardowy."
+    },
+    "product.HY-HT-011.name": {
+      "source_hash": "a407dd710a604477",
+      "text": "Narzędzie ręczne Yardline Site, rozmiar kompaktowy"
+    },
+    "product.HY-HT-011.short_description": {
+      "source_hash": "6e68d3ff617cb41d",
+      "text": "Nasze narzędzie ręczne Yardline nadaje się do codziennego wyposażenia busa, a przy tym ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-HT-012.name": {
+      "source_hash": "401366075f32737c",
+      "text": "Narzędzie ręczne Fellcraft Compact, rozmiar duży"
+    },
+    "product.HY-HT-012.short_description": {
+      "source_hash": "f46b214a95a3256b",
+      "text": "Do codziennego wyposażenia busa: narzędzie ręczne, które ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Duży."
+    },
+    "product.HY-I-001.name": {
+      "source_hash": "0505a44a0da216ad",
+      "text": "Mata lub płyta izolacyjna Fellcraft Compact, rozmiar kompaktowy"
+    },
+    "product.HY-I-001.short_description": {
+      "source_hash": "b19a448497040374",
+      "text": "Stworzona do ocieplania poddaszy, ścian szczelinowych i podłóg, ta mata lub płyta izolacyjna ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-I-002.name": {
+      "source_hash": "73bc7bf1f5f4dc0d",
+      "text": "Mata lub płyta izolacyjna Brackwater Compact, rozmiar duży"
+    },
+    "product.HY-I-002.short_description": {
+      "source_hash": "6d49a99ee2c9aa52",
+      "text": "Mata lub płyta izolacyjna do ocieplania poddaszy, ścian szczelinowych i podłóg, w cenie dopasowanej do ekip kupujących w większych ilościach. Specyfikacja: Duży."
+    },
+    "product.HY-I-003.name": {
+      "source_hash": "2f959cbe24edb3cc",
+      "text": "Mata lub płyta izolacyjna Stonerow Compact, rozmiar bardzo duży"
+    },
+    "product.HY-I-003.short_description": {
+      "source_hash": "a9ec78c8811c6709",
+      "text": "Nasza mata lub płyta izolacyjna Stonerow nadaje się do ocieplania poddaszy, ścian szczelinowych i podłóg, a przy tym ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-I-004.name": {
+      "source_hash": "9ad6484c96ae4996",
+      "text": "Mata lub płyta izolacyjna Brandt Plus, rozmiar bardzo duży"
+    },
+    "product.HY-I-004.short_description": {
+      "source_hash": "1e940f319c457bd0",
+      "text": "Do ocieplania poddaszy, ścian szczelinowych i podłóg: mata lub płyta izolacyjna, która ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-I-005.name": {
+      "source_hash": "2065c65e40b6f69b",
+      "text": "Mata lub płyta izolacyjna Yardline Plus, rozmiar kompaktowy"
+    },
+    "product.HY-I-005.short_description": {
+      "source_hash": "073eaa77b64c6cf0",
+      "text": "Stworzona do ocieplania poddaszy, ścian szczelinowych i podłóg, ta mata lub płyta izolacyjna jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-I-006.name": {
+      "source_hash": "390ef5721c877780",
+      "text": "Mata lub płyta izolacyjna Fellcraft Plus"
+    },
+    "product.HY-I-006.short_description": {
+      "source_hash": "d2a7e90a24e944bb",
+      "text": "Mata lub płyta izolacyjna do ocieplania poddaszy, ścian szczelinowych i podłóg, łatwa w użyciu i prosta w przechowywaniu."
+    },
+    "product.HY-I-007.name": {
+      "source_hash": "cfdc8d3ce184e1f8",
+      "text": "Mata lub płyta izolacyjna Stonerow Compact, rozmiar duży"
+    },
+    "product.HY-I-007.short_description": {
+      "source_hash": "5a907037d59cda1d",
+      "text": "Stworzona do ocieplania poddaszy, ścian szczelinowych i podłóg, ta mata lub płyta izolacyjna ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Duży."
+    },
+    "product.HY-I-008.name": {
+      "source_hash": "1a22b1db0b1af630",
+      "text": "Mata lub płyta izolacyjna Brandt Compact, rozmiar kompaktowy"
+    },
+    "product.HY-I-008.short_description": {
+      "source_hash": "4298f9949ee3216b",
+      "text": "Mata lub płyta izolacyjna do ocieplania poddaszy, ścian szczelinowych i podłóg, w cenie dopasowanej do ekip kupujących w większych ilościach. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-I-009.name": {
+      "source_hash": "5ce34d8aec1551d8",
+      "text": "Mata lub płyta izolacyjna Yardline Compact, rozmiar standardowy"
+    },
+    "product.HY-I-009.short_description": {
+      "source_hash": "049f377633cfd983",
+      "text": "Stworzona do ocieplania poddaszy, ścian szczelinowych i podłóg, ta mata lub płyta izolacyjna ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Standardowy."
+    },
+    "product.HY-I-010.name": {
+      "source_hash": "d487b9a496dd4587",
+      "text": "Mata lub płyta izolacyjna Fellcraft Plus, rozmiar kompaktowy"
+    },
+    "product.HY-I-010.short_description": {
+      "source_hash": "4298f9949ee3216b",
+      "text": "Mata lub płyta izolacyjna do ocieplania poddaszy, ścian szczelinowych i podłóg, w cenie dopasowanej do ekip kupujących w większych ilościach. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-I-011.name": {
+      "source_hash": "b637afb644c8b932",
+      "text": "Mata lub płyta izolacyjna Brackwater Compact, rozmiar standardowy"
+    },
+    "product.HY-I-011.short_description": {
+      "source_hash": "049f377633cfd983",
+      "text": "Stworzona do ocieplania poddaszy, ścian szczelinowych i podłóg, ta mata lub płyta izolacyjna ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Standardowy."
+    },
+    "product.HY-I-012.name": {
+      "source_hash": "3182d7fe76a915c0",
+      "text": "Mata lub płyta izolacyjna Stonerow Plus, rozmiar bardzo duży"
+    },
+    "product.HY-I-012.short_description": {
+      "source_hash": "9c968bb410efaed0",
+      "text": "Mata lub płyta izolacyjna do ocieplania poddaszy, ścian szczelinowych i podłóg, w cenie dopasowanej do ekip kupujących w większych ilościach. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-IL-001.name": {
+      "source_hash": "bacdd62949906229",
+      "text": "Oprawa oświetleniowa wewnętrzna Yardline Plus 2110 mm"
+    },
+    "product.HY-IL-001.short_description": {
+      "source_hash": "7092c30ef4bf7651",
+      "text": "Nasza oprawa oświetleniowa wewnętrzna Yardline nadaje się do kuchni, korytarzy i salonów, a przy tym jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 2110 mm."
+    },
+    "product.HY-IL-002.name": {
+      "source_hash": "a04fde0d00bdeb47",
+      "text": "Oprawa oświetleniowa wewnętrzna Fellcraft Plus 2087 mm"
+    },
+    "product.HY-IL-002.short_description": {
+      "source_hash": "13a1e440aac25cf5",
+      "text": "Do kuchni, korytarzy i salonów: oprawa oświetleniowa wewnętrzna, która jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 2087 mm."
+    },
+    "product.HY-IL-003.name": {
+      "source_hash": "bfa05c0da08aa008",
+      "text": "Oprawa oświetleniowa wewnętrzna Brackwater Plus 2016 mm"
+    },
+    "product.HY-IL-003.short_description": {
+      "source_hash": "8805f3accd245c68",
+      "text": "Stworzona do kuchni, korytarzy i salonów, ta oprawa oświetleniowa wewnętrzna wytrzyma codzienną pracę na budowie. Specyfikacja: 2016 mm."
+    },
+    "product.HY-IL-004.name": {
+      "source_hash": "82ca2be55100df56",
+      "text": "Oprawa oświetleniowa wewnętrzna Stonerow Plus 1985 mm"
+    },
+    "product.HY-IL-004.short_description": {
+      "source_hash": "d2f53f1dc0e42c4d",
+      "text": "Oprawa oświetleniowa wewnętrzna do kuchni, korytarzy i salonów, wytrzymała na codzienną pracę na budowie. Specyfikacja: 1985 mm."
+    },
+    "product.HY-IL-005.name": {
+      "source_hash": "96a8a261e1f2a333",
+      "text": "Oprawa oświetleniowa wewnętrzna Brandt Pro 2052 mm"
+    },
+    "product.HY-IL-005.short_description": {
+      "source_hash": "b693cf6188228a78",
+      "text": "Nasza oprawa oświetleniowa wewnętrzna Brandt nadaje się do kuchni, korytarzy i salonów, a przy tym wytrzyma codzienną pracę na budowie. Specyfikacja: 2052 mm."
+    },
+    "product.HY-IL-006.name": {
+      "source_hash": "9a59f03c36a6fdc5",
+      "text": "Oprawa oświetleniowa wewnętrzna Yardline Pro 2075 mm"
+    },
+    "product.HY-IL-006.short_description": {
+      "source_hash": "cbd60177dc390523",
+      "text": "Do kuchni, korytarzy i salonów: oprawa oświetleniowa wewnętrzna, która wytrzyma codzienną pracę na budowie. Specyfikacja: 2075 mm."
+    },
+    "product.HY-IL-007.name": {
+      "source_hash": "73795a697634fd52",
+      "text": "Oprawa oświetleniowa wewnętrzna Brackwater Plus 2002 mm"
+    },
+    "product.HY-IL-007.short_description": {
+      "source_hash": "b63f87b72963a1b9",
+      "text": "Nasza oprawa oświetleniowa wewnętrzna Brackwater nadaje się do kuchni, korytarzy i salonów, a przy tym jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 2002 mm."
+    },
+    "product.HY-IL-008.name": {
+      "source_hash": "19b6db26216db64d",
+      "text": "Oprawa oświetleniowa wewnętrzna Stonerow Plus 2017 mm"
+    },
+    "product.HY-IL-008.short_description": {
+      "source_hash": "c3cdc73a73a9086b",
+      "text": "Do kuchni, korytarzy i salonów: oprawa oświetleniowa wewnętrzna, która jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 2017 mm."
+    },
+    "product.HY-IL-009.name": {
+      "source_hash": "fe933562f084132f",
+      "text": "Oprawa oświetleniowa wewnętrzna Brandt Plus 1997 mm"
+    },
+    "product.HY-IL-009.short_description": {
+      "source_hash": "946431555fb5e008",
+      "text": "Nasza oprawa oświetleniowa wewnętrzna Brandt nadaje się do kuchni, korytarzy i salonów, a przy tym jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 1997 mm."
+    },
+    "product.HY-IL-010.name": {
+      "source_hash": "eeaeabdd7eeec2e4",
+      "text": "Oprawa oświetleniowa wewnętrzna Yardline Plus 2088 mm"
+    },
+    "product.HY-IL-010.short_description": {
+      "source_hash": "99828de6e272189f",
+      "text": "Do kuchni, korytarzy i salonów: oprawa oświetleniowa wewnętrzna, która jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 2088 mm."
+    },
+    "product.HY-IL-011.name": {
+      "source_hash": "382476a7f6135b94",
+      "text": "Oprawa oświetleniowa wewnętrzna Fellcraft Plus 1984 mm"
+    },
+    "product.HY-IL-011.short_description": {
+      "source_hash": "c236f3dcf13be2d0",
+      "text": "Nasza oprawa oświetleniowa wewnętrzna Fellcraft nadaje się do kuchni, korytarzy i salonów, a przy tym jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 1984 mm."
+    },
+    "product.HY-IL-012.name": {
+      "source_hash": "b23596d3a9b3a211",
+      "text": "Oprawa oświetleniowa wewnętrzna Brackwater Plus 1986 mm"
+    },
+    "product.HY-IL-012.short_description": {
+      "source_hash": "d943bceabf879c7f",
+      "text": "Do kuchni, korytarzy i salonów: oprawa oświetleniowa wewnętrzna, która jest łatwa w użyciu i prosta w przechowywaniu. Specyfikacja: 1986 mm."
+    },
+    "product.HY-IWP-001.name": {
+      "source_hash": "7ca41c3fac8c92b8",
+      "text": "Farba emulsyjna wewnętrzna Fellcraft Plus 5,9 L"
+    },
+    "product.HY-IWP-001.short_description": {
+      "source_hash": "266b9e07c7be50fa",
+      "text": "Nasza farba emulsyjna wewnętrzna Fellcraft nadaje się do malowania ścian i sufitów we wnętrzach, a przy tym jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 5,9 L."
+    },
+    "product.HY-IWP-002.name": {
+      "source_hash": "6540287bb51e40b6",
+      "text": "Farba emulsyjna wewnętrzna Brackwater Plus 19,5 L"
+    },
+    "product.HY-IWP-002.short_description": {
+      "source_hash": "99b275cae6aa5787",
+      "text": "Do malowania ścian i sufitów we wnętrzach: farba emulsyjna wewnętrzna, która jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 19,5 L."
+    },
+    "product.HY-IWP-003.name": {
+      "source_hash": "e461ab7f1c649993",
+      "text": "Farba emulsyjna wewnętrzna Stonerow Plus 5,6 L"
+    },
+    "product.HY-IWP-003.short_description": {
+      "source_hash": "0d4495ae3ea6e45a",
+      "text": "Stworzona do malowania ścian i sufitów we wnętrzach, ta farba emulsyjna wewnętrzna ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 5,6 L."
+    },
+    "product.HY-IWP-004.name": {
+      "source_hash": "63725340de99bf2f",
+      "text": "Farba emulsyjna wewnętrzna Brandt Pro 10,9 L"
+    },
+    "product.HY-IWP-004.short_description": {
+      "source_hash": "c542d11b3b6d2957",
+      "text": "Farba emulsyjna wewnętrzna do malowania ścian i sufitów we wnętrzach, w cenie dopasowanej do ekip kupujących w większych ilościach. Specyfikacja: 10,9 L."
+    },
+    "product.HY-IWP-005.name": {
+      "source_hash": "154a81bd1c9217b3",
+      "text": "Farba emulsyjna wewnętrzna Yardline Pro 1,3 L"
+    },
+    "product.HY-IWP-005.short_description": {
+      "source_hash": "c62ad298f50c0d68",
+      "text": "Nasza farba emulsyjna wewnętrzna Yardline nadaje się do malowania ścian i sufitów we wnętrzach, a przy tym ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 1,3 L."
+    },
+    "product.HY-IWP-006.name": {
+      "source_hash": "5a01b27d703584a3",
+      "text": "Farba emulsyjna wewnętrzna Fellcraft Pro 12,9 L"
+    },
+    "product.HY-IWP-006.short_description": {
+      "source_hash": "d20d98cbc99e09be",
+      "text": "Do malowania ścian i sufitów we wnętrzach: farba emulsyjna wewnętrzna, która ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 12,9 L."
+    },
+    "product.HY-IWP-007.name": {
+      "source_hash": "6a8e72326f2babf6",
+      "text": "Farba emulsyjna wewnętrzna Stonerow Plus 14,6 L"
+    },
+    "product.HY-IWP-007.short_description": {
+      "source_hash": "40255c90a1544815",
+      "text": "Nasza farba emulsyjna wewnętrzna Stonerow nadaje się do malowania ścian i sufitów we wnętrzach, a przy tym jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 14,6 L."
+    },
+    "product.HY-IWP-008.name": {
+      "source_hash": "6229472233c43fd0",
+      "text": "Farba emulsyjna wewnętrzna Brandt Plus 16,3 L"
+    },
+    "product.HY-IWP-008.short_description": {
+      "source_hash": "b6058a606c7de505",
+      "text": "Do malowania ścian i sufitów we wnętrzach: farba emulsyjna wewnętrzna, która jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 16,3 L."
+    },
+    "product.HY-IWP-009.name": {
+      "source_hash": "748ceb1b94aab5e5",
+      "text": "Farba emulsyjna wewnętrzna Yardline Plus 8,3 L"
+    },
+    "product.HY-IWP-009.short_description": {
+      "source_hash": "69fcb368a0bfabba",
+      "text": "Nasza farba emulsyjna wewnętrzna Yardline nadaje się do malowania ścian i sufitów we wnętrzach, a przy tym jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 8,3 L."
+    },
+    "product.HY-IWP-010.name": {
+      "source_hash": "063c526d8aab8235",
+      "text": "Farba emulsyjna wewnętrzna Fellcraft Pro 17,1 L"
+    },
+    "product.HY-IWP-010.short_description": {
+      "source_hash": "fc576b00f0c2b687",
+      "text": "Do malowania ścian i sufitów we wnętrzach: farba emulsyjna wewnętrzna, która jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 17,1 L."
+    },
+    "product.HY-IWP-011.name": {
+      "source_hash": "5bf162f048dc2ee5",
+      "text": "Farba emulsyjna wewnętrzna Brackwater Plus 16,5 L"
+    },
+    "product.HY-IWP-011.short_description": {
+      "source_hash": "a03c8d1f5cf45081",
+      "text": "Nasza farba emulsyjna wewnętrzna Brackwater nadaje się do malowania ścian i sufitów we wnętrzach, a przy tym jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 16,5 L."
+    },
+    "product.HY-IWP-012.name": {
+      "source_hash": "65ed34391f9b5393",
+      "text": "Farba emulsyjna wewnętrzna Stonerow Plus 6,4 L"
+    },
+    "product.HY-IWP-012.short_description": {
+      "source_hash": "daf44c957ab76332",
+      "text": "Do malowania ścian i sufitów we wnętrzach: farba emulsyjna wewnętrzna, która jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 6,4 L."
+    },
+    "product.HY-ML-001.name": {
+      "source_hash": "15812ffbd6b31048",
+      "text": "Narzędzie pomiarowe Yardline Compact, rozmiar standardowy"
+    },
+    "product.HY-ML-001.short_description": {
+      "source_hash": "86586c9655337636",
+      "text": "Stworzone do wytyczania, poziomowania i trasowania, to narzędzie pomiarowe wytrzyma codzienną pracę na budowie. Specyfikacja: Standardowy."
+    },
+    "product.HY-ML-002.name": {
+      "source_hash": "8759974534e7e160",
+      "text": "Narzędzie pomiarowe Fellcraft Compact, rozmiar bardzo duży"
+    },
+    "product.HY-ML-002.short_description": {
+      "source_hash": "28d3d653a7f4e6d8",
+      "text": "Narzędzie pomiarowe do wytyczania, poziomowania i trasowania, wytrzymałe na codzienną pracę na budowie. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-ML-003.name": {
+      "source_hash": "7acf25af9175e987",
+      "text": "Narzędzie pomiarowe Brackwater Compact, rozmiar duży"
+    },
+    "product.HY-ML-003.short_description": {
+      "source_hash": "843b14bbe415e9ba",
+      "text": "Nasze narzędzie pomiarowe Brackwater nadaje się do wytyczania, poziomowania i trasowania, a przy tym wytrzyma codzienną pracę na budowie. Specyfikacja: Duży."
+    },
+    "product.HY-ML-004.name": {
+      "source_hash": "df433476f18715ec",
+      "text": "Narzędzie pomiarowe Stonerow Compact, rozmiar duży"
+    },
+    "product.HY-ML-004.short_description": {
+      "source_hash": "a500378551c22389",
+      "text": "Do wytyczania, poziomowania i trasowania: narzędzie pomiarowe, które wytrzyma codzienną pracę na budowie. Specyfikacja: Duży."
+    },
+    "product.HY-ML-005.name": {
+      "source_hash": "e627d36c9a66e6c1",
+      "text": "Narzędzie pomiarowe Brandt Plus"
+    },
+    "product.HY-ML-005.short_description": {
+      "source_hash": "8f90a225e0a46826",
+      "text": "Stworzone do wytyczania, poziomowania i trasowania, to narzędzie pomiarowe jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów."
+    },
+    "product.HY-ML-006.name": {
+      "source_hash": "f5428096dbf8f7b3",
+      "text": "Narzędzie pomiarowe Yardline Plus, rozmiar duży"
+    },
+    "product.HY-ML-006.short_description": {
+      "source_hash": "1e67efd233c341a6",
+      "text": "Narzędzie pomiarowe do wytyczania, poziomowania i trasowania, niezawodny wybór dla fachowców i wymagających majsterkowiczów. Specyfikacja: Duży."
+    },
+    "product.HY-ML-007.name": {
+      "source_hash": "6cbba27b64518406",
+      "text": "Narzędzie pomiarowe Brackwater Compact, rozmiar bardzo duży"
+    },
+    "product.HY-ML-007.short_description": {
+      "source_hash": "98e3de19dc4af690",
+      "text": "Stworzone do wytyczania, poziomowania i trasowania, to narzędzie pomiarowe wytrzyma codzienną pracę na budowie. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-ML-008.name": {
+      "source_hash": "c87fa698f5b81d26",
+      "text": "Narzędzie pomiarowe Stonerow Compact, rozmiar standardowy"
+    },
+    "product.HY-ML-008.short_description": {
+      "source_hash": "2723f34cd4d6f3a6",
+      "text": "Narzędzie pomiarowe do wytyczania, poziomowania i trasowania, wytrzymałe na codzienną pracę na budowie. Specyfikacja: Standardowy."
+    },
+    "product.HY-ML-009.name": {
+      "source_hash": "13d154c4cfc69c68",
+      "text": "Narzędzie pomiarowe Brandt Compact, rozmiar kompaktowy"
+    },
+    "product.HY-ML-009.short_description": {
+      "source_hash": "b983b4c50d9da6cf",
+      "text": "Stworzone do wytyczania, poziomowania i trasowania, to narzędzie pomiarowe wytrzyma codzienną pracę na budowie. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-ML-010.name": {
+      "source_hash": "ddc055ec6fe49e0f",
+      "text": "Narzędzie pomiarowe Yardline Plus, rozmiar standardowy"
+    },
+    "product.HY-ML-010.short_description": {
+      "source_hash": "2723f34cd4d6f3a6",
+      "text": "Narzędzie pomiarowe do wytyczania, poziomowania i trasowania, wytrzymałe na codzienną pracę na budowie. Specyfikacja: Standardowy."
+    },
+    "product.HY-ML-011.name": {
+      "source_hash": "42d661b7f67ed683",
+      "text": "Narzędzie pomiarowe Fellcraft Compact, rozmiar kompaktowy"
+    },
+    "product.HY-ML-011.short_description": {
+      "source_hash": "b983b4c50d9da6cf",
+      "text": "Stworzone do wytyczania, poziomowania i trasowania, to narzędzie pomiarowe wytrzyma codzienną pracę na budowie. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-ML-012.name": {
+      "source_hash": "8f13c8d82fe34d17",
+      "text": "Narzędzie pomiarowe Brackwater Plus, rozmiar duży"
+    },
+    "product.HY-ML-012.short_description": {
+      "source_hash": "a27809c60c623ee3",
+      "text": "Narzędzie pomiarowe do wytyczania, poziomowania i trasowania, wytrzymałe na codzienną pracę na budowie. Specyfikacja: Duży."
+    },
+    "product.HY-PT-001.name": {
+      "source_hash": "3e8cbea2570ce27c",
+      "text": "Narzędzie malarskie Stonerow Trade, rozmiar standardowy"
+    },
+    "product.HY-PT-001.short_description": {
+      "source_hash": "b16ecc5bd86fe866",
+      "text": "Nasze narzędzie malarskie Stonerow nadaje się do malowania krawędzi, wałkowania i sprzątania po pracy, a przy tym wytrzyma codzienną pracę na budowie. Specyfikacja: Standardowy."
+    },
+    "product.HY-PT-002.name": {
+      "source_hash": "5cdc39bbad019505",
+      "text": "Narzędzie malarskie Brandt Site, rozmiar bardzo duży"
+    },
+    "product.HY-PT-002.short_description": {
+      "source_hash": "43cfc8a8b53e882d",
+      "text": "Do malowania krawędzi, wałkowania i sprzątania po pracy: narzędzie malarskie, które wytrzyma codzienną pracę na budowie. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-PT-003.name": {
+      "source_hash": "cac8b5ccf50fcd03",
+      "text": "Narzędzie malarskie Yardline Site, rozmiar duży"
+    },
+    "product.HY-PT-003.short_description": {
+      "source_hash": "ad44788180aeef9a",
+      "text": "Stworzone do malowania krawędzi, wałkowania i sprzątania po pracy, to narzędzie malarskie jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: Duży."
+    },
+    "product.HY-PT-004.name": {
+      "source_hash": "439d548520cdb610",
+      "text": "Narzędzie malarskie Fellcraft Site, rozmiar duży"
+    },
+    "product.HY-PT-004.short_description": {
+      "source_hash": "426dc349e5ae71c7",
+      "text": "Narzędzie malarskie do malowania krawędzi, wałkowania i sprzątania po pracy, niezawodny wybór dla fachowców i wymagających majsterkowiczów. Specyfikacja: Duży."
+    },
+    "product.HY-PT-005.name": {
+      "source_hash": "31697e9d21482f35",
+      "text": "Narzędzie malarskie Brackwater Site"
+    },
+    "product.HY-PT-005.short_description": {
+      "source_hash": "ed8f9c410e1b0c8b",
+      "text": "Nasze narzędzie malarskie Brackwater nadaje się do malowania krawędzi, wałkowania i sprzątania po pracy, a przy tym jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów."
+    },
+    "product.HY-PT-006.name": {
+      "source_hash": "46f5d54cc61de9df",
+      "text": "Narzędzie malarskie Stonerow Site, rozmiar duży"
+    },
+    "product.HY-PT-006.short_description": {
+      "source_hash": "77870e2f955bc630",
+      "text": "Do malowania krawędzi, wałkowania i sprzątania po pracy: narzędzie malarskie, które jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: Duży."
+    },
+    "product.HY-PT-007.name": {
+      "source_hash": "1b17086fe2c92444",
+      "text": "Narzędzie malarskie Yardline Trade, rozmiar bardzo duży"
+    },
+    "product.HY-PT-007.short_description": {
+      "source_hash": "31c2f2235f2cdb62",
+      "text": "Nasze narzędzie malarskie Yardline nadaje się do malowania krawędzi, wałkowania i sprzątania po pracy, a przy tym wytrzyma codzienną pracę na budowie. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-PT-008.name": {
+      "source_hash": "e42cf727c65a8265",
+      "text": "Narzędzie malarskie Fellcraft Site, rozmiar standardowy"
+    },
+    "product.HY-PT-008.short_description": {
+      "source_hash": "640f5868624c2c57",
+      "text": "Do malowania krawędzi, wałkowania i sprzątania po pracy: narzędzie malarskie, które wytrzyma codzienną pracę na budowie. Specyfikacja: Standardowy."
+    },
+    "product.HY-PT-009.name": {
+      "source_hash": "4a5ee6b99e16d970",
+      "text": "Narzędzie malarskie Brackwater Site, rozmiar kompaktowy"
+    },
+    "product.HY-PT-009.short_description": {
+      "source_hash": "86d0f87afb88ab2e",
+      "text": "Nasze narzędzie malarskie Brackwater nadaje się do malowania krawędzi, wałkowania i sprzątania po pracy, a przy tym wytrzyma codzienną pracę na budowie. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-PT-010.name": {
+      "source_hash": "55b48f22deb4d5a4",
+      "text": "Narzędzie malarskie Stonerow Site, rozmiar standardowy"
+    },
+    "product.HY-PT-010.short_description": {
+      "source_hash": "640f5868624c2c57",
+      "text": "Do malowania krawędzi, wałkowania i sprzątania po pracy: narzędzie malarskie, które wytrzyma codzienną pracę na budowie. Specyfikacja: Standardowy."
+    },
+    "product.HY-PT-011.name": {
+      "source_hash": "7c4b36630b98bbbd",
+      "text": "Narzędzie malarskie Brandt Trade, rozmiar kompaktowy"
+    },
+    "product.HY-PT-011.short_description": {
+      "source_hash": "438c37a29d6a95c0",
+      "text": "Nasze narzędzie malarskie Brandt nadaje się do malowania krawędzi, wałkowania i sprzątania po pracy, a przy tym wytrzyma codzienną pracę na budowie. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-PT-012.name": {
+      "source_hash": "ca786d439d802a4a",
+      "text": "Narzędzie malarskie Yardline Compact, rozmiar duży"
+    },
+    "product.HY-PT-012.short_description": {
+      "source_hash": "a40187cb7519a65f",
+      "text": "Do malowania krawędzi, wałkowania i sprzątania po pracy: narzędzie malarskie, które wytrzyma codzienną pracę na budowie. Specyfikacja: Duży."
+    },
+    "product.HY-SA-001.name": {
+      "source_hash": "911aff38d0d51fd3",
+      "text": "Uszczelniacz lub klej Brackwater Pro 0,4 L"
+    },
+    "product.HY-SA-001.short_description": {
+      "source_hash": "dcb256a8b9db0bf3",
+      "text": "Stworzony do uszczelniania spoin i szczelin oraz klejenia, ten uszczelniacz lub klej jest łatwy w użyciu i prosty w przechowywaniu. Specyfikacja: 0,4 L."
+    },
+    "product.HY-SA-002.name": {
+      "source_hash": "ad968aeed37c929e",
+      "text": "Uszczelniacz lub klej Stonerow Pro 11,2 L"
+    },
+    "product.HY-SA-002.short_description": {
+      "source_hash": "b8cd0aa9d5b41169",
+      "text": "Uszczelniacz lub klej do uszczelniania spoin i szczelin oraz klejenia, łatwy w użyciu i prosty w przechowywaniu. Specyfikacja: 11,2 L."
+    },
+    "product.HY-SA-003.name": {
+      "source_hash": "3bf7e91f81a21fe0",
+      "text": "Uszczelniacz lub klej Brandt Trade 9,8 L"
+    },
+    "product.HY-SA-003.short_description": {
+      "source_hash": "984b0524456347be",
+      "text": "Nasz uszczelniacz lub klej Brandt nadaje się do uszczelniania spoin i szczelin oraz klejenia, a przy tym jest łatwy w użyciu i prosty w przechowywaniu. Specyfikacja: 9,8 L."
+    },
+    "product.HY-SA-004.name": {
+      "source_hash": "0148f0af6ca35241",
+      "text": "Uszczelniacz lub klej Yardline Trade 16,3 L"
+    },
+    "product.HY-SA-004.short_description": {
+      "source_hash": "595197abe7302271",
+      "text": "Do uszczelniania spoin i szczelin oraz klejenia: uszczelniacz lub klej, który jest łatwy w użyciu i prosty w przechowywaniu. Specyfikacja: 16,3 L."
+    },
+    "product.HY-SA-005.name": {
+      "source_hash": "016fb003e49f08bb",
+      "text": "Uszczelniacz lub klej Fellcraft Trade 8,9 L"
+    },
+    "product.HY-SA-005.short_description": {
+      "source_hash": "42eab45e11d3128c",
+      "text": "Stworzony do uszczelniania spoin i szczelin oraz klejenia, ten uszczelniacz lub klej wytrzyma codzienną pracę na budowie. Specyfikacja: 8,9 L."
+    },
+    "product.HY-SA-006.name": {
+      "source_hash": "444a64230196d6e6",
+      "text": "Uszczelniacz lub klej Brackwater Trade 19,6 L"
+    },
+    "product.HY-SA-006.short_description": {
+      "source_hash": "d5969377c47d139f",
+      "text": "Uszczelniacz lub klej do uszczelniania spoin i szczelin oraz klejenia, wytrzymały na codzienną pracę na budowie. Specyfikacja: 19,6 L."
+    },
+    "product.HY-SA-007.name": {
+      "source_hash": "3fced42e793852ea",
+      "text": "Uszczelniacz lub klej Brandt Pro 7,5 L"
+    },
+    "product.HY-SA-007.short_description": {
+      "source_hash": "6d7b4b9ff637a223",
+      "text": "Stworzony do uszczelniania spoin i szczelin oraz klejenia, ten uszczelniacz lub klej jest łatwy w użyciu i prosty w przechowywaniu. Specyfikacja: 7,5 L."
+    },
+    "product.HY-SA-008.name": {
+      "source_hash": "8076aef34a153fc2",
+      "text": "Uszczelniacz lub klej Yardline Pro 7,6 L"
+    },
+    "product.HY-SA-008.short_description": {
+      "source_hash": "0e7461dd9a1ad93e",
+      "text": "Uszczelniacz lub klej do uszczelniania spoin i szczelin oraz klejenia, łatwy w użyciu i prosty w przechowywaniu. Specyfikacja: 7,6 L."
+    },
+    "product.HY-SA-009.name": {
+      "source_hash": "e555882377b778e8",
+      "text": "Uszczelniacz lub klej Fellcraft Trade 7,9 L"
+    },
+    "product.HY-SA-009.short_description": {
+      "source_hash": "05fb5e6293a7d07d",
+      "text": "Stworzony do uszczelniania spoin i szczelin oraz klejenia, ten uszczelniacz lub klej jest łatwy w użyciu i prosty w przechowywaniu. Specyfikacja: 7,9 L."
+    },
+    "product.HY-SA-010.name": {
+      "source_hash": "69583d1b4cf64c79",
+      "text": "Uszczelniacz lub klej Brackwater Trade 1,6 L"
+    },
+    "product.HY-SA-010.short_description": {
+      "source_hash": "14d153f58036b083",
+      "text": "Uszczelniacz lub klej do uszczelniania spoin i szczelin oraz klejenia, łatwy w użyciu i prosty w przechowywaniu. Specyfikacja: 1,6 L."
+    },
+    "product.HY-SA-011.name": {
+      "source_hash": "6568ed8d7e88ffde",
+      "text": "Uszczelniacz lub klej Stonerow Pro 12,5 L"
+    },
+    "product.HY-SA-011.short_description": {
+      "source_hash": "2b5ee37728e4d05f",
+      "text": "Stworzony do uszczelniania spoin i szczelin oraz klejenia, ten uszczelniacz lub klej jest łatwy w użyciu i prosty w przechowywaniu. Specyfikacja: 12,5 L."
+    },
+    "product.HY-SA-012.name": {
+      "source_hash": "4354898603a2f207",
+      "text": "Uszczelniacz lub klej Brandt Pro 19,9 L"
+    },
+    "product.HY-SA-012.short_description": {
+      "source_hash": "6f4f3eec01983917",
+      "text": "Uszczelniacz lub klej do uszczelniania spoin i szczelin oraz klejenia, łatwy w użyciu i prosty w przechowywaniu. Specyfikacja: 19,9 L."
+    },
+    "product.HY-SCT-001.name": {
+      "source_hash": "970443e81ecbc94b",
+      "text": "Piła elektryczna Stonerow Pro 18 V, akumulatorowa"
+    },
+    "product.HY-SCT-001.short_description": {
+      "source_hash": "bcb919d710b2242a",
+      "text": "Stworzona do cięć prostych, ukośnych i łukowych, ta piła elektryczna jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 18 V, akumulatorowa."
+    },
+    "product.HY-SCT-002.name": {
+      "source_hash": "d737b816b621e294",
+      "text": "Piła elektryczna Brandt Trade 230 V, sieciowa"
+    },
+    "product.HY-SCT-002.short_description": {
+      "source_hash": "eaeaf225b8c09580",
+      "text": "Piła elektryczna do cięć prostych, ukośnych i łukowych, niezawodny wybór dla fachowców i wymagających majsterkowiczów. Specyfikacja: 230 V, sieciowa."
+    },
+    "product.HY-SCT-003.name": {
+      "source_hash": "81b81ce793fe90f1",
+      "text": "Piła elektryczna Yardline Trade 40 V, akumulatorowa"
+    },
+    "product.HY-SCT-003.short_description": {
+      "source_hash": "7a5bb6831d6f9bca",
+      "text": "Nasza piła elektryczna Yardline nadaje się do cięć prostych, ukośnych i łukowych, a przy tym jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 40 V, akumulatorowa."
+    },
+    "product.HY-SCT-004.name": {
+      "source_hash": "8e220ff9c1c3f8be",
+      "text": "Piła elektryczna Fellcraft Trade 40 V, akumulatorowa"
+    },
+    "product.HY-SCT-004.short_description": {
+      "source_hash": "79f3476c14fb1332",
+      "text": "Do cięć prostych, ukośnych i łukowych: piła elektryczna, która jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 40 V, akumulatorowa."
+    },
+    "product.HY-SCT-005.name": {
+      "source_hash": "dd1b5f9ec8b7c832",
+      "text": "Piła elektryczna Brackwater Trade, akumulatorowa"
+    },
+    "product.HY-SCT-005.short_description": {
+      "source_hash": "961d6931f8c8bc8d",
+      "text": "Stworzona do cięć prostych, ukośnych i łukowych, ta piła elektryczna ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: akumulatorowa."
+    },
+    "product.HY-SCT-006.name": {
+      "source_hash": "40c6494209b6292c",
+      "text": "Piła elektryczna Stonerow Trade 40 V, akumulatorowa"
+    },
+    "product.HY-SCT-006.short_description": {
+      "source_hash": "4f466dfecac007c6",
+      "text": "Piła elektryczna do cięć prostych, ukośnych i łukowych, w cenie dopasowanej do ekip kupujących w większych ilościach. Specyfikacja: 40 V, akumulatorowa."
+    },
+    "product.HY-SCT-007.name": {
+      "source_hash": "beaa5e6cff009b6f",
+      "text": "Piła elektryczna Yardline Pro 230 V, sieciowa"
+    },
+    "product.HY-SCT-007.short_description": {
+      "source_hash": "698e0494f83225b0",
+      "text": "Stworzona do cięć prostych, ukośnych i łukowych, ta piła elektryczna jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 230 V, sieciowa."
+    },
+    "product.HY-SCT-008.name": {
+      "source_hash": "edba57e829c6d1a3",
+      "text": "Piła elektryczna Fellcraft Trade 18 V, akumulatorowa"
+    },
+    "product.HY-SCT-008.short_description": {
+      "source_hash": "f3a2fb5438fe8c49",
+      "text": "Piła elektryczna do cięć prostych, ukośnych i łukowych, niezawodny wybór dla fachowców i wymagających majsterkowiczów. Specyfikacja: 18 V, akumulatorowa."
+    },
+    "product.HY-SCT-009.name": {
+      "source_hash": "9eb62387fc36386f",
+      "text": "Piła elektryczna Brackwater Trade 12 V, akumulatorowa"
+    },
+    "product.HY-SCT-009.short_description": {
+      "source_hash": "a734adc3a33837ee",
+      "text": "Stworzona do cięć prostych, ukośnych i łukowych, ta piła elektryczna jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 12 V, akumulatorowa."
+    },
+    "product.HY-SCT-010.name": {
+      "source_hash": "025481ae1abae0e4",
+      "text": "Piła elektryczna Stonerow Trade 18 V, akumulatorowa"
+    },
+    "product.HY-SCT-010.short_description": {
+      "source_hash": "f3a2fb5438fe8c49",
+      "text": "Piła elektryczna do cięć prostych, ukośnych i łukowych, niezawodny wybór dla fachowców i wymagających majsterkowiczów. Specyfikacja: 18 V, akumulatorowa."
+    },
+    "product.HY-SCT-011.name": {
+      "source_hash": "66d0a55615cfd524",
+      "text": "Piła elektryczna Brandt Pro 12 V, akumulatorowa"
+    },
+    "product.HY-SCT-011.short_description": {
+      "source_hash": "a734adc3a33837ee",
+      "text": "Stworzona do cięć prostych, ukośnych i łukowych, ta piła elektryczna jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 12 V, akumulatorowa."
+    },
+    "product.HY-SCT-012.name": {
+      "source_hash": "b3480a3c21dac1c4",
+      "text": "Piła elektryczna Yardline Plus 40 V, akumulatorowa"
+    },
+    "product.HY-SCT-012.short_description": {
+      "source_hash": "05f7a2ec8c400d6f",
+      "text": "Piła elektryczna do cięć prostych, ukośnych i łukowych, niezawodny wybór dla fachowców i wymagających majsterkowiczów. Specyfikacja: 40 V, akumulatorowa."
+    },
+    "product.HY-SS-001.name": {
+      "source_hash": "f8d6f5a158e58113",
+      "text": "Osprzęt elektroinstalacyjny Brandt Compact 233 mm"
+    },
+    "product.HY-SS-001.short_description": {
+      "source_hash": "e9732472c44842eb",
+      "text": "Stworzony do wymiany i dokładania gniazdek, ten osprzęt elektroinstalacyjny ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 233 mm."
+    },
+    "product.HY-SS-002.name": {
+      "source_hash": "af51267d8b430788",
+      "text": "Osprzęt elektroinstalacyjny Yardline Compact 305 mm"
+    },
+    "product.HY-SS-002.short_description": {
+      "source_hash": "9caaaee9545fee85",
+      "text": "Osprzęt elektroinstalacyjny do wymiany i dokładania gniazdek, w cenie dopasowanej do ekip kupujących w większych ilościach. Specyfikacja: 305 mm."
+    },
+    "product.HY-SS-003.name": {
+      "source_hash": "d8816ddaf8206f55",
+      "text": "Osprzęt elektroinstalacyjny Fellcraft Compact 296 mm"
+    },
+    "product.HY-SS-003.short_description": {
+      "source_hash": "a1d6c3a0d3833e6e",
+      "text": "Nasz osprzęt elektroinstalacyjny Fellcraft nadaje się do wymiany i dokładania gniazdek, a przy tym ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 296 mm."
+    },
+    "product.HY-SS-004.name": {
+      "source_hash": "a495427a87ec7cd2",
+      "text": "Osprzęt elektroinstalacyjny Brackwater Compact 701 mm"
+    },
+    "product.HY-SS-004.short_description": {
+      "source_hash": "b0b3b393d5e4b2b8",
+      "text": "Do wymiany i dokładania gniazdek: osprzęt elektroinstalacyjny, który ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 701 mm."
+    },
+    "product.HY-SS-005.name": {
+      "source_hash": "14e751a84ff4c5e8",
+      "text": "Osprzęt elektroinstalacyjny Stonerow Compact 408 mm"
+    },
+    "product.HY-SS-005.short_description": {
+      "source_hash": "3720df3ea5b0e88b",
+      "text": "Stworzony do wymiany i dokładania gniazdek, ten osprzęt elektroinstalacyjny jest łatwy w użyciu i prosty w przechowywaniu. Specyfikacja: 408 mm."
+    },
+    "product.HY-SS-006.name": {
+      "source_hash": "72d5a93e1279c5b4",
+      "text": "Osprzęt elektroinstalacyjny Brandt Plus 455 mm"
+    },
+    "product.HY-SS-006.short_description": {
+      "source_hash": "5be5c52f11af9f0d",
+      "text": "Osprzęt elektroinstalacyjny do wymiany i dokładania gniazdek, łatwy w użyciu i prosty w przechowywaniu. Specyfikacja: 455 mm."
+    },
+    "product.HY-SS-007.name": {
+      "source_hash": "3808df638e8b276a",
+      "text": "Osprzęt elektroinstalacyjny Fellcraft Compact 265 mm"
+    },
+    "product.HY-SS-007.short_description": {
+      "source_hash": "3b1fb47be05bdcc8",
+      "text": "Stworzony do wymiany i dokładania gniazdek, ten osprzęt elektroinstalacyjny ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 265 mm."
+    },
+    "product.HY-SS-008.name": {
+      "source_hash": "09a9f728a996f4aa",
+      "text": "Osprzęt elektroinstalacyjny Brackwater Compact 507 mm"
+    },
+    "product.HY-SS-008.short_description": {
+      "source_hash": "865baa65bcf474c7",
+      "text": "Osprzęt elektroinstalacyjny do wymiany i dokładania gniazdek, w cenie dopasowanej do ekip kupujących w większych ilościach. Specyfikacja: 507 mm."
+    },
+    "product.HY-SS-009.name": {
+      "source_hash": "e2cc3c47a5bf0c07",
+      "text": "Osprzęt elektroinstalacyjny Stonerow Compact 251 mm"
+    },
+    "product.HY-SS-009.short_description": {
+      "source_hash": "b5af21b14586210a",
+      "text": "Stworzony do wymiany i dokładania gniazdek, ten osprzęt elektroinstalacyjny ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 251 mm."
+    },
+    "product.HY-SS-010.name": {
+      "source_hash": "622d2f20683a75ef",
+      "text": "Osprzęt elektroinstalacyjny Brandt Compact 531 mm"
+    },
+    "product.HY-SS-010.short_description": {
+      "source_hash": "c8ab96112ae80a73",
+      "text": "Osprzęt elektroinstalacyjny do wymiany i dokładania gniazdek, w cenie dopasowanej do ekip kupujących w większych ilościach. Specyfikacja: 531 mm."
+    },
+    "product.HY-SS-011.name": {
+      "source_hash": "8fa34b84bcf0b7d2",
+      "text": "Osprzęt elektroinstalacyjny Yardline Compact 390 mm"
+    },
+    "product.HY-SS-011.short_description": {
+      "source_hash": "70ccc7205ec3654e",
+      "text": "Stworzony do wymiany i dokładania gniazdek, ten osprzęt elektroinstalacyjny ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 390 mm."
+    },
+    "product.HY-SS-012.name": {
+      "source_hash": "733404e17ed09e59",
+      "text": "Osprzęt elektroinstalacyjny Fellcraft Compact 488 mm"
+    },
+    "product.HY-SS-012.short_description": {
+      "source_hash": "fac2ad850375c037",
+      "text": "Osprzęt elektroinstalacyjny do wymiany i dokładania gniazdek, w cenie dopasowanej do ekip kupujących w większych ilościach. Specyfikacja: 488 mm."
+    },
+    "product.HY-SVC-001.name": {
+      "source_hash": "68457c6f30b7d8ea",
+      "text": "Rezerwacja dostawy Brandt Site"
+    },
+    "product.HY-SVC-001.short_description": {
+      "source_hash": "6318f435176361cf",
+      "text": "Zarezerwuj dwugodzinne okno dostawy dla zamówień paletowych i dłużyc. W dniu dostawy zadzwonimy przed przyjazdem."
+    },
+    "product.HY-SWP-001.name": {
+      "source_hash": "61d45d85903d1cd1",
+      "text": "Środek ochrony indywidualnej Brandt Plus, rozmiar standardowy"
+    },
+    "product.HY-SWP-001.short_description": {
+      "source_hash": "b4990895ea040749",
+      "text": "Nasz środek ochrony indywidualnej Brandt nadaje się do ochrony na budowie, a przy tym jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: Standardowy."
+    },
+    "product.HY-SWP-002.name": {
+      "source_hash": "6887386983dac642",
+      "text": "Środek ochrony indywidualnej Yardline Plus, rozmiar bardzo duży"
+    },
+    "product.HY-SWP-002.short_description": {
+      "source_hash": "5c5376b4d08fd648",
+      "text": "Do ochrony na budowie: środek ochrony indywidualnej, który jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-SWP-003.name": {
+      "source_hash": "f05646c72aebc209",
+      "text": "Środek ochrony indywidualnej Fellcraft Plus, rozmiar duży"
+    },
+    "product.HY-SWP-003.short_description": {
+      "source_hash": "5d64a667b32e0e54",
+      "text": "Stworzony do ochrony na budowie, ten środek ochrony indywidualnej ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Duży."
+    },
+    "product.HY-SWP-004.name": {
+      "source_hash": "26e059564a2667b4",
+      "text": "Środek ochrony indywidualnej Brackwater Plus, rozmiar duży"
+    },
+    "product.HY-SWP-004.short_description": {
+      "source_hash": "73b176b66fd6a4be",
+      "text": "Środek ochrony indywidualnej do ochrony na budowie, w cenie dopasowanej do ekip kupujących w większych ilościach. Specyfikacja: Duży."
+    },
+    "product.HY-SWP-005.name": {
+      "source_hash": "2431e97a1a82fd5d",
+      "text": "Środek ochrony indywidualnej Stonerow Plus"
+    },
+    "product.HY-SWP-005.short_description": {
+      "source_hash": "854dfd44be242c0c",
+      "text": "Nasz środek ochrony indywidualnej Stonerow nadaje się do ochrony na budowie, a przy tym ma cenę dopasowaną do ekip kupujących w większych ilościach."
+    },
+    "product.HY-SWP-006.name": {
+      "source_hash": "b2f26c616e48f442",
+      "text": "Środek ochrony indywidualnej Brandt Pro, rozmiar duży"
+    },
+    "product.HY-SWP-006.short_description": {
+      "source_hash": "69da9f34e88da5b8",
+      "text": "Do ochrony na budowie: środek ochrony indywidualnej, który ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: Duży."
+    },
+    "product.HY-SWP-007.name": {
+      "source_hash": "3be21d6e5b362810",
+      "text": "Środek ochrony indywidualnej Fellcraft Plus, rozmiar bardzo duży"
+    },
+    "product.HY-SWP-007.short_description": {
+      "source_hash": "f94368e4791b7508",
+      "text": "Nasz środek ochrony indywidualnej Fellcraft nadaje się do ochrony na budowie, a przy tym jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-SWP-008.name": {
+      "source_hash": "34ce8cd27e977bd0",
+      "text": "Środek ochrony indywidualnej Brackwater Plus, rozmiar standardowy"
+    },
+    "product.HY-SWP-008.short_description": {
+      "source_hash": "f87ccf1d67e57e4d",
+      "text": "Do ochrony na budowie: środek ochrony indywidualnej, który jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: Standardowy."
+    },
+    "product.HY-SWP-009.name": {
+      "source_hash": "0dee1787c8665ade",
+      "text": "Środek ochrony indywidualnej Stonerow Plus, rozmiar kompaktowy"
+    },
+    "product.HY-SWP-009.short_description": {
+      "source_hash": "464c0ed5ae30910b",
+      "text": "Nasz środek ochrony indywidualnej Stonerow nadaje się do ochrony na budowie, a przy tym jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-SWP-010.name": {
+      "source_hash": "de1cd5f1d75debb3",
+      "text": "Środek ochrony indywidualnej Brandt Compact, rozmiar standardowy"
+    },
+    "product.HY-SWP-010.short_description": {
+      "source_hash": "f87ccf1d67e57e4d",
+      "text": "Do ochrony na budowie: środek ochrony indywidualnej, który jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: Standardowy."
+    },
+    "product.HY-SWP-011.name": {
+      "source_hash": "d04e450271948c6c",
+      "text": "Środek ochrony indywidualnej Yardline Plus, rozmiar kompaktowy"
+    },
+    "product.HY-SWP-011.short_description": {
+      "source_hash": "cf7476523301bab8",
+      "text": "Nasz środek ochrony indywidualnej Yardline nadaje się do ochrony na budowie, a przy tym jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-SWP-012.name": {
+      "source_hash": "c1896d4a296fdd42",
+      "text": "Środek ochrony indywidualnej Fellcraft Compact, rozmiar duży"
+    },
+    "product.HY-SWP-012.short_description": {
+      "source_hash": "833dfd0d4ac2b05c",
+      "text": "Do ochrony na budowie: środek ochrony indywidualnej, który jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: Duży."
+    },
+    "product.HY-TSM-001.name": {
+      "source_hash": "5b0da9c9524c03be",
+      "text": "Płyta drewniana lub drewnopochodna Yardline Site, rozmiar bardzo duży"
+    },
+    "product.HY-TSM-001.short_description": {
+      "source_hash": "1dd10024f5bc770e",
+      "text": "Nasza płyta drewniana lub drewnopochodna Yardline nadaje się do konstrukcji szkieletowych, poszycia i prac stolarskich, a przy tym wytrzyma codzienną pracę na budowie. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-TSM-002.name": {
+      "source_hash": "f62b833084e2da89",
+      "text": "Płyta drewniana lub drewnopochodna Fellcraft Site, rozmiar standardowy"
+    },
+    "product.HY-TSM-002.short_description": {
+      "source_hash": "344014d83bbe9007",
+      "text": "Do konstrukcji szkieletowych, poszycia i prac stolarskich: płyta drewniana lub drewnopochodna, która wytrzyma codzienną pracę na budowie. Specyfikacja: Standardowy."
+    },
+    "product.HY-TSM-003.name": {
+      "source_hash": "9107cc478298b3e6",
+      "text": "Płyta drewniana lub drewnopochodna Brackwater Site, rozmiar kompaktowy"
+    },
+    "product.HY-TSM-003.short_description": {
+      "source_hash": "3d072d15685d2682",
+      "text": "Stworzona do konstrukcji szkieletowych, poszycia i prac stolarskich, ta płyta drewniana lub drewnopochodna jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-TSM-004.name": {
+      "source_hash": "33929b82059ffc17",
+      "text": "Płyta drewniana lub drewnopochodna Stonerow Site, rozmiar kompaktowy"
+    },
+    "product.HY-TSM-004.short_description": {
+      "source_hash": "778e493e33f06502",
+      "text": "Płyta drewniana lub drewnopochodna do konstrukcji szkieletowych, poszycia i prac stolarskich, niezawodny wybór dla fachowców i wymagających majsterkowiczów. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-TSM-005.name": {
+      "source_hash": "6f9b469d25cc4a4f",
+      "text": "Płyta drewniana lub drewnopochodna Brandt Compact"
+    },
+    "product.HY-TSM-005.short_description": {
+      "source_hash": "e179c18597c7a736",
+      "text": "Nasza płyta drewniana lub drewnopochodna Brandt nadaje się do konstrukcji szkieletowych, poszycia i prac stolarskich, a przy tym jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów."
+    },
+    "product.HY-TSM-006.name": {
+      "source_hash": "e5ec9a21f0e924cd",
+      "text": "Płyta drewniana lub drewnopochodna Yardline Compact, rozmiar kompaktowy"
+    },
+    "product.HY-TSM-006.short_description": {
+      "source_hash": "e64d14896fd4278b",
+      "text": "Do konstrukcji szkieletowych, poszycia i prac stolarskich: płyta drewniana lub drewnopochodna, która jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-TSM-007.name": {
+      "source_hash": "58dbe72a5c107308",
+      "text": "Płyta drewniana lub drewnopochodna Brackwater Site, rozmiar standardowy"
+    },
+    "product.HY-TSM-007.short_description": {
+      "source_hash": "db75ada0565d6512",
+      "text": "Nasza płyta drewniana lub drewnopochodna Brackwater nadaje się do konstrukcji szkieletowych, poszycia i prac stolarskich, a przy tym wytrzyma codzienną pracę na budowie. Specyfikacja: Standardowy."
+    },
+    "product.HY-TSM-008.name": {
+      "source_hash": "f59fbad97ae9e5af",
+      "text": "Płyta drewniana lub drewnopochodna Stonerow Site, rozmiar bardzo duży"
+    },
+    "product.HY-TSM-008.short_description": {
+      "source_hash": "b13233abc4a3ec23",
+      "text": "Do konstrukcji szkieletowych, poszycia i prac stolarskich: płyta drewniana lub drewnopochodna, która wytrzyma codzienną pracę na budowie. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-TSM-009.name": {
+      "source_hash": "cc4d4fd7cb070a69",
+      "text": "Płyta drewniana lub drewnopochodna Brandt Site, rozmiar duży"
+    },
+    "product.HY-TSM-009.short_description": {
+      "source_hash": "072812177741c0c0",
+      "text": "Nasza płyta drewniana lub drewnopochodna Brandt nadaje się do konstrukcji szkieletowych, poszycia i prac stolarskich, a przy tym wytrzyma codzienną pracę na budowie. Specyfikacja: Duży."
+    },
+    "product.HY-TSM-010.name": {
+      "source_hash": "0470351194d68e99",
+      "text": "Płyta drewniana lub drewnopochodna Yardline Compact, rozmiar bardzo duży"
+    },
+    "product.HY-TSM-010.short_description": {
+      "source_hash": "b13233abc4a3ec23",
+      "text": "Do konstrukcji szkieletowych, poszycia i prac stolarskich: płyta drewniana lub drewnopochodna, która wytrzyma codzienną pracę na budowie. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-TSM-011.name": {
+      "source_hash": "44923f479424f5a7",
+      "text": "Płyta drewniana lub drewnopochodna Fellcraft Site, rozmiar duży"
+    },
+    "product.HY-TSM-011.short_description": {
+      "source_hash": "36493e78c30b19a4",
+      "text": "Nasza płyta drewniana lub drewnopochodna Fellcraft nadaje się do konstrukcji szkieletowych, poszycia i prac stolarskich, a przy tym wytrzyma codzienną pracę na budowie. Specyfikacja: Duży."
+    },
+    "product.HY-TSM-012.name": {
+      "source_hash": "594b34232791d030",
+      "text": "Płyta drewniana lub drewnopochodna Brackwater Compact, rozmiar kompaktowy"
+    },
+    "product.HY-TSM-012.short_description": {
+      "source_hash": "751873aaa60de891",
+      "text": "Do konstrukcji szkieletowych, poszycia i prac stolarskich: płyta drewniana lub drewnopochodna, która wytrzyma codzienną pracę na budowie. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-WL-001.name": {
+      "source_hash": "4dd6140fcda4fab6",
+      "text": "Lampa robocza Fellcraft Pro 230 V, sieciowa"
+    },
+    "product.HY-WL-001.short_description": {
+      "source_hash": "5ceed1fe7b577d7f",
+      "text": "Stworzona do oświetlenia budowy lub warsztatu po zmroku, ta lampa robocza jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 230 V, sieciowa."
+    },
+    "product.HY-WL-002.name": {
+      "source_hash": "9a85c454e145dd06",
+      "text": "Lampa robocza Brackwater Pro 18 V, akumulatorowa"
+    },
+    "product.HY-WL-002.short_description": {
+      "source_hash": "58f75ff1136edf67",
+      "text": "Lampa robocza do oświetlenia budowy lub warsztatu po zmroku, niezawodny wybór dla fachowców i wymagających majsterkowiczów. Specyfikacja: 18 V, akumulatorowa."
+    },
+    "product.HY-WL-003.name": {
+      "source_hash": "3b340928afcaf17c",
+      "text": "Lampa robocza Stonerow Pro 12 V, akumulatorowa"
+    },
+    "product.HY-WL-003.short_description": {
+      "source_hash": "0f86ab6ff05b967f",
+      "text": "Nasza lampa robocza Stonerow nadaje się do oświetlenia budowy lub warsztatu po zmroku, a przy tym jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 12 V, akumulatorowa."
+    },
+    "product.HY-WL-004.name": {
+      "source_hash": "02c4e649b94349ef",
+      "text": "Lampa robocza Brandt Trade 12 V, akumulatorowa"
+    },
+    "product.HY-WL-004.short_description": {
+      "source_hash": "f2f78f2b09681af4",
+      "text": "Do oświetlenia budowy lub warsztatu po zmroku: lampa robocza, która jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 12 V, akumulatorowa."
+    },
+    "product.HY-WL-005.name": {
+      "source_hash": "456dae0a6392ac0a",
+      "text": "Lampa robocza Yardline Trade 18 V, akumulatorowa"
+    },
+    "product.HY-WL-005.short_description": {
+      "source_hash": "48e921ceffda4afe",
+      "text": "Stworzona do oświetlenia budowy lub warsztatu po zmroku, ta lampa robocza ma cenę dopasowaną do ekip kupujących w większych ilościach. Specyfikacja: 18 V, akumulatorowa."
+    },
+    "product.HY-WL-006.name": {
+      "source_hash": "f9834d784e8b67ae",
+      "text": "Lampa robocza Fellcraft Trade, akumulatorowa"
+    },
+    "product.HY-WL-006.short_description": {
+      "source_hash": "f4f786b4df5df77b",
+      "text": "Lampa robocza do oświetlenia budowy lub warsztatu po zmroku, w cenie dopasowanej do ekip kupujących w większych ilościach. Specyfikacja: akumulatorowa."
+    },
+    "product.HY-WL-007.name": {
+      "source_hash": "8464bbdac2307e43",
+      "text": "Lampa robocza Stonerow Pro 18 V, akumulatorowa"
+    },
+    "product.HY-WL-007.short_description": {
+      "source_hash": "610a31835b2e8095",
+      "text": "Stworzona do oświetlenia budowy lub warsztatu po zmroku, ta lampa robocza jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 18 V, akumulatorowa."
+    },
+    "product.HY-WL-008.name": {
+      "source_hash": "706e1deee92aa1e9",
+      "text": "Lampa robocza Brandt Pro 230 V, sieciowa"
+    },
+    "product.HY-WL-008.short_description": {
+      "source_hash": "43c2a0f9c17bee94",
+      "text": "Lampa robocza do oświetlenia budowy lub warsztatu po zmroku, niezawodny wybór dla fachowców i wymagających majsterkowiczów. Specyfikacja: 230 V, sieciowa."
+    },
+    "product.HY-WL-009.name": {
+      "source_hash": "e7112199c6f12c27",
+      "text": "Lampa robocza Yardline Pro 40 V, akumulatorowa"
+    },
+    "product.HY-WL-009.short_description": {
+      "source_hash": "77183a3adea5ac63",
+      "text": "Stworzona do oświetlenia budowy lub warsztatu po zmroku, ta lampa robocza jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 40 V, akumulatorowa."
+    },
+    "product.HY-WL-010.name": {
+      "source_hash": "2f8ff3ce3b5ac002",
+      "text": "Lampa robocza Fellcraft Trade 230 V, sieciowa"
+    },
+    "product.HY-WL-010.short_description": {
+      "source_hash": "43c2a0f9c17bee94",
+      "text": "Lampa robocza do oświetlenia budowy lub warsztatu po zmroku, niezawodny wybór dla fachowców i wymagających majsterkowiczów. Specyfikacja: 230 V, sieciowa."
+    },
+    "product.HY-WL-011.name": {
+      "source_hash": "e4e1ec3faaecfd2f",
+      "text": "Lampa robocza Brackwater Pro 40 V, akumulatorowa"
+    },
+    "product.HY-WL-011.short_description": {
+      "source_hash": "77183a3adea5ac63",
+      "text": "Stworzona do oświetlenia budowy lub warsztatu po zmroku, ta lampa robocza jest niezawodnym wyborem dla fachowców i wymagających majsterkowiczów. Specyfikacja: 40 V, akumulatorowa."
+    },
+    "product.HY-WL-012.name": {
+      "source_hash": "76a840f464b4692a",
+      "text": "Lampa robocza Stonerow Plus 12 V, akumulatorowa"
+    },
+    "product.HY-WL-012.short_description": {
+      "source_hash": "c9554b35b9aa017c",
+      "text": "Lampa robocza do oświetlenia budowy lub warsztatu po zmroku, niezawodny wybór dla fachowców i wymagających majsterkowiczów. Specyfikacja: 12 V, akumulatorowa."
+    },
+    "product.HY-WM-001.name": {
+      "source_hash": "366833584235cb4e",
+      "text": "Wiertarka stołowa wielofunkcyjna Brandt, rozmiar kompaktowy, 2278 W"
+    },
+    "product.HY-WM-001.short_description": {
+      "source_hash": "852e93eea4028e4c",
+      "text": "Maszyna stołowa do warsztatu, w której zamontujesz uchwyt wiertarski, prowadnicę piły lub bęben szlifierski, zbudowana tak, by stabilnie stała na stole warsztatowym. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-WM-002.name": {
+      "source_hash": "1f67a1fbc1aad15d",
+      "text": "Wiertarka stołowa wielofunkcyjna Yardline, rozmiar duży, 479 W"
+    },
+    "product.HY-WM-002.short_description": {
+      "source_hash": "71eea789935b40ce",
+      "text": "Maszyna stołowa do warsztatu, w której zamontujesz uchwyt wiertarski, prowadnicę piły lub bęben szlifierski, zbudowana tak, by stabilnie stała na stole warsztatowym. Specyfikacja: Duży."
+    },
+    "product.HY-WM-003.name": {
+      "source_hash": "ccbbaa74ab7dd96d",
+      "text": "Wiertarka stołowa wielofunkcyjna Fellcraft, rozmiar bardzo duży, 1080 W"
+    },
+    "product.HY-WM-003.short_description": {
+      "source_hash": "bcede6be8b8a6c62",
+      "text": "Maszyna stołowa do warsztatu, w której zamontujesz uchwyt wiertarski, prowadnicę piły lub bęben szlifierski, zbudowana tak, by stabilnie stała na stole warsztatowym. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-WM-004.name": {
+      "source_hash": "e2fadfeb108c2f73",
+      "text": "Wiertarka stołowa wielofunkcyjna Brackwater, rozmiar bardzo duży, 838 W"
+    },
+    "product.HY-WM-004.short_description": {
+      "source_hash": "bcede6be8b8a6c62",
+      "text": "Maszyna stołowa do warsztatu, w której zamontujesz uchwyt wiertarski, prowadnicę piły lub bęben szlifierski, zbudowana tak, by stabilnie stała na stole warsztatowym. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-WM-005.name": {
+      "source_hash": "90677a606b08c6a3",
+      "text": "Wiertarka stołowa wielofunkcyjna Stonerow, rozmiar duży, 285 W"
+    },
+    "product.HY-WM-005.short_description": {
+      "source_hash": "71eea789935b40ce",
+      "text": "Maszyna stołowa do warsztatu, w której zamontujesz uchwyt wiertarski, prowadnicę piły lub bęben szlifierski, zbudowana tak, by stabilnie stała na stole warsztatowym. Specyfikacja: Duży."
+    },
+    "product.HY-WM-006.name": {
+      "source_hash": "a896c178db56fff3",
+      "text": "Wiertarka stołowa wielofunkcyjna Brandt, rozmiar kompaktowy, 120 W"
+    },
+    "product.HY-WM-006.short_description": {
+      "source_hash": "852e93eea4028e4c",
+      "text": "Maszyna stołowa do warsztatu, w której zamontujesz uchwyt wiertarski, prowadnicę piły lub bęben szlifierski, zbudowana tak, by stabilnie stała na stole warsztatowym. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-WM-007.name": {
+      "source_hash": "d70da4f059b529b5",
+      "text": "Wiertarka stołowa wielofunkcyjna Yardline, rozmiar standardowy, 1333 W"
+    },
+    "product.HY-WM-007.short_description": {
+      "source_hash": "f369c46583addfb5",
+      "text": "Maszyna stołowa do warsztatu, w której zamontujesz uchwyt wiertarski, prowadnicę piły lub bęben szlifierski, zbudowana tak, by stabilnie stała na stole warsztatowym. Specyfikacja: Standardowy."
+    },
+    "product.HY-WM-008.name": {
+      "source_hash": "67d3fa7e25344712",
+      "text": "Wiertarka stołowa wielofunkcyjna Fellcraft, rozmiar kompaktowy, 1771 W"
+    },
+    "product.HY-WM-008.short_description": {
+      "source_hash": "852e93eea4028e4c",
+      "text": "Maszyna stołowa do warsztatu, w której zamontujesz uchwyt wiertarski, prowadnicę piły lub bęben szlifierski, zbudowana tak, by stabilnie stała na stole warsztatowym. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-WM-009.name": {
+      "source_hash": "5e0a4bb93be26041",
+      "text": "Wiertarka stołowa wielofunkcyjna Brackwater, rozmiar standardowy, 1671 W"
+    },
+    "product.HY-WM-009.short_description": {
+      "source_hash": "f369c46583addfb5",
+      "text": "Maszyna stołowa do warsztatu, w której zamontujesz uchwyt wiertarski, prowadnicę piły lub bęben szlifierski, zbudowana tak, by stabilnie stała na stole warsztatowym. Specyfikacja: Standardowy."
+    },
+    "product.HY-WM-010.name": {
+      "source_hash": "7366358d709768ea",
+      "text": "Wiertarka stołowa wielofunkcyjna Stonerow, rozmiar bardzo duży, 1140 W"
+    },
+    "product.HY-WM-010.short_description": {
+      "source_hash": "bcede6be8b8a6c62",
+      "text": "Maszyna stołowa do warsztatu, w której zamontujesz uchwyt wiertarski, prowadnicę piły lub bęben szlifierski, zbudowana tak, by stabilnie stała na stole warsztatowym. Specyfikacja: Bardzo duży."
+    },
+    "product.HY-WM-011.name": {
+      "source_hash": "49233c9f3bcf95b5",
+      "text": "Wiertarka stołowa wielofunkcyjna Brandt, rozmiar duży, 221 W"
+    },
+    "product.HY-WM-011.short_description": {
+      "source_hash": "71eea789935b40ce",
+      "text": "Maszyna stołowa do warsztatu, w której zamontujesz uchwyt wiertarski, prowadnicę piły lub bęben szlifierski, zbudowana tak, by stabilnie stała na stole warsztatowym. Specyfikacja: Duży."
+    },
+    "product.HY-WM-012.name": {
+      "source_hash": "d6418a612b22e357",
+      "text": "Wiertarka stołowa wielofunkcyjna Yardline, rozmiar kompaktowy, 719 W"
+    },
+    "product.HY-WM-012.short_description": {
+      "source_hash": "852e93eea4028e4c",
+      "text": "Maszyna stołowa do warsztatu, w której zamontujesz uchwyt wiertarski, prowadnicę piły lub bęben szlifierski, zbudowana tak, by stabilnie stała na stole warsztatowym. Specyfikacja: Kompaktowy."
+    },
+    "product.HY-WPA-001.name": {
+      "source_hash": "6c9ef87ed455ad80",
+      "text": "Kołek rozporowy i kotwa Brandt, opak. 25 szt."
+    },
+    "product.HY-WPA-001.short_description": {
+      "source_hash": "221ee1c769c7784b",
+      "text": "Kołki rozporowe i kotwy do mocowania półek, szyn i wsporników, ze średnicą wiertła podaną na opakowaniu. Specyfikacja: opak. 25 szt.."
+    },
+    "product.HY-WPA-002.name": {
+      "source_hash": "dabe7de3c4f45867",
+      "text": "Kołek rozporowy i kotwa Yardline, opak. 4 szt."
+    },
+    "product.HY-WPA-002.short_description": {
+      "source_hash": "0fdfea3ed06c1628",
+      "text": "Kołki rozporowe i kotwy do mocowania półek, szyn i wsporników, ze średnicą wiertła podaną na opakowaniu. Specyfikacja: opak. 4 szt.."
+    },
+    "product.HY-WPA-003.name": {
+      "source_hash": "b2dd12a1330f2f0e",
+      "text": "Kołek rozporowy i kotwa Fellcraft, opak. 10 szt."
+    },
+    "product.HY-WPA-003.short_description": {
+      "source_hash": "687d68a6aafb3bcc",
+      "text": "Kołki rozporowe i kotwy do mocowania półek, szyn i wsporników, ze średnicą wiertła podaną na opakowaniu. Specyfikacja: opak. 10 szt.."
+    },
+    "product.HY-WPA-004.name": {
+      "source_hash": "ad612cefb5d1b9f2",
+      "text": "Kołek rozporowy i kotwa Brackwater, opak. 10 szt."
+    },
+    "product.HY-WPA-004.short_description": {
+      "source_hash": "687d68a6aafb3bcc",
+      "text": "Kołki rozporowe i kotwy do mocowania półek, szyn i wsporników, ze średnicą wiertła podaną na opakowaniu. Specyfikacja: opak. 10 szt.."
+    },
+    "product.HY-WPA-005.name": {
+      "source_hash": "c97cc6b2b6ed4566",
+      "text": "Kołek rozporowy i kotwa Stonerow, opak. 4 szt."
+    },
+    "product.HY-WPA-005.short_description": {
+      "source_hash": "0fdfea3ed06c1628",
+      "text": "Kołki rozporowe i kotwy do mocowania półek, szyn i wsporników, ze średnicą wiertła podaną na opakowaniu. Specyfikacja: opak. 4 szt.."
+    },
+    "product.HY-WPA-006.name": {
+      "source_hash": "e24818d35fd38a41",
+      "text": "Kołek rozporowy i kotwa Brandt Plus, opak. 25 szt."
+    },
+    "product.HY-WPA-006.short_description": {
+      "source_hash": "221ee1c769c7784b",
+      "text": "Kołki rozporowe i kotwy do mocowania półek, szyn i wsporników, ze średnicą wiertła podaną na opakowaniu. Specyfikacja: opak. 25 szt.."
+    },
+    "product.HY-WPA-007.name": {
+      "source_hash": "4374e90d3920bd5d",
+      "text": "Kołek rozporowy i kotwa Yardline, opak. 50 szt."
+    },
+    "product.HY-WPA-007.short_description": {
+      "source_hash": "1d44daaed791d4a6",
+      "text": "Kołki rozporowe i kotwy do mocowania półek, szyn i wsporników, ze średnicą wiertła podaną na opakowaniu. Specyfikacja: opak. 50 szt.."
+    },
+    "product.HY-WPA-008.name": {
+      "source_hash": "493b1d70bfef208e",
+      "text": "Kołek rozporowy i kotwa Fellcraft, opak. 25 szt."
+    },
+    "product.HY-WPA-008.short_description": {
+      "source_hash": "221ee1c769c7784b",
+      "text": "Kołki rozporowe i kotwy do mocowania półek, szyn i wsporników, ze średnicą wiertła podaną na opakowaniu. Specyfikacja: opak. 25 szt.."
+    },
+    "product.HY-WPA-009.name": {
+      "source_hash": "1669119a408b48fc",
+      "text": "Kołek rozporowy i kotwa Brackwater, opak. 50 szt."
+    },
+    "product.HY-WPA-009.short_description": {
+      "source_hash": "1d44daaed791d4a6",
+      "text": "Kołki rozporowe i kotwy do mocowania półek, szyn i wsporników, ze średnicą wiertła podaną na opakowaniu. Specyfikacja: opak. 50 szt.."
+    },
+    "product.HY-WPA-010.name": {
+      "source_hash": "80006fe2622396e1",
+      "text": "Kołek rozporowy i kotwa Stonerow, opak. 10 szt."
+    },
+    "product.HY-WPA-010.short_description": {
+      "source_hash": "687d68a6aafb3bcc",
+      "text": "Kołki rozporowe i kotwy do mocowania półek, szyn i wsporników, ze średnicą wiertła podaną na opakowaniu. Specyfikacja: opak. 10 szt.."
+    },
+    "product.HY-WPA-011.name": {
+      "source_hash": "3ea49c3e213b1879",
+      "text": "Kołek rozporowy i kotwa Brandt, opak. 4 szt."
+    },
+    "product.HY-WPA-011.short_description": {
+      "source_hash": "0fdfea3ed06c1628",
+      "text": "Kołki rozporowe i kotwy do mocowania półek, szyn i wsporników, ze średnicą wiertła podaną na opakowaniu. Specyfikacja: opak. 4 szt.."
+    },
+    "product.HY-WPA-012.name": {
+      "source_hash": "d8fc53f6abc8718b",
+      "text": "Kołek rozporowy i kotwa Yardline, opak. 25 szt."
+    },
+    "product.HY-WPA-012.short_description": {
+      "source_hash": "221ee1c769c7784b",
+      "text": "Kołki rozporowe i kotwy do mocowania półek, szyn i wsporników, ze średnicą wiertła podaną na opakowaniu. Specyfikacja: opak. 25 szt.."
+    },
+    "string.Brand": {
+      "source_hash": "090ed4316f1d99fd",
+      "text": "Marka"
+    },
+    "string.Model": {
+      "source_hash": "5e2c614c23f02239",
+      "text": "Model"
+    },
+    "string.Options": {
+      "source_hash": "d0db8b5e364b6989",
+      "text": "Warianty"
+    },
+    "string.Range": {
+      "source_hash": "5de74a81b192304c",
+      "text": "Asortyment"
+    },
+    "string.Size": {
+      "source_hash": "1af851907331c0ed",
+      "text": "Rozmiar"
+    },
+    "string.Specification": {
+      "source_hash": "397324160ebbc766",
+      "text": "Specyfikacja"
+    },
+    "string.Technical detail": {
+      "source_hash": "d635f31f91f8c2f5",
+      "text": "Szczegóły techniczne"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+<p>Hello {{var customer.name}},</p>
+<p>Your Brandt Supply account is ready. You can now:</p>
+<ul>
+  <li>Reorder from your order history in two clicks.</li>
+  <li>Save several delivery addresses for different sites.</li>
+  <li>Track parcels and pallets.</li>
+</ul>
+<p><a href="{{var this.getUrl($store,'customer/account/',[_nosid:1])}}">Open your account</a></p>

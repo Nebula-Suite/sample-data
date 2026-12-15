@@ -1,0 +1,42 @@
+{
+ "note": "Which products demonstrate which free feature.",
+ "bestseller": [
+  "HY-CDD-001",
+  "HY-HT-001",
+  "HY-SA-001"
+ ],
+ "sale": [
+  "HY-WL-001",
+  "HY-D-001",
+  "HY-IWP-001"
+ ],
+ "out_of_stock": [
+  "HY-I-001"
+ ],
+ "new": [
+  "HY-SWP-001",
+  "HY-IL-001",
+  "HY-ML-001",
+  "HY-CM-001"
+ ],
+ "hand_sorted_category": "tools-workshop/cordless-drills-drivers",
+ "landing_pages": {
+  "site-starter": [
+   "HY-CDD-001",
+   "HY-SCT-001",
+   "HY-CM-001",
+   "HY-SA-001"
+  ],
+  "safety-first": [
+   "HY-SWP-001",
+   "HY-SWP-002",
+   "HY-SWP-003",
+   "HY-SWP-004"
+  ],
+  "winter-prep": [
+   "HY-I-001",
+   "HY-WL-001",
+   "HY-SA-001"
+  ]
+ }
+}

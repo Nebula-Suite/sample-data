@@ -1,0 +1,37 @@
+{
+    "default": true,
+    "locale": "en_IE",
+    "language_packs": false,
+    "views": [
+        {
+            "code": "nl",
+            "name": "Nederlands",
+            "locale": "nl_NL",
+            "sort_order": 10
+        },
+        {
+            "code": "de",
+            "name": "Deutsch",
+            "locale": "de_DE",
+            "sort_order": 20
+        },
+        {
+            "code": "pl",
+            "name": "Polski",
+            "locale": "pl_PL",
+            "sort_order": 30
+        },
+        {
+            "code": "harbour",
+            "name": "Harbour",
+            "locale": "en_IE",
+            "sort_order": 40
+        },
+        {
+            "code": "orchard",
+            "name": "Orchard",
+            "locale": "en_IE",
+            "sort_order": 50
+        }
+    ]
+}

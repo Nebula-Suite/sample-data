@@ -1,0 +1,10 @@
+<p>Hello {{var order_data.customer_name}},</p>
+<p>Thanks for your order <strong>{{var order.increment_id}}</strong>. We have it and the yard team will start picking.</p>
+<h2>What happens next</h2>
+<ul>
+  <li>Parcels placed before 3 pm leave the yard the same day.</li>
+  <li>Pallet and long load deliveries get a call to confirm the delivery window.</li>
+</ul>
+{{layout handle="sales_email_order_items" order=$order area="frontend"}}
+<p>Delivering to:<br>{{var formattedShippingAddress|raw}}</p>
+<p>Need to change something? Reply to this email or call the trade counter.</p>

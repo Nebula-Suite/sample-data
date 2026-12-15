@@ -1,0 +1,4 @@
+<p>Hello {{var order_data.customer_name}},</p>
+<p>We have processed a refund for order <strong>{{var order.increment_id}}</strong>. It goes back to your original payment method and can take a few working days to show.</p>
+{{layout handle="sales_email_order_creditmemo_items" creditmemo=$creditmemo order=$order area="frontend"}}
+<p>If the amount looks wrong, reply to this email.</p>

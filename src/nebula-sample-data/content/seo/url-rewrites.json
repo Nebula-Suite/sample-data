@@ -1,0 +1,9 @@
+{
+    "comment": "Custom URL rewrites for Marketing, SEO and Search, URL Rewrites. Applied to the default store view.",
+    "rewrites": [
+        {"request_path": "contact-us", "target_path": "contact", "redirect_type": 301, "description": "Old sample contact page, now the contact form page"},
+        {"request_path": "ppe", "target_path": "garden-site/safety-workwear-ppe.html", "redirect_type": 301, "description": "Short link printed on the trade counter flyer"},
+        {"request_path": "site-starter", "target_path": "landing/site-starter", "redirect_type": 302, "description": "Campaign link to the site starter landing page"},
+        {"request_path": "trade-account", "target_path": "contact", "redirect_type": 301, "description": "Old trade account page, now handled by the contact page"}
+    ]
+}

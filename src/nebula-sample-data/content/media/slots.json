@@ -1,0 +1,123 @@
+{
+  "note": "Image slots. source is the Construction media archive path (pub/media relative) the slot reuses; no binaries live here. alt_check marks alt text written before the image was picked.",
+  "slots": [
+    {
+      "slot": "home-hero",
+      "width": 1600,
+      "height": 640,
+      "alt": "A site team unloading a pallet of timber and boards",
+      "used_by": "cms page home",
+      "source": "import/seed/construction/theme/workshop-hero.webp",
+      "alt_check": true
+    },
+    {
+      "slot": "cat-tools-workshop",
+      "width": 400,
+      "height": 300,
+      "alt": "",
+      "used_by": "cms page home",
+      "source": "catalog/category/build-department-15.webp"
+    },
+    {
+      "slot": "cat-paint-decorating",
+      "width": 400,
+      "height": 300,
+      "alt": "",
+      "used_by": "cms page home",
+      "source": "catalog/category/build-department-26.webp"
+    },
+    {
+      "slot": "cat-building-materials",
+      "width": 400,
+      "height": 300,
+      "alt": "",
+      "used_by": "cms page home",
+      "source": "catalog/category/build-department-4.webp"
+    },
+    {
+      "slot": "cat-garden-site",
+      "width": 400,
+      "height": 300,
+      "alt": "",
+      "used_by": "cms page home",
+      "source": "catalog/category/build-department-81.webp"
+    },
+    {
+      "slot": "cat-electrical-lighting",
+      "width": 400,
+      "height": 300,
+      "alt": "",
+      "used_by": "cms page home",
+      "source": "catalog/category/build-department-48.webp"
+    },
+    {
+      "slot": "cat-saws-cutting-tools",
+      "width": 400,
+      "height": 300,
+      "alt": "Saws and Cutting Tools",
+      "used_by": "cms page home",
+      "source": "catalog/category/build-department-17.webp"
+    },
+    {
+      "slot": "cat-insulation",
+      "width": 400,
+      "height": 300,
+      "alt": "Insulation",
+      "used_by": "cms page home",
+      "source": "catalog/category/build-department-10.webp"
+    },
+    {
+      "slot": "cat-safety-workwear-ppe",
+      "width": 400,
+      "height": 300,
+      "alt": "Safety Workwear and PPE",
+      "used_by": "cms page home",
+      "source": "catalog/category/build-department-90.webp"
+    },
+    {
+      "slot": "banner-next-day",
+      "width": 1200,
+      "height": 400,
+      "alt": "",
+      "used_by": "cms block sample-banner-home-main",
+      "source": "import/seed/construction/theme/about/loading-bay.webp",
+      "alt_check": true
+    },
+    {
+      "slot": "banner-trade-account",
+      "width": 600,
+      "height": 400,
+      "alt": "",
+      "used_by": "cms block sample-banner-home-secondary",
+      "source": "import/seed/construction/theme/about/yard.webp",
+      "alt_check": true
+    },
+    {
+      "slot": "landing-site-starter",
+      "width": 1400,
+      "height": 500,
+      "alt": "Tools laid out on a workbench",
+      "used_by": "landing page landing/site-starter",
+      "source": "import/seed/construction/theme/about/cut-shop.webp",
+      "alt_check": true
+    },
+    {
+      "slot": "landing-safety-first",
+      "width": 1400,
+      "height": 500,
+      "alt": "Hi-vis jacket, hard hat and boots on a bench",
+      "used_by": "landing page landing/safety-first",
+      "source": "import/seed/construction/theme/about/racking.webp",
+      "alt_check": true
+    },
+    {
+      "slot": "about-hero",
+      "width": 1600,
+      "height": 900,
+      "alt": "The Brandt Supply yard with stacked timber and a forklift",
+      "used_by": "cms page about-us",
+      "source": "import/seed/construction/theme/about/yard.webp",
+      "alt_check": true
+    }
+  ]
+}

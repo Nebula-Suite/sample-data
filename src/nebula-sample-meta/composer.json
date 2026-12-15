@@ -1,0 +1,26 @@
+{
+    "name": "nebula/sample",
+    "description": "Nebula Free sample shop: the Brandt Supply theme and demo data in one require.",
+    "type": "metapackage",
+    "license": ["OSL-3.0", "AFL-3.0"],
+    "authors": [
+        {
+            "name": "Qoliber",
+            "homepage": "https://qoliber.com"
+        },
+        {
+            "name": "Siteation",
+            "homepage": "https://siteation.dev"
+        }
+    ],
+    "require": {
+        "community-engineering/language-de_de": "~0.0.69",
+        "community-engineering/language-nl_nl": "~0.0.67",
+        "community-engineering/language-pl_pl": "~0.0.43",
+        "nebula/admin": "^1.0",
+        "nebula/magento2-storefront-stack": "^1.0",
+        "nebula/module-product-label-storefront": "^1.0",
+        "nebula/sample-data": "self.version",
+        "nebula/sample-theme": "self.version"
+    }
+}

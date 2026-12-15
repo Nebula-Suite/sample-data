@@ -1,0 +1,1676 @@
+/* Linked on every skin; a face downloads only when the construction skin's declared fonts name it. */
+@font-face {
+    font-family: "IBM Plex Sans";
+    src: url("../fonts/ibm-plex-sans-latin-wght-normal.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 100 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Barlow Condensed";
+    src: url("../fonts/barlow-condensed-latin-700.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "IBM Plex Mono";
+    src: url("../fonts/ibm-plex-mono-latin-400.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+/* Home department tiles: bordered cards on the row flag, the department's bay number top left, the
+ * image contained above a ruled footer of name and arrow. */
+:root[data-nft-skin|="sample"] .nebula-category-grid {
+    --_gap: 1.25rem;
+    gap: var(--_gap);
+}
+
+:root[data-nft-skin|="sample"] .nebula-category-grid > .nebula-category-card {
+    --category-arrow-rotate: -45deg;
+    --category-arrow-color: var(--color-accent);
+    position: relative;
+    border: 1px solid var(--color-border);
+    border-radius: 0.25rem;
+    background: var(--color-surface);
+    color: var(--color-fg);
+}
+
+:root[data-nft-skin|="sample"] .nebula-category-grid > .nebula-category-card::before {
+    content: var(--construction-bay, none);
+    position: absolute;
+    inset-block-start: 1rem;
+    inset-inline-start: 1rem;
+    z-index: 1;
+    color: var(--color-muted);
+    font-family: var(--font-accent);
+    font-size: 0.75rem;
+    line-height: 1rem;
+}
+
+:root[data-nft-skin|="sample"] .nebula-category-grid > .nebula-category-card .nebula-category-card-media {
+    border-block-end: 1px solid var(--color-border);
+    border-radius: 0;
+    background: none;
+}
+
+:root[data-nft-skin|="sample"] .nebula-category-grid > .nebula-category-card .nebula-category-card-media img {
+    padding: 1rem;
+    object-fit: contain;
+}
+
+:root[data-nft-skin|="sample"] .nebula-category-grid > .nebula-category-card .nebula-category-card-name {
+    margin: 0;
+    padding: 1.25rem 0 1.25rem 1rem;
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.25rem;
+    text-decoration: none;
+}
+
+:root[data-nft-skin|="sample"] .nebula-category-grid > .nebula-category-card .nebula-category-card-arrow {
+    margin: 0 1rem 0 0;
+}
+
+:root[data-nft-skin|="sample"] .nebula-row .nebula-heading:where(h2) {
+    font-size: var(--section-title-size);
+    line-height: var(--section-title-line-height);
+    letter-spacing: var(--section-title-letter-spacing);
+    text-transform: var(--section-title-transform);
+}
+
+/* Plain HTML pages (about, shipping, policies) carry no builder heading classes, so they take the title tokens here. */
+:root[data-nft-skin|="sample"] .cms-page-title {
+    font-family: var(--font-heading);
+    font-size: var(--page-title-size);
+    line-height: var(--page-title-line-height);
+    text-transform: var(--page-title-transform);
+}
+
+:root[data-nft-skin|="sample"] .cms-page-content > h2 {
+    font-family: var(--font-heading);
+    font-size: var(--section-title-size);
+    line-height: var(--section-title-line-height);
+    letter-spacing: var(--section-title-letter-spacing);
+    text-transform: var(--section-title-transform);
+}
+
+/* Page container: one 90rem shell with a fluid gutter, so header, content, banners and footer share a left edge. */
+:root[data-nft-skin|="sample"] {
+    --page-gutter: clamp(1.25rem, 4vw, 4rem);
+    --construction-gutter: var(--page-gutter);
+}
+
+:root[data-nft-skin|="sample"] .container {
+    width: 100%;
+    max-width: 90rem;
+}
+
+:root[data-nft-skin|="sample"] :is(.container, .nft-subcats, .max-w-7xl:not(.nebula-banner)):not(.max-w-7xl *) {
+    padding-inline: var(--construction-gutter);
+}
+
+/* The widget template pads its own section with the page gutter, but the home row around the slider already carries it. */
+:root[data-nft-skin|="sample"] .nebula-product-slider .container {
+    padding-inline: 0;
+}
+
+@media (max-width: 1023.98px) {
+    :root[data-nft-skin|="sample"] .page-layout-2columns-left:not(.account) .columns .sidebar-main {
+        padding-inline: var(--construction-gutter);
+    }
+}
+
+@media (min-width: 1024px) {
+    :root[data-nft-skin|="sample"] .page-layout-2columns-left:not(.account) .columns:has(> .sidebar-main) {
+        padding-inline: var(--construction-gutter);
+    }
+
+    /* The columns row already carries the gutter, so a container inside the main column must not add it again. */
+    :root[data-nft-skin|="sample"] .page-layout-2columns-left:not(.account) .columns:has(> .sidebar-main) .column.main .container {
+        padding-inline: 0;
+    }
+}
+
+/* Department tiles carry their bay number, in catalog (menu) order like the category page eyebrows.
+   Subcategory tiles carry none. */
+:root[data-nft-skin|="sample"] .nebula-category-card[href="/building-materials.html"] { --construction-bay: "01"; }
+:root[data-nft-skin|="sample"] .nebula-category-card[href="/tools-workshop.html"] { --construction-bay: "02"; }
+:root[data-nft-skin|="sample"] .nebula-category-card[href="/paint-decorating.html"] { --construction-bay: "03"; }
+:root[data-nft-skin|="sample"] .nebula-category-card[href="/electrical-lighting.html"] { --construction-bay: "04"; }
+:root[data-nft-skin|="sample"] .nebula-category-card[href="/garden-site.html"] { --construction-bay: "05"; }
+
+:root[data-nft-skin|="sample"] .nebula-banner.max-w-7xl:not(.max-w-7xl *) {
+    width: calc(100% - 2 * var(--construction-gutter));
+    max-width: calc(90rem - 2 * var(--construction-gutter));
+}
+
+:root[data-nft-skin|="sample"] {
+    --color-accent: light-dark(
+        oklch(from var(--color-primary) min(l, 0.45) c h),
+        oklch(from var(--color-primary) max(l, 0.8) c h)
+    );
+    --color-error: light-dark(#d40000, #ff6467);
+    --shadow-color: light-dark(#0000001a, #03040740);
+    --stock-line-color: light-dark(oklch(from var(--color-success) min(l, 0.5) c h), var(--color-success));
+    --bundle-ok: light-dark(#15803d, #16a34a);
+    --bundle-warn: light-dark(#8a5a00, #f09e2e);
+}
+
+:root[data-nft-skin|="sample"] .c-stock-note {
+    color: light-dark(oklch(from var(--color-warning, #f09e2e) min(l, 0.55) c h), var(--color-warning, #f09e2e));
+}
+
+/* Site chrome: ink announcement bar and footer, brand coloured newsletter band. The ink, accent and paper
+   tokens come from the skin manifest, so each colour skin sets its own. */
+:root[data-nft-skin|="sample"] .page-header > div:first-child {
+    background: var(--construction-ink);
+    color: var(--construction-chalk);
+    border: 0;
+    font-size: 0.75rem;
+}
+
+:root[data-nft-skin|="sample"] .page-header > div:first-child a {
+    color: var(--construction-ink-muted);
+}
+
+:root[data-nft-skin|="sample"] .page-header > div:first-child a:hover {
+    color: var(--construction-chalk);
+}
+
+:root[data-nft-skin|="sample"] .nft-header-stacked-nav {
+    border-block-width: 1px;
+    border-image: conic-gradient(var(--color-border) 0 0) 1 0 / 1px 0 / 0 100vw;
+}
+
+/* Header rhythm of the live shop: 24px above and below a 46px (mobile) or 52px logo, a 54px nav bar. */
+:root[data-nft-skin|="sample"] .page-header .\@container > div:not(.nft-header-stacked-nav) {
+    padding-block: 1.5rem;
+}
+
+:root[data-nft-skin|="sample"] .page-header .\@container > div:first-child {
+    padding-block-end: 1.25rem;
+}
+
+:root[data-nft-skin|="sample"] .page-header .c-search-form {
+    padding-block-end: 1.5rem;
+}
+
+:root[data-nft-skin|="sample"] .page-header a > img {
+    max-width: none;
+    max-height: 2.875rem;
+}
+
+@media (min-width: 64rem) {
+    :root[data-nft-skin|="sample"] .page-header .\@container > div:first-child {
+        padding-block-end: 1.5rem;
+    }
+
+    :root[data-nft-skin|="sample"] .page-header .c-search-form {
+        padding-block-end: 0;
+    }
+
+    :root[data-nft-skin|="sample"] .page-header a > img {
+        max-height: 3.25rem;
+    }
+}
+
+:root[data-nft-skin|="sample"] .nft-nav-mobile-row {
+    min-height: 53px;
+}
+
+@container (min-width: 72rem) {
+    :root[data-nft-skin|="sample"] .nft-header-stacked-nav {
+        padding-block: 0.5rem calc(0.5rem - 1px);
+    }
+}
+
+:root[data-nft-skin|="sample"] .nft-nav-link.--highlight {
+    color: var(--construction-nav-highlight);
+}
+
+:root[data-nft-skin|="sample"] .newsletter-band {
+    --band-fg: oklch(from var(--color-primary) clamp(0.28, (0.6 - l) * 100, 0.97) 0.01 145);
+    --band-inverse: oklch(from var(--color-primary) clamp(0.28, (l - 0.6) * 100, 0.97) 0.01 145);
+    --color-fg: var(--band-fg);
+    --color-muted: var(--band-fg);
+    --color-accent: var(--band-fg);
+    margin-block-start: 0;
+    border: 0;
+    background: var(--color-primary);
+    color: var(--color-fg);
+}
+
+:root[data-nft-skin|="sample"] .newsletter-band h2 {
+    --newsletter-band-heading-size: 2.25rem;
+    line-height: 2.5rem;
+}
+
+:root[data-nft-skin|="sample"] .newsletter-band .c-input {
+    border-color: color-mix(in srgb, var(--band-fg) 85%, transparent);
+    background: none;
+    color: var(--band-fg);
+}
+
+:root[data-nft-skin|="sample"] .newsletter-band .c-input::placeholder {
+    color: var(--band-fg);
+}
+
+:root[data-nft-skin|="sample"] .newsletter-band .btn {
+    border-color: var(--band-fg);
+    background: var(--band-fg);
+    color: var(--band-inverse);
+}
+
+:root[data-nft-skin|="sample"] .page-bottom,
+:root[data-nft-skin|="sample"] .page-footer {
+    --color-fg: var(--construction-chalk);
+    --color-muted: var(--construction-ink-muted);
+    --color-border: var(--construction-ink-line);
+    --color-accent: oklch(from var(--color-primary) max(l, 0.8) c h);
+    background: var(--construction-ink);
+    color: var(--color-fg);
+}
+
+:root[data-nft-skin|="sample"] :is(.page-bottom, .page-footer) .c-input:not(.newsletter-band *) {
+    color: oklch(from var(--color-surface) clamp(0.28, (0.6 - l) * 100, 0.97) 0.01 145);
+}
+
+:root[data-nft-skin|="sample"] .page-footer > div {
+    margin-block-start: 0;
+    border: 0;
+    background: none;
+}
+
+@media (min-width: 1024px) {
+    :root[data-nft-skin|="sample"] .nft-filters[data-nft-filters-mode="sidebar"] {
+        box-shadow: none;
+    }
+}
+
+/* Product cards: plain body-face names; the CMS link underline also reaches widget grids. */
+:root[data-nft-skin|="sample"] :is(.card > a, .card .card-link) {
+    color: var(--color-fg);
+    text-decoration: none;
+}
+
+:root[data-nft-skin|="sample"] :is(.card > a, .card .card-link) :is(h2, h3) {
+    min-block-size: 3rem;
+    font-family: var(--font-body);
+    line-height: 1.5rem;
+    text-transform: none;
+    letter-spacing: normal;
+}
+
+:root[data-nft-skin|="sample"] .card.--framed {
+    border-block-start: 3px solid var(--color-tertiary);
+}
+
+:root[data-nft-skin|="sample"] .card-brand {
+    font-family: var(--font-accent);
+    font-weight: 400;
+}
+
+/* The material tag (card size line); price and button sit at the card foot so a row
+   with and without a tag still lines up. */
+:root[data-nft-skin|="sample"] .card .card-size {
+    align-self: flex-start;
+    margin-block-start: 0.5rem;
+    padding: 0.125rem 0.5rem;
+    border-radius: var(--card-chip-radius);
+    background: var(--card-chip-bg);
+    color: var(--card-chip-color);
+    font-family: var(--font-accent);
+    font-size: 0.75rem;
+    line-height: 1rem;
+}
+
+:root[data-nft-skin|="sample"] .card .card-price {
+    margin-block-start: auto;
+    padding-block-start: 0.75rem;
+}
+
+:root[data-nft-skin|="sample"] .card .card-action {
+    margin-block-start: 0;
+    box-sizing: content-box;
+    min-block-size: calc(2 * 1.25rem + 2 * var(--card-btn-py, var(--btn-py, 0.375rem)) + 2px);
+}
+
+:root[data-nft-skin|="sample"] .card .card-action .btn.--secondary {
+    padding-block: var(--card-btn-py, var(--btn-py, 0.375rem));
+    padding-inline: 0.5rem;
+    min-block-size: var(--card-btn-min-size, var(--control-height, auto));
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    text-wrap: balance;
+    vertical-align: top;
+}
+
+/* Home benefits row: icon beside the text, ink title over a muted line, no link styling. */
+:root[data-nft-skin|="sample"] .construction-benefits {
+    padding-block: 0;
+    --construction-about-muted: var(--color-muted);
+}
+
+:root[data-nft-skin|="sample"] .construction-benefits .nebula-columns {
+    --_cols: 4;
+    --_gap: 1.25rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, max(var(--grid-tile-min, 9rem), (100% - (var(--_cols) - 1) * var(--_gap)) / var(--_cols))), 1fr));
+    gap: 1.5rem var(--_gap);
+    align-items: stretch;
+    border-block-end: 1px solid var(--color-border);
+    padding-block: 1.75rem;
+    color: var(--color-fg);
+}
+
+:root[data-nft-skin|="sample"] .construction-benefits .nebula-text {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    inline-size: 100%;
+}
+
+:root[data-nft-skin|="sample"] .construction-benefits .nebula-text-icon {
+    flex-shrink: 0;
+    margin-block-start: 0.25rem;
+    color: var(--color-accent);
+}
+
+:root[data-nft-skin|="sample"] .construction-benefits .nebula-text-icon svg {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+:root[data-nft-skin|="sample"] .construction-benefits p {
+    margin: 0;
+    color: var(--construction-about-muted);
+    font-size: 0.75rem;
+    line-height: 1rem;
+}
+
+:root[data-nft-skin|="sample"] .construction-benefits a {
+    color: var(--color-muted);
+    text-decoration: none;
+}
+
+:root[data-nft-skin|="sample"] .construction-benefits strong {
+    display: inline-block;
+    margin-block-end: 0.25rem;
+    color: var(--color-fg);
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.25rem;
+}
+
+/* Home project cards: copy overlaid on the photo behind a dark scrim, link ending in an arrow. */
+:root[data-nft-skin|="sample"] .construction-project {
+    display: grid;
+    position: relative;
+    overflow: hidden;
+    min-height: 20rem;
+    border: 0;
+    border-radius: 0.25rem;
+    background: var(--color-secondary);
+    color: #ffffff;
+}
+
+:root[data-nft-skin|="sample"] .construction-project:not(:only-child) {
+    border-radius: 0;
+}
+
+:root[data-nft-skin|="sample"] .construction-project:first-child:not(:only-child) {
+    border-start-start-radius: 0.25rem;
+    border-start-end-radius: 0.25rem;
+}
+
+:root[data-nft-skin|="sample"] .construction-project:last-child:not(:only-child) {
+    border-end-start-radius: 0.25rem;
+    border-end-end-radius: 0.25rem;
+}
+
+@media (min-width: 64rem) {
+    :root[data-nft-skin|="sample"] .construction-project:first-child:not(:only-child) {
+        border-start-end-radius: 0;
+        border-end-start-radius: 0.25rem;
+        border-end-end-radius: 0;
+    }
+
+    :root[data-nft-skin|="sample"] .construction-project:last-child:not(:only-child) {
+        border-start-start-radius: 0;
+        border-start-end-radius: 0.25rem;
+        border-end-start-radius: 0;
+        border-end-end-radius: 0.25rem;
+    }
+}
+
+:root[data-nft-skin|="sample"] .construction-project > * {
+    grid-area: 1 / 1;
+}
+
+:root[data-nft-skin|="sample"] .construction-project .nebula-card-image,
+:root[data-nft-skin|="sample"] .construction-project > img.nebula-card-image {
+    position: absolute;
+    inset: 0;
+    aspect-ratio: auto;
+}
+
+:root[data-nft-skin|="sample"] .construction-project .nebula-card-image img,
+:root[data-nft-skin|="sample"] .construction-project > img.nebula-card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+:root[data-nft-skin|="sample"] .construction-project .nebula-card-body {
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 2rem;
+    background: linear-gradient(to top, color-mix(in srgb, var(--construction-ink) 90%, transparent), color-mix(in srgb, var(--construction-ink) var(--construction-overlay-top), transparent) 70%);
+}
+
+@media (min-width: 64rem) {
+    :root[data-nft-skin|="sample"] .construction-project .nebula-card-body {
+        padding: 2.5rem;
+    }
+}
+
+:root[data-nft-skin|="sample"] .construction-project .nebula-card-eyebrow {
+    align-self: flex-start;
+    margin: 0;
+    padding: 0.25rem 0.5rem;
+    background: var(--color-secondary);
+    color: var(--construction-on-ink-accent);
+    font-family: var(--font-accent);
+    font-size: var(--eyebrow-size);
+    letter-spacing: var(--eyebrow-letter-spacing);
+    text-transform: var(--eyebrow-transform);
+}
+
+:root[data-nft-skin|="sample"] .construction-project .nebula-card-title {
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1;
+    max-inline-size: 12em;
+    text-wrap: balance;
+    text-transform: uppercase;
+}
+
+:root[data-nft-skin|="sample"] .construction-project .nebula-card-text,
+:root[data-nft-skin|="sample"] .construction-project .nebula-card-text p {
+    color: var(--construction-ink-muted);
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+:root[data-nft-skin|="sample"] .construction-project .nebula-card-link {
+    align-self: flex-start;
+    margin-block-start: 0.5rem;
+    padding: 0.625rem 1rem;
+    border-radius: 0.25rem;
+    background: #ffffff;
+    color: var(--construction-ink);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+:root[data-nft-skin|="sample"] .construction-project .nebula-card-link:hover {
+    background: var(--construction-on-ink-accent);
+}
+
+:root[data-nft-skin|="sample"] .construction-project .nebula-card-link::after {
+    content: " \2197";
+}
+
+/* Home about band: ruled top edge, wide column gap, mono eyebrow and plain ink link. */
+:root[data-nft-skin|="sample"] .construction-about {
+    border-block-start: 1px solid var(--color-border);
+    --construction-about-muted: var(--color-muted);
+}
+
+:root[data-nft-skin|="sample"] .construction-about .nebula-columns {
+    column-gap: 5rem;
+}
+
+:root[data-nft-skin|="sample"] .construction-about .nebula-column {
+    padding: 0;
+}
+
+:root[data-nft-skin|="sample"] .construction-about-eyebrow {
+    color: var(--construction-about-muted);
+    font-family: var(--font-accent);
+    font-size: var(--eyebrow-size);
+    letter-spacing: var(--eyebrow-letter-spacing);
+    text-transform: var(--eyebrow-transform);
+}
+
+:root[data-nft-skin|="sample"] .construction-about .nebula-heading {
+    font-size: clamp(2.25rem, 3.5vw, 2.8rem);
+}
+
+:root[data-nft-skin|="sample"] .construction-about p {
+    color: var(--construction-about-muted);
+}
+
+:root[data-nft-skin|="sample"] .construction-about a {
+    color: var(--color-fg);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+:root[data-nft-skin|="sample"] .footer-cols li {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+/* PDP panels take the department tokens: one default here, the category accent when it has one. */
+:root[data-nft-skin|="sample"] {
+    --construction-dept-surface: var(--color-tertiary);
+    --construction-dept-accent: var(--construction-rust-text);
+}
+
+:root[data-nft-skin|="sample"] .c-pdp-page {
+    --category-surface: color-mix(in oklab, var(--category-accent) 14%, var(--color-surface));
+    --construction-dept-accent: var(--category-accent, var(--construction-rust-text));
+    --construction-dept-surface: var(--category-surface, var(--color-tertiary));
+}
+
+:root[data-nft-skin|="sample"] .nebula-product-slider .nft-card-media {
+    aspect-ratio: 1;
+    border-radius: 0;
+    background: var(--color-bg);
+}
+
+:root[data-nft-skin|="sample"] .nebula-product-slider .nft-card-media img {
+    object-fit: contain;
+}
+
+:root[data-nft-skin|="sample"] .nebula-product-slider .nft-price {
+    font-size: 1.25rem;
+}
+
+:root[data-nft-skin|="sample"] :has(> .nebula-text + .nebula-heading + .nebula-link-row) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 1rem;
+    align-items: baseline;
+}
+
+:root[data-nft-skin|="sample"] :has(> .nebula-text + .nebula-heading + .nebula-link-row) > * {
+    grid-column: 1 / -1;
+}
+
+:root[data-nft-skin|="sample"] :has(> .nebula-text + .nebula-heading + .nebula-link-row) > .nebula-heading {
+    grid-column: 1;
+    grid-row: 2;
+    margin-block-start: 0;
+}
+
+:root[data-nft-skin|="sample"] :has(> .nebula-text + .nebula-heading + .nebula-link-row) > .nebula-link-row {
+    grid-column: 2;
+    grid-row: 2;
+    margin-block-end: 1.5rem;
+}
+
+:root[data-nft-skin|="sample"] .nebula-text:has(+ .nebula-heading + .nebula-link-row) p {
+    color: var(--color-muted);
+    font-family: var(--font-accent);
+    font-size: var(--eyebrow-size);
+    letter-spacing: var(--eyebrow-letter-spacing);
+    line-height: 1rem;
+    margin-block-end: 0.75rem;
+    text-transform: var(--eyebrow-transform);
+}
+
+:root[data-nft-skin|="sample"] .nebula-link-row .nebula-btn--link {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--color-fg);
+    border-radius: 0.25rem;
+    color: var(--color-fg);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+:root[data-nft-skin|="sample"] .nebula-link-row .nebula-btn--link:hover {
+    background: var(--color-fg);
+    color: var(--color-bg);
+    text-decoration: none;
+}
+
+@media (max-width: 639px) {
+    :root[data-nft-skin|="sample"] :has(> .nebula-text + .nebula-heading + .nebula-link-row) > .nebula-link-row {
+        grid-column: 1 / -1;
+        grid-row: 3;
+    }
+
+    :root[data-nft-skin|="sample"] :has(> .nebula-text + .nebula-heading + .nebula-link-row) > .nebula-heading {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Home hero: display-face accent line, mono lead-in with an orange marker, muted intro, 14px CTAs
+ * with the second one as an underlined link. Banner tokens are set on the home page only so the
+ * category hero keeps its own look. */
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner {
+    --banner-eyebrow-letter-spacing: 0.05em;
+    --eyebrow-color: var(--construction-ink-muted);
+    --eyebrow-opacity: 1;
+    --banner-subtitle-size: 1rem;
+    --banner-subtitle-line-height: 1.75;
+    --banner-subtitle-measure: 28rem;
+    --banner-subtitle-color: var(--construction-ink-muted);
+    --banner-subtitle-opacity: 1;
+    --banner-btn-arrow: "\2197";
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-banner-lead-in {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-accent);
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-banner-lead-in::before {
+    content: "";
+    inline-size: 0.4rem;
+    block-size: 0.4rem;
+    background: var(--color-primary);
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-title-accent {
+    font-family: var(--font-heading);
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-banner-actions {
+    align-items: center;
+    gap: 1.5rem;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-banner-actions .nebula-btn {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--primary {
+    padding: 1rem 1.5rem;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--secondary {
+    padding: 0 0 0.125rem;
+    border: 0;
+    border-block-end: 1px solid currentColor;
+    border-radius: 0;
+    background: none;
+    color: inherit;
+    font-weight: 500;
+}
+
+/* Home hero height follows its content, as live: 56px panel padding and 28/28/32/40px steps
+ * between lead-in, headline, intro, actions and footnote. */
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner {
+    min-block-size: 0;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner-content {
+    padding: 3rem 1.25rem;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner-lead-in {
+    margin-block-end: 0.75rem;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-banner-actions {
+    margin-block-start: 1rem;
+}
+
+/* Below the split the text leads and the photo follows at a fixed height. */
+@media (max-width: 47.99rem) {
+    :root[data-nft-skin|="sample"] .cms-index-index .nebula-banner-media {
+        order: 1;
+        aspect-ratio: auto;
+        block-size: 18rem;
+    }
+}
+
+@media (min-width: 48rem) {
+    :root[data-nft-skin|="sample"] .cms-index-index .nebula-banner-content {
+        padding: 3.5rem 4vw;
+    }
+}
+
+/* PDP top: the gallery and the buy form sit on white panels; the gallery's is capped in the
+ * department colour, and the add to basket button fills the row beside the quantity stepper. */
+:root[data-nft-skin|="sample"] .c-pdp > div:first-of-type {
+    align-self: start;
+    padding: 1rem;
+    border: 1px solid var(--construction-dept-surface);
+    border-block-start: 6px solid var(--construction-dept-accent);
+    border-radius: 0.25rem;
+    background: var(--color-surface);
+}
+
+@media (min-width: 64rem) {
+    :root[data-nft-skin|="sample"] .c-pdp {
+        --pdp-gap: 3.5rem;
+    }
+
+    :root[data-nft-skin|="sample"] .c-pdp > div:first-of-type {
+        padding: 1.75rem;
+    }
+}
+
+:root[data-nft-skin|="sample"] .c-pdp > div:first-of-type .gallery-frame {
+    border-radius: 0;
+    background: none;
+}
+
+:root[data-nft-skin|="sample"] .c-pdp > div:last-of-type h1 {
+    font-size: 2rem;
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+    text-transform: none;
+}
+
+@media (min-width: 64rem) {
+    :root[data-nft-skin|="sample"] .c-pdp > div:last-of-type h1 {
+        font-size: 1.875rem;
+    }
+}
+
+:root[data-nft-skin|="sample"] .c-pdp > div:last-of-type .c-facts {
+    font-size: 0.75rem;
+    line-height: 1rem;
+}
+
+:root[data-nft-skin|="sample"] .c-pdp > div:last-of-type .c-facts dt {
+    font-weight: 400;
+    color: var(--color-muted);
+}
+
+:root[data-nft-skin|="sample"] .c-pdp > div:last-of-type .c-pdp-price .price {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+}
+
+:root[data-nft-skin|="sample"] .c-stock-line {
+    display: inline-flex;
+    align-items: center;
+    margin-block-start: 1rem;
+    gap: 0.5rem;
+    line-height: 1rem;
+}
+
+:root[data-nft-skin|="sample"] .c-stock-line::before {
+    content: "";
+    inline-size: 6px;
+    block-size: 6px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+:root[data-nft-skin|="sample"] .c-pdp > div:last-of-type .cms-content {
+    color: var(--color-muted);
+    font-size: 0.875rem;
+    line-height: 1.75rem;
+}
+
+:root[data-nft-skin|="sample"] .c-pdp > div:last-of-type > form {
+    padding: 1.25rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.25rem;
+    background: var(--color-surface);
+}
+
+:root[data-nft-skin|="sample"] .c-pdp-buy {
+    flex-wrap: wrap;
+}
+
+:root[data-nft-skin|="sample"] .c-pdp-buy .btn.--primary {
+    flex: 1 1 100%;
+    justify-content: center;
+    min-block-size: 3.5rem;
+    font-size: 1rem;
+}
+
+:root[data-nft-skin|="sample"] .c-pdp-save button {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5rem;
+    padding: 0;
+}
+
+/* Delivery, returns and help under the buy box, and the project notebook below it, as white cards. */
+:root[data-nft-skin|="sample"] :is(.sample-pdp-trust, .sample-pdp-notebook > div) {
+    margin-block-start: 1.25rem;
+    padding: 1.25rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.25rem;
+    background: var(--color-surface);
+}
+
+:root[data-nft-skin|="sample"] :is(.sample-pdp-trust, .sample-pdp-notebook) h2 {
+    margin: 0 0 0.75rem;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5rem;
+}
+
+:root[data-nft-skin|="sample"] :is(.sample-pdp-trust, .sample-pdp-notebook) ul {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+:root[data-nft-skin|="sample"] .sample-pdp-trust li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+
+:root[data-nft-skin|="sample"] .sample-pdp-trust svg {
+    flex-shrink: 0;
+    inline-size: 1.5rem;
+    block-size: 1.5rem;
+    color: var(--color-accent);
+}
+
+:root[data-nft-skin|="sample"] .sample-pdp-trust p {
+    margin: 0;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+:root[data-nft-skin|="sample"] .sample-pdp-trust a {
+    color: var(--color-muted);
+    text-decoration: none;
+}
+
+:root[data-nft-skin|="sample"] .sample-pdp-trust strong {
+    color: var(--color-fg);
+    font-weight: 600;
+}
+
+:root[data-nft-skin|="sample"] .sample-pdp-notebook li {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+:root[data-nft-skin|="sample"] .sample-pdp-notebook__panel li {
+    padding-inline-start: 1.75rem;
+    position: relative;
+}
+
+:root[data-nft-skin|="sample"] .sample-pdp-notebook__panel li::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0;
+    inset-block-start: 0.125rem;
+    inline-size: 1rem;
+    block-size: 1rem;
+    border: 2px solid var(--color-accent);
+    border-radius: 0.2rem;
+}
+
+:root[data-nft-skin|="sample"] .sample-pdp-notebook__next a {
+    display: grid;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.25rem;
+    color: var(--color-muted);
+    text-decoration: none;
+}
+
+:root[data-nft-skin|="sample"] .sample-pdp-notebook__next a:is(:hover, :focus-visible) {
+    border-color: var(--color-accent);
+}
+
+:root[data-nft-skin|="sample"] .sample-pdp-notebook__next strong {
+    color: var(--color-fg);
+    font-weight: 600;
+}
+
+:root[data-nft-skin|="sample"] .c-pdp-details--panel {
+    border-radius: 0.25rem;
+}
+
+/* Free renders the plain tabs variant; the skin boxes it as construction's jump-tabs panel. */
+:root[data-nft-skin|="sample"] .c-pdp-details:not(.c-pdp-details--panel) {
+    margin-block-start: 2rem;
+    padding: 2.25rem;
+    border-width: 1px;
+    border-radius: 0.25rem;
+    background: var(--color-surface);
+}
+
+@media (width < 30rem) {
+    :root[data-nft-skin|="sample"] .c-pdp-details:not(.c-pdp-details--panel) {
+        padding: 1.25rem;
+    }
+}
+
+:root[data-nft-skin|="sample"] .c-pdp-details:not(.c-pdp-details--panel) .tabs > [role="group"] {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 1;
+    background: var(--color-surface);
+}
+
+:root[data-nft-skin|="sample"] .c-pdp-details:not(.c-pdp-details--panel) .tabs > [role="group"] > label {
+    font-weight: 600;
+}
+
+:root[data-nft-skin|="sample"] .c-pdp-details:not(.c-pdp-details--panel) .cms-content h3 {
+    margin-block: 1.75rem 0.75rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.75rem;
+}
+
+:root[data-nft-skin|="sample"] .c-pdp-details:not(.c-pdp-details--panel) .cms-content li + li {
+    margin-block-start: 0.5rem;
+}
+
+:root[data-nft-skin|="sample"] :is(.c-pdp-details h3, #reviews h2, #review-form h2) {
+    font-family: var(--font-body);
+}
+
+:root[data-nft-skin|="sample"] #review-form {
+    margin-block-start: 1.5rem;
+    padding-block: 1.5rem;
+    border-block-end: 1px solid var(--color-border);
+}
+
+:root[data-nft-skin|="sample"] #review-form > summary {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 2rem;
+    text-transform: uppercase;
+}
+
+:root[data-nft-skin|="sample"] #review-form > summary::after {
+    margin-inline-start: 0.75rem;
+    color: var(--color-accent);
+}
+
+:root[data-nft-skin|="sample"] .breadcrumbs {
+    font-size: 0.75rem;
+    line-height: 1rem;
+}
+
+/* Home layout without NFT Pro: Free compiles none of the CMS component CSS or most utilities the
+ * home markup carries, so the skin lays out the hero, the department tiles and the about image itself. */
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner > * {
+    min-inline-size: 0;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner-media {
+    position: relative;
+    display: block;
+    inline-size: 100%;
+    aspect-ratio: 4 / 3;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+:root[data-nft-skin|="sample"] .nebula-banner-backdrop--dark {
+    background: var(--banner-dark-bg);
+    color: #ffffff;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 2rem;
+}
+
+@media (min-width: 40rem) {
+    :root[data-nft-skin|="sample"] .cms-index-index .nebula-banner-content {
+        padding: 3rem;
+    }
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner-lead-in {
+    margin-block-start: 0;
+    color: var(--construction-ink-muted);
+    font-size: var(--banner-eyebrow-size);
+    font-weight: 400;
+    line-height: 1.3;
+    letter-spacing: var(--banner-eyebrow-letter-spacing);
+    text-transform: uppercase;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner-headline {
+    margin: 0;
+    max-inline-size: 48rem;
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 11vw, 3.75rem);
+    font-weight: var(--banner-title-weight);
+    line-height: var(--banner-title-line-height);
+    text-transform: var(--banner-title-transform);
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-title-accent {
+    display: block;
+    color: var(--construction-on-ink-accent);
+    font-style: normal;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner-intro {
+    max-inline-size: var(--banner-subtitle-measure);
+    color: var(--banner-subtitle-color);
+    font-size: var(--banner-subtitle-size);
+    line-height: var(--banner-subtitle-line-height);
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-banner-actions {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn {
+    display: inline-flex;
+    gap: 0.375rem;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--primary {
+    border: 1px solid transparent;
+    border-radius: var(--radius-control);
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    font-weight: 600;
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--primary::after {
+    content: var(--banner-btn-arrow);
+}
+
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--secondary {
+    color: #ffffff;
+}
+
+@media (min-width: 48rem) {
+    :root[data-nft-skin|="sample"] .cms-index-index .nebula-banner {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        min-block-size: 31.875rem;
+    }
+
+    :root[data-nft-skin|="sample"] .cms-index-index .nebula-banner-media {
+        order: 2;
+        aspect-ratio: auto;
+    }
+
+    :root[data-nft-skin|="sample"] .cms-index-index .nebula-banner-headline {
+        font-size: var(--banner-title-size);
+    }
+}
+
+:root[data-nft-skin|="sample"] .nebula-category-grid {
+    display: grid;
+    --_cols: 4;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, max(var(--grid-tile-min, 9rem), (100% - (var(--_cols) - 1) * var(--_gap, 1.25rem)) / var(--_cols))), 1fr));
+}
+
+:root[data-nft-skin|="sample"] .nebula-category-grid > .nebula-category-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 2.25rem;
+    column-gap: 0.75rem;
+    align-items: center;
+    overflow: hidden;
+    text-decoration: none;
+}
+
+:root[data-nft-skin|="sample"] .nebula-category-grid > .nebula-category-card .nebula-category-card-media {
+    grid-column: 1 / -1;
+    display: block;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+
+:root[data-nft-skin|="sample"] .nebula-category-grid > .nebula-category-card .nebula-category-card-media img {
+    width: 100%;
+    height: 100%;
+}
+
+:root[data-nft-skin|="sample"] .nebula-category-grid > .nebula-category-card .nebula-category-card-name {
+    text-align: start;
+}
+
+
+:root[data-nft-skin|="sample"] .construction-project .nebula-card-body {
+    gap: 0.5rem;
+}
+
+:root[data-nft-skin|="sample"] .construction-about .nebula-column > img {
+    aspect-ratio: 16 / 9;
+    border-radius: var(--radius-surface);
+}
+
+/* Category bottom block: a bordered two column card under the product grid, like the construction checklist band. */
+:root[data-nft-skin|="sample"] .sample-category-bottom {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    margin-block: 3rem;
+    border: 1px solid var(--color-border);
+    border-radius: 0.25rem;
+    background: var(--color-surface);
+    color: var(--color-fg);
+    overflow: hidden;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-bottom > div {
+    padding: clamp(1.25rem, 3.125vw, 2.5rem);
+}
+
+:root[data-nft-skin|="sample"] .sample-category-bottom > div + div {
+    border-block-start: 1px solid var(--color-border);
+}
+
+@media (min-width: 48rem) {
+    :root[data-nft-skin|="sample"] .sample-category-bottom > div + div {
+        border-block-start: 0;
+        border-inline-start: 1px solid var(--color-border);
+    }
+}
+
+:root[data-nft-skin|="sample"] .sample-category-bottom h2 {
+    margin: 0 0 1rem;
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-bottom li {
+    display: flex;
+    gap: 0.75rem;
+    padding-block: 0.875rem;
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+    counter-increment: bottom-step;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-bottom li + li {
+    border-block-start: 1px solid var(--color-border);
+}
+
+:root[data-nft-skin|="sample"] .sample-category-bottom li::before {
+    content: counter(bottom-step, decimal-leading-zero);
+    flex: none;
+    color: var(--color-muted);
+    font-family: var(--font-accent);
+    font-size: 0.75rem;
+    line-height: 1.5rem;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-bottom a {
+    color: var(--color-fg);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+@media (max-width: 1023.98px) {
+    :root[data-nft-skin|="sample"] .sample-category-bottom {
+        margin-inline: var(--construction-gutter);
+    }
+}
+
+/* CMS pages without NFT Pro: Free compiles none of the CMS component CSS, so the skin lays out the
+ * page hero, the guide card beside the text column and the closing call to action itself. */
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-media {
+    position: relative;
+    display: block;
+    aspect-ratio: 16 / 9;
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-backdrop--dark .nebula-banner-content,
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-content.nebula-banner-backdrop--dark {
+    padding: 2rem 1.5rem;
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-lead-in {
+    margin: 0;
+    color: var(--color-muted);
+    font-family: var(--font-accent);
+    font-size: var(--eyebrow-size);
+    letter-spacing: var(--eyebrow-letter-spacing);
+    text-transform: var(--eyebrow-transform);
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-backdrop--dark .nebula-banner-lead-in {
+    color: var(--construction-ink-muted);
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-backdrop--dark .nebula-btn--secondary {
+    color: #ffffff;
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-headline {
+    margin: 0;
+    color: inherit;
+    font-family: var(--font-heading);
+    text-transform: var(--banner-title-transform);
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-intro {
+    max-width: 36rem;
+    font-size: 1.25rem;
+    line-height: 1.6;
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-btn--primary {
+    display: inline-flex;
+    padding: 0.75rem 1.25rem;
+    border: 1px solid transparent;
+    border-radius: var(--radius-control);
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Free category hero: the intro block as the beige department panel the Pro hero draws, photo on the right from 48rem. */
+:root[data-nft-skin|="sample"] .sample-category-hero {
+    display: grid;
+    margin-block: 1rem;
+    border: 1px solid var(--color-border);
+    background: var(--color-tertiary);
+    color: var(--color-on-tertiary);
+}
+
+:root[data-nft-skin|="sample"] .sample-category-hero-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 2rem 1.25rem;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-hero p {
+    margin: 0;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-hero-eyebrow {
+    font-family: var(--font-accent);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    line-height: 1rem;
+    text-transform: uppercase;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-hero-intro {
+    max-width: 42rem;
+    font-size: 1.125rem;
+    line-height: 1.625;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-hero-link {
+    padding-block-end: 0.25rem;
+    border-block-end: 1px solid currentColor;
+    color: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-hero-link::after {
+    content: "\2192" / "";
+    margin-inline-start: 1rem;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-hero img {
+    display: none;
+}
+
+@media (min-width: 48rem) {
+    :root[data-nft-skin|="sample"] .sample-category-hero {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    }
+
+    :root[data-nft-skin|="sample"] .sample-category-hero-body {
+        justify-content: center;
+        padding: 3rem;
+    }
+
+    :root[data-nft-skin|="sample"] .sample-category-hero img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        max-height: 20rem;
+        padding: 1.5rem;
+        border-inline-start: 1px solid var(--color-border);
+        background: var(--construction-bay-paper);
+        object-fit: contain;
+    }
+}
+
+/* Tip strip: one ruled line under the hero, label left, link pushed right. */
+:root[data-nft-skin|="sample"] .sample-tip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 1rem;
+    margin-block: 0 1.5rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+    color: var(--color-fg);
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+}
+
+:root[data-nft-skin|="sample"] .sample-tip strong {
+    font-family: var(--font-accent);
+    font-size: 0.75rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+:root[data-nft-skin|="sample"] .sample-tip a {
+    margin-inline-start: auto;
+    color: var(--construction-rust-text);
+    font-weight: 600;
+    text-underline-offset: 4px;
+}
+
+/* Bottom block parts: the notebook intro beside a numbered checklist, then three next step cards. */
+:root[data-nft-skin|="sample"] .sample-category-bottom p {
+    margin: 0 0 1rem;
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-bottom .sample-category-bottom-eyebrow,
+:root[data-nft-skin|="sample"] .sample-category-next p {
+    color: var(--color-muted);
+    font-family: var(--font-accent);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    line-height: 1rem;
+    text-transform: uppercase;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-bottom ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: bottom-step;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-bottom ol li {
+    display: grid;
+    grid-template-columns: 2rem minmax(0, 1fr);
+    gap: 0.125rem 0;
+    padding-block: 0.875rem;
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+    counter-increment: bottom-step;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-bottom ol li::before {
+    content: counter(bottom-step, decimal-leading-zero);
+    grid-row: span 2;
+    color: var(--color-muted);
+    font-family: var(--font-accent);
+    font-size: 0.75rem;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-bottom ol strong {
+    font-weight: 600;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-bottom ol span {
+    color: var(--color-muted);
+}
+
+:root[data-nft-skin|="sample"] .sample-category-next {
+    margin-block: 0 3rem;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-next h2 {
+    margin: 0 0 1.25rem;
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-next ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-next li {
+    position: relative;
+    display: grid;
+    grid-template-columns: 4rem minmax(0, 1fr);
+    align-items: center;
+    gap: 0.25rem 1rem;
+    padding: 1rem;
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+}
+
+:root[data-nft-skin|="sample"] .sample-category-next img {
+    grid-row: span 2;
+    width: 4rem;
+    height: 4rem;
+    object-fit: cover;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-next p {
+    margin: 0;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-next a {
+    color: var(--color-fg);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+:root[data-nft-skin|="sample"] .sample-category-next a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+@media (max-width: 1023.98px) {
+    :root[data-nft-skin|="sample"] .sample-category-next {
+        margin-inline: var(--construction-gutter);
+    }
+}
+
+/* A subcategory without an image keeps only its name, so the chip shows no empty box. */
+:root[data-nft-skin|="sample"] .nft-subcats a > span:first-child:not(:has(img)) {
+    display: none;
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-column {
+    padding: 0;
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-card--boxed {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-control);
+    background: var(--color-surface);
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-card-body {
+    padding: 1.25rem;
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-row > .nebula-banner {
+    width: 100%;
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-card:not(.construction-project) .nebula-card-eyebrow {
+    margin: 0 0 1rem;
+    color: var(--color-muted);
+    font-family: var(--font-accent);
+    font-size: var(--eyebrow-size);
+    letter-spacing: var(--eyebrow-letter-spacing);
+    text-transform: var(--eyebrow-transform);
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-card-text ol {
+    margin: 0 0 1.5rem;
+    padding-inline-start: 1.5rem;
+    list-style: decimal;
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-card-link {
+    font-weight: 600;
+}
+
+:root[data-nft-skin|="sample"] .cms-page-view .sample-about-text > .nebula-heading:not(:first-child) {
+    margin-block-start: 2.5rem;
+}
+
+@media (min-width: 48rem) {
+    :root[data-nft-skin|="sample"] .cms-page-view .nebula-banner:has(> .nebula-banner-media) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+    }
+
+    :root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-media {
+        order: 2;
+        aspect-ratio: auto;
+        min-height: 20rem;
+    }
+
+    :root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-content {
+        padding: 3rem 1.5rem;
+    }
+
+    :root[data-nft-skin|="sample"] .cms-page-view .nebula-columns {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+        gap: 3rem;
+    }
+}
+
+:root[data-nft-skin|="sample"] .sample-contact-intro {
+    margin-block-end: 2rem;
+}
+
+:root[data-nft-skin|="sample"] .sample-contact-eyebrow {
+    margin: 0;
+    color: var(--color-muted);
+    font-family: var(--font-accent);
+    font-size: var(--eyebrow-size);
+    font-weight: 600;
+    letter-spacing: var(--eyebrow-letter-spacing);
+    text-transform: var(--eyebrow-transform);
+}
+
+:root[data-nft-skin|="sample"] .sample-contact-title {
+    margin-block: 0.5rem 0;
+    font-family: var(--font-heading);
+}
+
+:root[data-nft-skin|="sample"] .sample-contact-lead {
+    max-width: 42rem;
+    margin-block: 0.5rem 0;
+    color: var(--color-muted);
+}
+
+:root[data-nft-skin|="sample"] .sample-about-text {
+    max-width: 44rem;
+}
+
+/* The banner padding leaves 302px at 390, and the 36px headline needs 337px, so the floor is 2rem. */
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-headline {
+    font-size: clamp(2rem, 3.5vw, 3.15rem);
+    line-height: 1.05;
+}
+
+/* The banner padding leaves 302px at 390, and the 36px headline needs 337px, so the floor is 2rem. */
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-headline {
+    font-size: clamp(2rem, 3.5vw, 3.15rem);
+    line-height: 1.05;
+}
+
+:root[data-nft-skin|="sample"] .nebula-category-grid > .nebula-category-card .nebula-category-card-arrow {
+    inline-size: 1.25rem;
+    block-size: 1.25rem;
+    color: var(--category-arrow-color);
+    rotate: var(--category-arrow-rotate);
+}

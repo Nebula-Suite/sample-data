@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Nebula\StorefrontCore\Model\Skin\Registry">
+        <arguments>
+            <argument name="skins" xsi:type="array">
+                <item name="sample" xsi:type="string">Nebula_SampleTheme::skins/sample.json</item>
+                <item name="sample-harbour" xsi:type="string">Nebula_SampleTheme::skins/sample-harbour.json</item>
+                <item name="sample-orchard" xsi:type="string">Nebula_SampleTheme::skins/sample-orchard.json</item>
+            </argument>
+        </arguments>
+    </type>
+    <type name="Nebula\SampleTheme\Observer\LateHandles">
+        <arguments>
+            <argument name="handles" xsi:type="array">
+                <item name="catalogsearch_result_index" xsi:type="string">sample_search_breadcrumbs</item>
+            </argument>
+        </arguments>
+    </type>
+    <type name="Nebula\LayoutStrip\Model\StripRules">
+        <arguments>
+            <argument name="keptBlocks" xsi:type="array">
+                <item name="Nebula_SampleTheme" xsi:type="array">
+                    <item name="catalog_product_view.xml" xsi:type="array">
+                        <item name="sample.pdp.trust" xsi:type="boolean">true</item>
+                        <item name="sample.pdp.notebook" xsi:type="boolean">true</item>
+                    </item>
+                    <item name="sample_search_breadcrumbs.xml" xsi:type="array">
+                        <item name="breadcrumbs" xsi:type="boolean">true</item>
+                    </item>
+                </item>
+            </argument>
+        </arguments>
+    </type>
+</config>

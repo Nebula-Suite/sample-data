@@ -1,0 +1,24 @@
+{
+    "name": "nebula/sample-theme",
+    "description": "Brandt Supply skin for the Nebula Storefront (Free): tokens, fonts, Free variant picks and flags.",
+    "type": "magento2-module",
+    "license": ["OSL-3.0", "AFL-3.0"],
+    "authors": [
+        {
+            "name": "Siteation",
+            "homepage": "https://siteation.dev"
+        }
+    ],
+    "require": {
+        "php": "~8.3.0 || ~8.4.0 || ~8.5.0",
+        "nebula/magento2-storefront-core": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nebula\\SampleTheme\\": ""
+        },
+        "files": [
+            "registration.php"
+        ]
+    }
+}

@@ -1,0 +1,37 @@
+# Module sequences whose package is used but not required — the debt as it stood on 2026-08-14.
+#
+# Each line is: <owning module> <sequenced module> <the Composer package it is not requiring>.
+#
+# The gate that reads this (`check_module_sequence.py`) is green over these and fails on the
+# fiftieth. The list is a snapshot of an existing convention rather than a set of accepted
+# exceptions: almost every Nebula manifest declares `magento/framework` and nothing else, then uses
+# `Magento\Backend\...`, `Magento\Catalog\...` and the rest freely.
+#
+# Nothing has broken because nothing installs these packages on their own. Every store that runs
+# Nebula got its Magento modules from `magento/product-community-edition`, which requires all of
+# them, so an undeclared dependency is satisfied by accident.
+#
+# That stops being true when the metapackage conversion (P1-G3) makes the 25 module packages
+# individually installable. A package that uses `Magento\PageCache\Model\Config` without requiring
+# it resolves, installs, and fatals the first time the class is loaded — on a store that installed
+# exactly what the manifest asked for. Clearing this list is part of that work, not of this gate.
+#
+# A wider set exists and is reported by the gate as a count rather than gated: 47 Magento modules
+# are referenced in PHP without being sequenced OR required.
+
+# ADDED 2026-09-18, and they arrived by decision rather than by drift (Nebula-Admin#214). The owner
+# dropped all ten `magento/module-*` requires from Nebula_Core, NebulaSystem and NebulaTheme,
+# on the reasoning this file's header already states: `magento/product-community-edition` requires
+# every one of them, so the entries guaranteed nothing a CE store did not have, while claiming the
+# admin theme could not be installed without PayPal, reviews and MSI.
+#
+# Eight of the ten left no trace here. These two did, because this gate asks a narrower question
+# than Composer: the module is SEQUENCED in module.xml and its classes are used. Both couplings are
+# real and neither is new; only the manifest entry that hinted them is gone. The AsynchronousOperations
+# one is documented at NebulaSystem/Block/Adminhtml/Bulk/Details.php, where the dependency is
+# invisible in the type hint because the interface lives in the framework and only that module
+# declares its preference.
+#
+# The Newsletter line is worth a second look by whoever does the metapackage conversion: it is used
+# by four NebulaTheme classes and was NOT among the three couplings the #214 reading measured as
+# fatal, so it is a use site with no measured failure rather than a known break.

@@ -1,0 +1,173 @@
+# Every core admin button whose handler does not survive into Nebula, with the reason it is
+# still there.
+#
+# Two renderers produce this, and both end in a button that looks right and does nothing:
+#
+#   * `Magento_Backend::widget/button.phtml`, which Nebula overrides. It deliberately does not
+#     render `onclick`, and rebuilds only the shapes it recognises: `setLocation('<url>')` and
+#     `setLocation(window.location.href)` become links, `$('form').submit()` and a `data-mage-init`
+#     `save` or `saveAndContinueEdit` event become a real submit. Anything else is silently dropped
+#     and leaves NO attribute in the DOM.
+#   * `Magento_Ui::control/button/default.phtml`, which Nebula does not override. It keeps the
+#     `data-mage-init` attribute, but Nebula strips the RequireJS that used to read it, so the
+#     attribute is a note to nobody.
+#
+# Format: path :: reason. A line with no reason FAILS the gate. `# baseline: N` counts SITES, not
+# lines, so a ninth dead button in a file already listed still turns the gate red. A listed file
+# with nothing left to drop fails as stale. The list can only shrink.
+#
+# WHAT THE PHASE 3.2 MARKER CHANGED. `widget/button.phtml` now leaves
+# `data-nebula-dropped-onclick` / `data-nebula-dropped-data` where it discarded a handler, in
+# developer mode, and `admin-route-sweep` counts them. So "does this screen render at all" is a
+# question a browser can finally answer for this class. Four reasons below were rewritten because
+# the browser disagreed with them; each of those lines now starts OPENED and says what was seen.
+#
+# The two numbers are not rivals. This file says what is DECLARED and must stay complete; the
+# sweep says what RENDERS, and is the smaller, sharper number.
+#
+# WHAT A REASON HAS TO SAY, and what most of these do not yet say: whether the screen renders at
+# all. Most entries below are on screens Nebula replaces with its own grid or form, where the core
+# toolbar never reaches a browser and the button is correctly dead. That is a claim about a page,
+# and this file records it from the definitions on disk, NOT from having opened all 93 of them.
+# Where a screen HAS been opened, the line says so. Everything else is "believed replaced", which
+# is the honest word for it and is exactly the coverage gap phase 2 exists to close.
+#
+# The narrative: docs-repo:nebula-admin/modernization/silent-failures/PLAN.md
+#
+# baseline: 134
+
+# --- Opened in a browser, and still dead ---
+# The screen was loaded and the button was found with nothing behind it. This is the section that
+# is worth anything: everything below it is inference from what is on disk.
+
+magento/module-backend/Block/Widget/Form/Container.php :: Delete on every generic form container, a deleteConfirm() that stays dead pending a Nebula confirm dialog. Reset was the second entry here until 2026-08-22: it asks for setLocation(window.location.href), an UNQUOTED argument, and that one character is all that kept it out of the template's pattern. Fixed, and verified on Custom Variables by discarding an unsaved edit.
+
+# --- Screens Nebula replaces with its own form ---
+# The core block still declares the button; the core toolbar it belongs to is not what renders.
+# Each line names the Nebula definition that owns the screen instead.
+
+magento/module-catalog/Block/Adminhtml/Product/Edit.php :: Product edit split button (Save, Save & Edit, Save & New, Save & Duplicate) and a popup Close. Replaced by NebulaTheme catalog_product_edit.json.
+magento/module-catalog/Block/Adminhtml/Product/Attribute/Edit.php :: Save in New Attribute Set (saveAttributeInNewSet()). The Save and Continue Edit that was also here is fixed. Screen opened 2026-08-22: Nebula renders its own toolbar from product_attribute_edit.json, so neither core button reaches a browser.
+magento/module-catalog/Block/Adminhtml/Product/Attribute/Button/Save.php :: Product attribute save, UI ButtonProvider. Same screen as above.
+magento/module-catalog/Block/Adminhtml/Category/Edit/SaveButton.php :: Category save, UI ButtonProvider. Replaced by NebulaTheme catalog_category_edit.json.
+magento/module-catalog/Block/Adminhtml/Product/Edit/Button/CreateCategory.php :: The New Category modal inside product edit. Replaced by NebulaTheme catalog_product_edit.json.
+magento/module-catalog/Block/Adminhtml/Product/Helper/Form/Category.php :: The button that opens that same modal, jQuery('#new-category').modal(). Nebula's own category picker replaces it.
+magento/module-customer/Block/Adminhtml/Edit.php :: Customer edit legacy container Delete. Its Save and Continue Edit is fixed. Screen opened 2026-08-22: Nebula's own toolbar from customer_edit.json is what renders.
+magento/module-customer/Block/Adminhtml/Edit/SaveButton.php :: Customer save, UI ButtonProvider. Same screen.
+magento/module-customer/Block/Adminhtml/Edit/SaveAndContinueButton.php :: Customer Save and Continue Edit, UI ButtonProvider. Same screen. One of the nine saveAndContinueEdit sites, and one of the three that never reach widget/button.phtml.
+magento/module-customer/Block/Adminhtml/Edit/Address/SaveButton.php :: Customer address save, UI ButtonProvider. Nebula owns the customer address form.
+magento/module-search/Block/Adminhtml/Synonyms/Edit/SaveButton.php :: Search synonyms save, UI ButtonProvider. Replaced by NebulaTheme search_synonyms_edit.json.
+magento/module-search/Block/Adminhtml/Synonyms/Edit/SaveAndContinueButton.php :: Search synonyms Save and Continue Edit. Same screen. One of the nine.
+magento/module-tax/Block/Adminhtml/Rate/Toolbar/Save.php :: Tax rate edit toolbar: Back, Reset, Delete. Replaced by NebulaTheme tax_rate_edit.json plus NebulaTheme's own tax/rate/save.phtml.
+magento/module-tax/Block/Adminhtml/Rate/Toolbar/Add.php :: Tax rate add toolbar Back. Same screen.
+magento/module-theme/Block/Adminhtml/Design/Config/Edit/SaveButton.php :: Design configuration save, UI ButtonProvider. Nebula owns the design config form.
+magento/module-theme/Block/Adminhtml/Design/Config/Edit/SaveAndContinueButton.php :: Design configuration Save and Continue. `saveAndContinue`, note the different event name from the other eight.
+magento/module-url-rewrite/Block/Edit.php :: URL rewrite edit: Delete, and a Reset that calls location.reload(). Replaced by NebulaTheme url_rewrite_edit.json.
+magento/module-url-rewrite/Block/Catalog/Product/Edit.php :: The product-mode variant of the same screen.
+magento/module-email/Block/Adminhtml/Template.php :: Transactional email template grid, Add New Template. OPENED 2026-08-22, and the reason this line used to give was WRONG: it said the screen is replaced by NebulaTheme email_template_edit.json and its grid, and the core toolbar rendered anyway, right next to Nebula's grid. Two buttons reading Add New Template, one above the other; the core one was clicked and does nothing, the Nebula one goes to /new/. Found by the phase 3.2 marker, which is the first thing that could see it. FIXED 2026-08-23: adminhtml_email_template_index.xml now removes `adminhtml.system.email.template.container`, the name core actually declares — it had been removing `admin.system.email.template`, which nothing declares, so it removed nothing and said nothing. The screen carries one Add New Template, Nebula's, and no dropped-handler marker. The declaration below stays inert by construction because core's block no longer renders at all.
+magento/module-email/Block/Adminhtml/Template/Edit.php :: Transactional email template edit: Back, Reset. Same screen.
+magento/module-email/Block/Adminhtml/Template/Edit/Form.php :: Insert Variable on the same form. Nebula's directive picker replaces it.
+magento/module-newsletter/Block/Adminhtml/Template.php :: Newsletter template grid, Add New Template. Replaced by NebulaTheme newsletter_template_edit.json and its grid.
+magento/module-newsletter/Block/Adminhtml/Template/Edit.php :: Newsletter template edit: Back, Reset. Same screen.
+magento/module-newsletter/Block/Adminhtml/Queue/Edit.php :: Newsletter queue edit: Back, Reset, Preview. Replaced by NebulaTheme newsletter_queue_edit.json.
+magento/module-newsletter/Block/Adminhtml/Problem.php :: Newsletter problem grid, Delete Selected and Unsubscribe. Nebula's grid mass actions replace them.
+magento/module-integration/Block/Adminhtml/Integration/Edit.php :: Integration edit Save and Activate. Replaced by NebulaTheme integration_edit.json.
+magento/module-widget/Block/Adminhtml/Widget/Instance/Edit/Tab/Main/Layout.php :: Add Layout Update on the same form, WidgetInstance.addPageGroup().
+magento/module-widget/Block/Adminhtml/Widget/Instance/Edit/Tab/Settings.php :: Continue on the widget instance settings step, setSettings().
+magento/module-theme/Block/Adminhtml/System/Design/Theme/Edit.php :: Design theme edit Delete, built from a $onClick assigned in two branches so no shape can be known — counted as dropped because that is the safe direction. Its Save and Continue Edit is fixed. Screen opened 2026-08-22 on a non-editable theme, which renders Back only.
+magento/module-catalog-rule/Block/Adminhtml/Promo/Catalog.php :: Catalog price rule grid, Apply Rules. Replaced by NebulaTheme catalog_rule_edit.json and its grid.
+magento/module-user/Block/Buttons.php :: Admin user edit toolbar: Back, Reset, Delete. Replaced by NebulaUser admin_user_edit.json.
+magento/module-user/Block/User/Edit.php :: Delete User on the same screen.
+magento/module-page-builder/Block/Adminhtml/ContentType/Edit/SaveButton.php :: Page Builder content type save, UI ButtonProvider. Nebula ships its own page builder.
+magento/module-asynchronous-operations/Block/Adminhtml/Bulk/Details/RetryButton.php :: Bulk operation Retry, UI ButtonProvider. Bulk actions screen is Nebula-owned.
+magento/module-currency-symbol/Block/Adminhtml/System/Currency.php :: Reset on the Currency Rates screen, document.location.reload(). Nebula renders the rates matrix itself.
+
+# --- Grid and toolbar machinery from the legacy grid widget ---
+# `Widget\Grid`, `Widget\Grid\Extended` and `Reports\Grid` build Search, Reset Filter and Export
+# buttons whose handler is a method on the grid's own JS object (`gridJsObject.doFilter()`). That
+# object only exists if the legacy grid widget booted, and Nebula replaces the legacy grid
+# wholesale with its own definitions. Where one of these grids DOES still render, the button is
+# dead — that is a phase 2 question, not something this file can answer.
+
+magento/module-backend/Block/Widget/Grid.php :: Legacy grid Search and Reset Filter.
+magento/module-backend/Block/Widget/Grid/Extended.php :: Legacy extended grid Search, Reset Filter and Export.
+magento/module-backend/Block/Widget/Grid/Export.php :: Legacy grid Export.
+magento/module-backend/Block/Widget.php :: `getButtonHtml($label, $onclick, ...)`, the generic helper every legacy grid template calls. The handler is a parameter, so no shape can be known HERE — counted as dropped because that is the safe direction. WHAT THIS LINE HIDES, found 2026-08-22: the 17 CALL SITES are not in this file and most of them pass a literal, so their shape is perfectly knowable — `order.submit()`, `order.itemsUpdate()`, `order.handleOnclickCoupon(...)`, and `AbstractMassaction`/`Extended`'s `getJsObjectName() . '.apply()'`. The gate counts the helper once; the phase 3.2 marker found the massaction Submit live on admin/notification/. One site here stands for seventeen, and that is a gap in the detector rather than in this file.
+magento/module-reports/Block/Adminhtml/Grid.php :: Reports grid Refresh.
+magento/module-reports/Block/Adminhtml/Product/Viewed.php :: Product Views report, Show Report. Replaced by NebulaReports report_product_viewed.json.
+magento/module-reports/Block/Adminhtml/Sales/Bestsellers.php :: Bestsellers report, Show Report. Replaced by NebulaReports report_sales_bestsellers.json.
+magento/module-reports/Block/Adminhtml/Sales/Coupons.php :: Coupons report, Show Report. Replaced by NebulaReports report_sales_coupons.json.
+magento/module-reports/Block/Adminhtml/Sales/Invoiced.php :: Invoiced report, Show Report. Replaced by NebulaReports report_sales_invoiced.json.
+magento/module-reports/Block/Adminhtml/Sales/Refunded.php :: Refunded report, Show Report. Replaced by NebulaReports report_sales_refunded.json.
+magento/module-reports/Block/Adminhtml/Sales/Sales.php :: Orders report, Show Report. Replaced by NebulaReports report_sales_sales.json.
+magento/module-reports/Block/Adminhtml/Sales/Shipping.php :: Shipping report, Show Report. Replaced by NebulaReports report_sales_shipping.json.
+magento/module-reports/Block/Adminhtml/Sales/Tax.php :: Tax report, Show Report. Replaced by NebulaReports report_sales_tax.json.
+
+# --- Sales document screens, the ones this whole plan came out of ---
+# Invoice, credit memo and shipment were converted one at a time in the RequireJS phases, and each
+# conversion left the CORE block untouched: Nebula overrides the template, not the block. So the
+# core button is still declared here and still dropped, and that is correct. What must not happen
+# is a NEW one appearing, which is what the baseline number is for.
+
+magento/module-sales/Block/Adminhtml/Order/Invoice/Create/Items.php :: New Invoice, the Update Qty's button (submitAndReloadArea). Submit Invoice on the same toolbar IS converted and is one of the survivors.
+magento/module-sales/Block/Adminhtml/Order/Creditmemo/Create/Items.php :: New Credit Memo: Update Qty's, Refund, Refund Offline. Nebula's creditmemo template rebuilds them.
+magento/module-sales/Block/Adminhtml/Order/Creditmemo/View.php :: Credit memo view, Send Email behind a confirmSetLocation().
+magento/module-sales/Block/Adminhtml/Order/Invoice/View.php :: Invoice view, Send Email behind a confirmSetLocation().
+magento/module-sales/Block/Adminhtml/Order/View.php :: Order view: Cancel, Hold, Unhold, Void, Send Email, Edit — every one a confirmSetLocation() or the orderEditDialog. Nebula's order view rebuilds the toolbar.
+magento/module-sales/Block/Adminhtml/Order/View/History.php :: Order comment Submit Comment (submitAndReloadArea).
+magento/module-sales/Block/Adminhtml/Order/Create/Sidebar.php :: Create Order sidebar Update Changes.
+magento/module-sales/Block/Adminhtml/Order/Create/Sidebar/Cart.php :: Create Order sidebar Clear Shopping Cart.
+magento/module-shipping/Block/Adminhtml/Create/Items.php :: New Shipment, Submit Shipment. Nebula's shipment template rebuilds it.
+magento/module-shipping/Block/Adminhtml/Order/Tracking.php :: Add Tracking Number on a new shipment.
+magento/module-shipping/Block/Adminhtml/Order/Tracking/View.php :: Save Tracking Information on an existing shipment.
+magento/module-shipping/Block/Adminhtml/View/Form.php :: The shipping-label packaging dialog, which is the one screen still allowlisted for RequireJS. Same exception, same reason.
+magento/module-customer/Block/Adminhtml/Sales/Order/Address/Form/Renderer/Vat.php :: Validate VAT Number inside Create Order's address form.
+magento/module-inventory-in-store-pickup-sales-admin-ui/Block/Adminhtml/Order/View/ReadyForPickup.php :: Notify Order is Ready for Pickup on order view, built with sprintf() so the shape is opaque.
+magento/module-paypal/Block/Adminhtml/Order/View.php :: PayPal review-payment Accept and Deny on order view.
+magento/module-paypal/Block/Adminhtml/Billing/Agreement/View.php :: Billing agreement Cancel.
+magento/module-paypal/Block/Adminhtml/Settlement/Report.php :: Settlement report Fetch. Grid replaced by NebulaReports paypal_settlement_report.json.
+paypal/module-braintree-core/Block/Adminhtml/Virtual/Form.php :: Braintree virtual terminal Take Payment, `button.event = takePayment`. Third party. OPENED 2026-08-22 by the phase 3.2 marker: braintree/virtual/ answers 200 without gateway credentials and the button renders, so the second half of this reason was wrong. It is a `data-mage-init` event this template does not convert, and nothing reads it.
+
+# --- Media browser and WYSIWYG dialogs ---
+# Every one of these calls a global that core's RequireJS used to define
+# (`MediabrowserInstance`, `MediabrowserUtility`, `catalogWysiwygEditor`). Nebula has its own media
+# gallery and its own Quill editor; these dialogs are the ones it replaced.
+
+magento/module-theme/Block/Adminhtml/Wysiwyg/Files/Content.php :: Media storage dialog: Create Folder, Delete Folder, Delete File, Insert File.
+magento/module-theme/Block/Adminhtml/System/Design/Theme/Edit/Tab/Css.php :: Theme CSS tab, two Upload buttons opening the media dialog.
+magento/module-cms/Block/Adminhtml/Wysiwyg/Images/Content.php :: Media images dialog Cancel.
+magento/module-catalog/Block/Adminhtml/Helper/Form/Wysiwyg.php :: The WYSIWYG toggle on a catalog attribute field.
+magento/module-backend/Block/Widget/Form/Element/Gallery.php :: The legacy form gallery element, Add New Image and Delete.
+
+# --- Screens Nebula has not replaced, where the button is dead and known to be ---
+# These are the honest end of the list. Nothing here is claimed to be fine; it is recorded so the
+# number cannot grow while nobody is looking.
+
+magento/module-backend/Block/Cache.php :: Cache Management, Flush Magento Cache behind a confirmSetLocation().
+magento/module-backend/Block/Page/System/Config/Robots/Reset.php :: Reset to Default on the robots.txt config field, `javascript:` scheme and all.
+magento/module-backend/Block/System/Design/Edit.php :: Design schedule Delete.
+magento/module-backend/Block/System/Store/Delete/Group.php :: Delete Store confirmation screen, deleteForm.submit().
+magento/module-backend/Block/System/Store/Delete/Website.php :: Delete Website confirmation screen, same shape.
+magento/module-backup/Block/Adminhtml/Backup.php :: Backups: System Backup, Database and Media Backup, Database Backup. All three call `backup.backup()`, a global from a module Nebula does not load.
+magento/module-catalog/Block/Adminhtml/Category/Tree.php :: Add Subcategory and Add Root Category, `addNew()`.
+magento/module-catalog/Block/Adminhtml/Product/Attribute/Set/Main.php :: Attribute set edit: Save, Delete, Add Group, Rename, Back. Every one a method on the `editSet` global.
+magento/module-catalog/Block/Adminhtml/Product/Attribute/Set/Main/Formattribute.php :: Add attribute set popup submit.
+magento/module-catalog/Block/Adminhtml/Product/Attribute/Set/Main/Formgroup.php :: Add group popup submit.
+magento/module-catalog/Block/Adminhtml/Product/Edit/Tab/Price/Tier.php :: Add Tier Price row.
+magento/module-downloadable/Block/Adminhtml/Catalog/Product/Edit/Tab/Downloadable/Links.php :: Downloadable links Upload Files.
+magento/module-downloadable/Block/Adminhtml/Catalog/Product/Edit/Tab/Downloadable/Samples.php :: Downloadable samples Upload Files.
+
+# --- Found by the second pass, when `buttonList->update($id, 'onclick', ...)` started being read ---
+# Nine files, twelve handlers, invisible to the first version of the gate. Core uses `update()`
+# rather than `add()` when it is REPURPOSING a button the parent container already created — which
+# is exactly what a screen does when it has a real action, so this was the most load-bearing dozen
+# in the list.
+
+magento/module-sales/Block/Adminhtml/Order/Create.php :: Create Order's Submit Order (order.submit()) and Cancel (deleteConfirm()). Submit Order is one of the nine defects this plan was written about; Nebula's own order-create template rebuilds it. OPENED 2026-08-22 by the phase 3.2 marker: "dead behind it" was too generous — both buttons reach the DOM on sales/order_create/index/, they are just inert. Cancel is worse than Submit Order, because `deleteConfirm` IS defined by vendor-compat.ts: that button would work if the template rendered its handler.
+magento/module-import-export/Block/Adminhtml/Import/Edit.php :: Import's Check Data button, varienImport.postToFrame(). Nebula's import wizard (ts/components/import-wizard.ts) owns that screen.
+magento/module-review/Block/Adminhtml/Add.php :: New Review's Reset, window.review.formReset(). `window.review` is defined inside a `require([...])` callback, so it would not exist even if the handler rendered.
+magento/module-review/Block/Adminhtml/Edit.php :: Edit Review's Delete Review.
+magento/module-widget/Block/Adminhtml/Widget.php :: The WYSIWYG widget-insert modal: Insert Widget and Cancel, both methods on the `wWidget` global from a `require()` callback. Nebula's directive widget picker replaces the modal.
+magento/module-widget/Block/Adminhtml/Widget/Chooser.php :: The chooser's Select button inside that same modal.
+magento/module-sales/Block/Adminhtml/Order/View/Giftmessage.php :: Save Gift Message on order view.
+magento/module-shipping/Block/Adminhtml/View.php :: Shipment view Delete.

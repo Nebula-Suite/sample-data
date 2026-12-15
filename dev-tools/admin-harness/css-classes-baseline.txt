@@ -1,0 +1,53 @@
+# Classes used in a template but defined in no CSS source, as of 2026-08-11.
+# Frozen debt: the gate fails on anything NOT in this list, so nothing new can
+# be added. Delete a line once the class is defined or the markup stops using
+# it; the gate fails if a line here is no longer needed, so this can only shrink.
+# BEM elements, surfaced 2026-08-12 when check_css_classes.py learned to match `__element`
+# and started scanning the Pro packages' adminhtml templates. Both changes were made because
+# the old regex hid a real defect: Nebula Image's focal overlay had no rules at all, collapsed
+# to 0x0, and every focal point saved as NaN. These 74 are pre-existing debt frozen on the same
+# bargain as the original 51: the gate cannot grow, and each line deleted is one class fixed.
+# 2026-08-14: 21 lines removed. They were never debt — the gate read only adminhtml CSS while
+# scanning this repo's frontend templates too, so every class defined in a module's own
+# view/frontend/web/css was reported undefined. check_css_classes.py now reads both sides.
+# 2026-09-05: nebula-switch__knob. Pro's CMS inspector puts an empty <span> inside a
+# .nebula-switch, but that primitive already draws its knob with ::after, so the span is
+# dead markup and the fix is to delete it from
+# module-nebula-cms/.../editor/inspector.phtml (and editor.phtml) rather than to invent a
+# rule for it. Frozen rather than fixed because nebula-pro is mid-change in another
+# working tree and must not be edited from here.
+nebula-account-fields
+nebula-address-lines
+nebula-alert--info
+nebula-backup-actions
+nebula-backup-disabled
+nebula-billing-agreement-view
+nebula-btn--icon
+nebula-bulk-details
+nebula-cart
+nebula-cat-browse-btn
+nebula-cat-sidebar
+nebula-catalog-translate
+nebula-coupon-messages
+nebula-creditmemo-view
+nebula-export
+nebula-form-row__actions
+nebula-hero-launch
+nebula-import
+nebula-import__result
+nebula-invoice-view
+nebula-login
+nebula-media-gallery
+nebula-media-sync
+nebula-order-view
+nebula-panel__subtitle
+nebula-rating-legacy-form
+nebula-record-panel
+nebula-review-actions
+nebula-shipment-view
+nebula-switch__knob
+nebula-transaction-view
+nebula-translate
+nebula-two-step
+nebula-two-step--challenge
+nebula-unsupported-node

@@ -17,6 +17,7 @@ require_once $magentoRoot . '/vendor/autoload.php';
 
 $checkoutLoader = new \Composer\Autoload\ClassLoader();
 $manifests = array_merge(
+    glob($packageRoot . '/src/*/composer.json') ?: [],
     glob($packageRoot . '/code/*/*/composer.json') ?: [],
     glob($packageRoot . '/app/code/Nebula/*/composer.json') ?: [],
     [$packageRoot . '/composer.json']

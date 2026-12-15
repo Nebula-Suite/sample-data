@@ -1,0 +1,141 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+
+    <type name="Magento\Framework\Console\CommandListInterface">
+        <arguments>
+            <argument name="commands" xsi:type="array">
+                <item name="nebulaSeedGenerate" xsi:type="object">Nebula\Seed\Console\Command\Generate</item>
+                <item name="nebulaSeedClean" xsi:type="object">Nebula\Seed\Console\Command\Clean</item>
+                <item name="nebulaSeedProfilesList" xsi:type="object">Nebula\Seed\Console\Command\ProfilesList</item>
+                <item name="nebulaSeedProfileValidate" xsi:type="object">Nebula\Seed\Console\Command\ProfileValidate</item>
+                <item name="nebulaSeedVerify" xsi:type="object">Nebula\Seed\Console\Command\Verify</item>
+            </argument>
+        </arguments>
+    </type>
+
+    <type name="Nebula\Seed\Console\Command\Generate">
+        <arguments>
+            <argument name="cleaner" xsi:type="object">Nebula\Seed\Model\Cleaner\Proxy</argument>
+            <argument name="generatorPool" xsi:type="object">Nebula\Seed\Model\Generator\GeneratorPool\Proxy</argument>
+        </arguments>
+    </type>
+
+    <type name="Nebula\Seed\Console\Command\Clean">
+        <arguments>
+            <argument name="cleaner" xsi:type="object">Nebula\Seed\Model\Cleaner\Proxy</argument>
+        </arguments>
+    </type>
+
+    <type name="Magento\MediaContentApi\Api\ExtractAssetsFromContentInterface">
+        <plugin name="nebula_seed_skip_asset_lookup" type="Nebula\Seed\Plugin\SkipSeedAssetLookup"/>
+    </type>
+
+    <!-- Other modules add their profile codes to the profiles argument of these plugins. -->
+    <type name="Nebula\Seed\Model\Generator\CmsGenerator">
+        <plugin name="nebula_seed_cms_references" type="Nebula\Seed\Plugin\ResolveCmsReferences"/>
+        <plugin name="nebula_seed_media_assets" type="Nebula\Seed\Plugin\RegisterSeedMediaAssets"/>
+    </type>
+    <type name="Nebula\Seed\Plugin\ResolveCmsReferences">
+        <arguments>
+            <argument name="profiles" xsi:type="array"/>
+        </arguments>
+    </type>
+    <type name="Nebula\Seed\Plugin\RegisterSeedMediaAssets">
+        <arguments>
+            <argument name="profiles" xsi:type="array"/>
+        </arguments>
+    </type>
+
+    <type name="Nebula\Seed\Model\Run\CacheCleaner">
+        <arguments>
+            <argument name="types" xsi:type="array">
+                <item name="config" xsi:type="string">config</item>
+                <item name="layout" xsi:type="string">layout</item>
+                <item name="blockHtml" xsi:type="string">block_html</item>
+                <item name="fullPage" xsi:type="string">full_page</item>
+            </argument>
+            <argument name="tags" xsi:type="array">
+                <item name="cmsPage" xsi:type="string">cms_p</item>
+                <item name="cmsBlock" xsi:type="string">cms_b</item>
+            </argument>
+        </arguments>
+    </type>
+
+    <type name="Nebula\Seed\Model\Run\Reindexer">
+        <arguments>
+            <argument name="indexerIds" xsi:type="array">
+                <item name="stock" xsi:type="string">cataloginventory_stock</item>
+                <item name="inventory" xsi:type="string">inventory</item>
+                <item name="categoryProduct" xsi:type="string">catalog_category_product</item>
+                <item name="productCategory" xsi:type="string">catalog_product_category</item>
+                <item name="productAttribute" xsi:type="string">catalog_product_attribute</item>
+                <item name="catalogRuleRule" xsi:type="string">catalogrule_rule</item>
+                <item name="catalogRuleProduct" xsi:type="string">catalogrule_product</item>
+                <item name="price" xsi:type="string">catalog_product_price</item>
+                <item name="fulltext" xsi:type="string">catalogsearch_fulltext</item>
+            </argument>
+        </arguments>
+    </type>
+
+    <!-- Phase 0 generators, run in this order. Later phases add schema, customers, orders, cms. -->
+    <type name="Nebula\Seed\Model\Generator\GeneratorPool">
+        <arguments>
+            <argument name="generators" xsi:type="array">
+                <item name="store" xsi:type="object">Nebula\Seed\Model\Generator\StoreGenerator</item>
+                <item name="languagePacks" xsi:type="object">Nebula\Seed\Model\Generator\LanguagePackGenerator</item>
+                <item name="config" xsi:type="object">Nebula\Seed\Model\Generator\ConfigGenerator</item>
+                <item name="schema" xsi:type="object">Nebula\Seed\Model\Generator\SchemaGenerator</item>
+                <item name="media" xsi:type="object">Nebula\Seed\Model\Generator\MediaGenerator</item>
+                <item name="categories" xsi:type="object">Nebula\Seed\Model\Generator\CategoryGenerator</item>
+                <item name="images" xsi:type="object">Nebula\Seed\Model\Generator\ImageGenerator</item>
+                <item name="catalog" xsi:type="object">Nebula\Seed\Model\Generator\ProductGenerator</item>
+                <item name="productTypes" xsi:type="object">Nebula\Seed\Model\Generator\ProductTypesGenerator</item>
+                <item name="tax" xsi:type="object">Nebula\Seed\Model\Generator\TaxGenerator</item>
+                <item name="customers" xsi:type="object">Nebula\Seed\Model\Generator\CustomerGenerator</item>
+                <item name="customerGroups" xsi:type="object">Nebula\Seed\Model\Generator\CustomerGroupGenerator</item>
+                <item name="orders" xsi:type="object">Nebula\Seed\Model\Generator\OrderGenerator</item>
+                <item name="bulkOrders" xsi:type="object">Nebula\Seed\Model\Generator\BulkOrderGenerator</item>
+                <item name="salesExtras" xsi:type="object">Nebula\Seed\Model\Generator\SalesExtrasGenerator</item>
+                <item name="engagement" xsi:type="object">Nebula\Seed\Model\Generator\EngagementGenerator</item>
+                <item name="reviews" xsi:type="object">Nebula\Seed\Model\Generator\ReviewGenerator</item>
+                <item name="abandonedCarts" xsi:type="object">Nebula\Seed\Model\Generator\AbandonedCartGenerator</item>
+                <item name="newsletter" xsi:type="object">Nebula\Seed\Model\Generator\NewsletterGenerator</item>
+                <item name="marketing" xsi:type="object">Nebula\Seed\Model\Generator\MarketingGenerator</item>
+                <item name="msi" xsi:type="object">Nebula\Seed\Model\Generator\MsiGenerator</item>
+                <item name="searchContent" xsi:type="object">Nebula\Seed\Model\Generator\SearchContentGenerator</item>
+                <item name="siteExtras" xsi:type="object">Nebula\Seed\Model\Generator\SiteExtrasGenerator</item>
+                <item name="adminAccess" xsi:type="object">Nebula\Seed\Model\Generator\AdminAccessGenerator</item>
+                <item name="mediaAssets" xsi:type="object">Nebula\Seed\Model\Generator\MediaAssetGenerator</item>
+                <item name="cms" xsi:type="object">Nebula\Seed\Model\Generator\CmsGenerator</item>
+                <item name="widgets" xsi:type="object">Nebula\Seed\Model\Generator\WidgetGenerator</item>
+                <item name="urlRewrites" xsi:type="object">Nebula\Seed\Model\Generator\UrlRewriteGenerator</item>
+                <item name="translations" xsi:type="object">Nebula\Seed\Model\Generator\TranslationGenerator</item>
+                <item name="viewTranslations" xsi:type="object">Nebula\Seed\Model\Generator\ViewTranslationGenerator</item>
+                <item name="emailTemplates" xsi:type="object">Nebula\Seed\Model\Generator\EmailTemplateGenerator</item>
+                <item name="menu" xsi:type="object">Nebula\Seed\Model\Generator\MenuGenerator</item>
+                <item name="activation" xsi:type="object">Nebula\Seed\Model\Generator\ActivationGenerator</item>
+            </argument>
+        </arguments>
+    </type>
+
+    <!-- Other modules add their profiles here: item name = profile code, value = Module_Name::relative/dir. -->
+    <type name="Nebula\Seed\Model\Profile\ProfileLoader">
+        <arguments>
+            <argument name="profileSources" xsi:type="array"/>
+        </arguments>
+    </type>
+
+    <!-- Image providers. "placeholder" is the working default; the others are wired-in slots. -->
+    <type name="Nebula\Seed\Model\Image\ImageProviderPool">
+        <arguments>
+            <argument name="providers" xsi:type="array">
+                <item name="placeholder" xsi:type="object">Nebula\Seed\Model\Image\Provider\PlaceholderProvider</item>
+                <item name="bundled" xsi:type="object">Nebula\Seed\Model\Image\Provider\BundledProvider</item>
+                <item name="ai" xsi:type="object">Nebula\Seed\Model\Image\Provider\AiProvider</item>
+                <item name="pexels" xsi:type="object">Nebula\Seed\Model\Image\Provider\PexelsProvider</item>
+            </argument>
+        </arguments>
+    </type>
+
+</config>

@@ -1,0 +1,8 @@
+{
+    "splits": [
+        { "prefix": "src/nebula-sample-meta",  "package": "nebula/sample",         "repo": "Nebula-Suite/nebula-sample-meta" },
+        { "prefix": "src/nebula-sample-theme", "package": "nebula/sample-theme",   "repo": "Nebula-Suite/nebula-sample-theme" },
+        { "prefix": "src/nebula-sample-data",  "package": "nebula/sample-data",    "repo": "Nebula-Suite/nebula-sample-data" },
+        { "prefix": "src/magento2-seed",       "package": "nebula/magento2-seed",  "repo": "Nebula-Suite/magento2-seed" }
+    ]
+}

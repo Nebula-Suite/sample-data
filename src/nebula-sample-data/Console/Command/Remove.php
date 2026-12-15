@@ -14,6 +14,10 @@ use Symfony\Component\Console\Output\OutputInterface;
  */
 class Remove extends Command
 {
+    public const NAME = 'nebula:sample-data:remove';
+    /** The 1.1 name, kept as an alias so scripts that call it still work. */
+    public const LEGACY_NAME = 'nebula:sample:remove';
+
     public function __construct(private readonly SampleInstaller $installer, ?string $name = null)
     {
         parent::__construct($name);
@@ -21,7 +25,8 @@ class Remove extends Command
 
     protected function configure(): void
     {
-        $this->setName('nebula:sample:remove');
+        $this->setName(self::NAME);
+        $this->setAliases([self::LEGACY_NAME]);
         $this->setDescription('Remove the Nebula sample data. Run this before composer remove nebula/sample.');
     }
 

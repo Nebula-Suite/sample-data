@@ -1,0 +1,32 @@
+{
+    "name": "nebula/sample-data-dev",
+    "description": "Development harness of Nebula-Suite/sample-data: the Nebula_SampleData unit tests. Not published; every package under src/ ships its own composer.json.",
+    "type": "project",
+    "license": ["OSL-3.0", "AFL-3.0"],
+    "require": {
+        "php": "~8.3.0 || ~8.4.0 || ~8.5.0"
+    },
+    "require-dev": {
+        "magento/framework": "~103.0.9",
+        "phpunit/phpunit": "^12"
+    },
+    "repositories": {
+        "mage-os": {
+            "type": "composer",
+            "url": "https://mirror.mage-os.org/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Nebula\\SampleData\\": "src/nebula-sample-data/",
+            "Nebula\\Seed\\": "src/magento2-seed/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "magento/composer-dependency-version-audit-plugin": false,
+            "magento/magento-composer-installer": false
+        }
+    }
+}

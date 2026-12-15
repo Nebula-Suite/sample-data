@@ -4,6 +4,9 @@
     <default>
         <nebula_sample>
             <general>
+                <!-- 1 (or NEBULA_SAMPLE_SKIP=1 in the environment) stops setup:upgrade from refreshing
+                     the unedited sample content on a shop that has the sample. setup:upgrade never
+                     installs the sample; bin/magento nebula:sample-data:deploy does, and ignores this. -->
                 <skip>0</skip>
             </general>
         </nebula_sample>

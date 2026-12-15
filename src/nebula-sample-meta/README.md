@@ -1,14 +1,15 @@
 # nebula/sample
 
-Metapackage for the Nebula Free sample shop. One `composer require` pulls in the Brandt Supply theme (`nebula/sample-theme`) and the demo data (`nebula/sample-data`).
+Metapackage for the Nebula Free sample shop. One `composer require` pulls in the Brandt Supply theme (`nebula/sample-theme`) and the demo data (`nebula/sample-data`). `setup:upgrade` does not add the data; the deploy command does.
 
 ```bash
 composer require nebula/sample
 bin/magento setup:upgrade
+bin/magento nebula:sample-data:deploy
 bin/magento cache:clean
 ```
 
-This repository is a read-only mirror. Edit the package in the source: [Nebula-Suite/nebula-sample](https://github.com/Nebula-Suite/nebula-sample/tree/main/packages/sample). Documentation lives in the source repository under `docs/`.
+> Read-only mirror of [sample-data/src/nebula-sample-meta](https://github.com/Nebula-Suite/sample-data/tree/main/src/nebula-sample-meta). Open issues and pull requests there. Documentation lives in that repository under [`docs/`](https://github.com/Nebula-Suite/sample-data/tree/main/docs).
 
 ## License
 

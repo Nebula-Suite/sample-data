@@ -10,6 +10,8 @@ use Magento\Framework\App\Config\Storage\WriterInterface;
 use Magento\Framework\App\ResourceConnection;
 use Magento\Framework\App\State;
 use Magento\Framework\Exception\LocalizedException;
+use Magento\Framework\Module\ModuleListInterface;
+use Nebula\SampleData\Exception\NotReadyException;
 use Nebula\SampleData\Model\LegacyRename;
 use Nebula\SampleData\Model\ProfileMaterializer;
 use Nebula\SampleData\Model\RefreshMode;
@@ -23,16 +25,18 @@ use Nebula\Seed\Model\Profile\ProfileLoader;
 use Nebula\Seed\Model\Profile\ProfileValidator;
 use Nebula\Seed\Model\Run\CacheCleaner;
 use Nebula\Seed\Model\Run\ProfileLock;
+use Nebula\Seed\Model\Run\ProfileLockedException;
 use Nebula\Seed\Model\Run\Reindexer;
 use Nebula\Seed\Model\Run\RunContextFactory;
 use Nebula\Seed\Model\Tracking\EntityTracker;
 use Symfony\Component\Console\Output\OutputInterface;
 
 /**
- * Applies and removes the nebula-sample profile by calling the engine's services directly, so it
- * works from a data patch as well as from the console. Unlike seed:generate it has no production
- * mode refusal (installing the sample is the merchant's explicit choice) and it runs the reindex,
- * cache clean and statistics refresh itself.
+ * Applies and removes the nebula-sample profile by calling the engine's services directly. The
+ * console commands (nebula:sample-data:deploy, :remove) and the setup hooks (RecurringData's content
+ * refresh, InstallSample's revert) share it. Unlike seed:generate it has no production mode refusal
+ * (deploying the sample is the merchant's explicit choice) and it runs the reindex, cache clean and
+ * statistics refresh itself.
  */
 class SampleInstaller
 {
@@ -63,12 +67,17 @@ class SampleInstaller
         private readonly RefreshMode $refreshMode,
         private readonly EntityTracker $tracker,
         private readonly ResourceConnection $resource,
-        private readonly RefreshStore $refreshStore
+        private readonly RefreshStore $refreshStore,
+        private readonly ModuleListInterface $moduleList,
+        private readonly array $requiredModules = []
     ) {
     }
 
     /**
-     * Whether the environment or the configuration asks to leave the sample out.
+     * Whether the environment (NEBULA_SAMPLE_SKIP) or the configuration (nebula_sample/general/skip)
+     * asks setup:upgrade to leave the sample alone. Since setup:upgrade no longer installs the sample,
+     * this only stops RecurringData from refreshing the sample content on a shop that has it. The
+     * deploy and remove commands do not read it: running them is the explicit choice.
      *
      * @return bool
      */
@@ -83,20 +92,80 @@ class SampleInstaller
     }
 
     /**
+     * The required modules (etc/di.xml, argument requiredModules) that are not enabled. A module
+     * that is installed but disabled leaves its part of the profile with no generator or table.
+     *
+     * @return string[]
+     */
+    public function missingModules(): array
+    {
+        return array_values(array_filter(
+            $this->requiredModules,
+            fn (string $module): bool => !$this->moduleList->has($module)
+        ));
+    }
+
+    /**
+     * Whether the sample is on this shop: the flag nebula_sample/general/installed, set by install()
+     * and cleared by remove(). Read from the table, not the config cache, so it is right in setup.
+     *
+     * @return bool
+     */
+    public function isInstalled(): bool
+    {
+        $connection = $this->resource->getConnection();
+
+        return (bool) $connection->fetchOne(
+            $connection->select()
+                ->from($this->resource->getTableName('core_config_data'), 'value')
+                ->where('path = ?', self::INSTALLED_CONFIG)
+                ->where('scope = ?', 'default')
+                ->where('scope_id = ?', 0)
+        );
+    }
+
+    /**
+     * Deploys the sample. Checks first that the required modules are enabled and the profile is
+     * valid, and refuses with NotReadyException before writing anything when not.
+     *
      * @param OutputInterface $output
      * @return void
-     * @throws LocalizedException when the profile is invalid
+     * @throws NotReadyException when a required module is disabled, the profile does not load or
+     *     is invalid, or another run holds the profile; nothing has been written then
      */
     public function install(OutputInterface $output): void
     {
+        $missing = $this->missingModules();
+        if ($missing !== []) {
+            throw new NotReadyException(__(
+                'the sample needs these modules enabled: %1. Run bin/magento module:enable %2 and bin/magento setup:upgrade, then deploy again.',
+                implode(', ', $missing),
+                implode(' ', $missing)
+            ));
+        }
+
         $this->setArea();
-        $profile = $this->profileLoader->load(ProfileMaterializer::PROFILE);
+        try {
+            $profile = $this->profileLoader->load(ProfileMaterializer::PROFILE);
+        } catch (\InvalidArgumentException | \RuntimeException $e) {
+            throw new NotReadyException(__('the sample profile could not be loaded: %1', $e->getMessage()), $e);
+        }
         $errors = $this->profileValidator->validate($profile);
         if ($errors !== []) {
-            throw new LocalizedException(__('Sample profile is invalid: %1', implode('; ', $errors)));
+            throw new NotReadyException(__('the sample profile is invalid: %1', implode('; ', $errors)));
         }
 
         $this->installed = true;
+        try {
+            $this->runInstall($profile, $output);
+        } catch (ProfileLockedException $e) {
+            $this->installed = false;
+            throw new NotReadyException(__('%1', $e->getMessage()), $e);
+        }
+    }
+
+    private function runInstall(Profile $profile, OutputInterface $output): void
+    {
         $this->profileLock->run(ProfileMaterializer::PROFILE, function () use ($profile, $output): int {
             $output->writeln('Phase: <comment>rename</comment>');
             $this->legacyRename->apply($output);
@@ -119,7 +188,8 @@ class SampleInstaller
 
     /**
      * Records that the sample is on this shop. install() sets it, remove() clears it. A patch_list
-     * row cannot serve: Magento records the patch when it returned early on skip, and remove() leaves it.
+     * row cannot serve: Magento records InstallSample as applied on every shop that ran setup:upgrade
+     * with the module (it installs nothing after 1.1), and remove() leaves it.
      *
      * @return void
      */
@@ -141,7 +211,7 @@ class SampleInstaller
     /**
      * Brings the sample's CMS pages and blocks up to the shipped content. The engine
      * rewrites only rows still on the shop that the merchant never edited. Rows the merchant deleted and
-     * rows new in a later release are not created; the first install and nebula:sample:install do that. Nothing else is
+     * rows new in a later release are not created; nebula:sample-data:deploy does that. Nothing else is
      * touched, so this stays cheap enough to run on every setup:upgrade.
      *
      * Best effort: a failure is logged and never aborts setup:upgrade.

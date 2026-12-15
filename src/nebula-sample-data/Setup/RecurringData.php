@@ -11,10 +11,12 @@ use Nebula\SampleData\Service\SampleInstaller;
 use Symfony\Component\Console\Output\ConsoleOutput;
 
 /**
- * Runs on every setup:upgrade. InstallSample is a data patch and applies once, so a later sample
- * release would never reach a shop that has the sample. This refreshes the sample's CMS content
- * the merchant never edited. It does nothing when the sample is skipped or not installed. Installed
- * means the flag nebula_sample/general/installed, set by install and cleared by remove.
+ * Runs on every setup:upgrade. setup:upgrade never installs the sample (nebula:sample-data:deploy
+ * does), and a deploy writes the content of the release it ran from, so a later sample release would
+ * not reach a shop that has the sample. This refreshes the sample's CMS content the merchant never
+ * edited. It does nothing when the sample is not installed, or when NEBULA_SAMPLE_SKIP=1 or the
+ * config value nebula_sample/general/skip asks setup:upgrade to leave the sample alone. Installed
+ * means the flag nebula_sample/general/installed, set by deploy and cleared by remove.
  */
 class RecurringData implements InstallDataInterface
 {

@@ -15,6 +15,10 @@ use Symfony\Component\Console\Output\OutputInterface;
  */
 class Verify extends Command
 {
+    public const NAME = 'nebula:sample-data:verify';
+    /** The 1.1 name, kept as an alias so scripts that call it still work. */
+    public const LEGACY_NAME = 'nebula:sample:verify';
+
     public function __construct(private readonly SampleVerifier $verifier, ?string $name = null)
     {
         parent::__construct($name);
@@ -22,7 +26,8 @@ class Verify extends Command
 
     protected function configure(): void
     {
-        $this->setName('nebula:sample:verify');
+        $this->setName(self::NAME);
+        $this->setAliases([self::LEGACY_NAME]);
         $this->setDescription('Check the sample data against its acceptance file.');
         $this->addOption('report', 'r', InputOption::VALUE_NONE, 'Also print counts per entity type, order status and product type.');
     }

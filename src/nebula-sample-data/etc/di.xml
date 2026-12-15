@@ -40,12 +40,34 @@
     <type name="Siteation\StoreInfoMenus\ViewModel\StoreInfoMenus">
         <plugin name="nebula_sample_data_trim_menu_url_slash" type="Nebula\SampleData\Plugin\TrimMenuUrlSlash"/>
     </type>
+    <!-- Checked by nebula:sample-data:deploy before it writes anything: the modules the sample writes through. -->
+    <type name="Nebula\SampleData\Service\SampleInstaller">
+        <arguments>
+            <argument name="requiredModules" xsi:type="array">
+                <item name="cms" xsi:type="string">Magento_Cms</item>
+                <item name="seed" xsi:type="string">Nebula_Seed</item>
+                <item name="landingPage" xsi:type="string">Nebula_LandingPage</item>
+                <item name="productLabel" xsi:type="string">Nebula_ProductLabel</item>
+            </argument>
+        </arguments>
+    </type>
+    <!-- Proxies keep every bin/magento call from building the installer's object graph. -->
+    <type name="Nebula\SampleData\Console\Command\Deploy">
+        <arguments>
+            <argument name="installer" xsi:type="object">Nebula\SampleData\Service\SampleInstaller\Proxy</argument>
+        </arguments>
+    </type>
+    <type name="Nebula\SampleData\Console\Command\Remove">
+        <arguments>
+            <argument name="installer" xsi:type="object">Nebula\SampleData\Service\SampleInstaller\Proxy</argument>
+        </arguments>
+    </type>
     <type name="Magento\Framework\Console\CommandListInterface">
         <arguments>
             <argument name="commands" xsi:type="array">
-                <item name="nebulaSampleInstall" xsi:type="object">Nebula\SampleData\Console\Command\Install</item>
-                <item name="nebulaSampleRemove" xsi:type="object">Nebula\SampleData\Console\Command\Remove</item>
-                <item name="nebulaSampleVerify" xsi:type="object">Nebula\SampleData\Console\Command\Verify</item>
+                <item name="nebulaSampleDataDeploy" xsi:type="object">Nebula\SampleData\Console\Command\Deploy</item>
+                <item name="nebulaSampleDataRemove" xsi:type="object">Nebula\SampleData\Console\Command\Remove</item>
+                <item name="nebulaSampleDataVerify" xsi:type="object">Nebula\SampleData\Console\Command\Verify</item>
             </argument>
         </arguments>
     </type>

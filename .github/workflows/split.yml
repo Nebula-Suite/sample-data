@@ -1,0 +1,29 @@
+name: Split
+
+# Publishes every package under src/ to its read-only mirror, as listed in dev-tools/splits.json
+# (prefix src/<dir> -> Nebula-Suite/<dir>). The engine runs `git subtree split --prefix src/<dir>`
+# and only fast-forwards each mirror's main, so this repository carries every mirror's history.
+# src/ holds no symlinks: src/nebula-sample-data/content is real files, so every package is a
+# plain subtree split and the engine's snapshot mode is not used.
+# Each src/<dir>/README.md must link github.com/Nebula-Suite/sample-data/tree/main/src/<dir>.
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*', '[0-9]*']
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Split and verify, read the mirrors, push nothing'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  split:
+    uses: Nebula-Suite/nebula-dev-tools/.github/workflows/split.yml@main
+    with:
+      dry_run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+    secrets: inherit

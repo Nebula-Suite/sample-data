@@ -1,0 +1,372 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gates:
+    name: gates (php ${{ matrix.php }})
+    runs-on: [self-hosted, nebula]
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.3', '8.4', '8.5']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up PHP ${{ matrix.php }}
+        run: |
+          BREW_PHP="/opt/homebrew/opt/php@${{ matrix.php }}/bin"
+          if [ ! -x "$BREW_PHP/php" ]; then
+            echo "::error::php@${{ matrix.php }} is not installed on this runner. Run 'brew install php@${{ matrix.php }}'."
+            exit 1
+          fi
+          echo "$BREW_PHP" >> "$GITHUB_PATH"
+
+      - name: Repository gates
+        run: bash dev-tools/gates.sh
+
+      - name: Split map matches the packages
+        run: python3 dev-tools/check-splits.py
+
+      - name: Validate each package manifest
+        if: matrix.php == '8.3'
+        run: |
+          for manifest in src/*/composer.json; do
+            echo "$manifest"
+            composer validate --no-check-all --no-check-version --strict "$manifest"
+          done
+
+      # Ported from the standalone magento2-seed CI (lint job): its plain `composer validate`.
+      # The php -l over src/magento2-seed is part of the repository gates above.
+      - name: Validate the seed manifest as its own CI did
+        if: matrix.php == '8.3'
+        run: composer validate --working-dir=src/magento2-seed
+
+  unit:
+    # Ported from the standalone magento2-seed CI (unit job), plus the Nebula_SampleData tests.
+    # The Mage-OS mirror serves magento/* without repo.magento.com credentials.
+    name: unit (php ${{ matrix.php }})
+    runs-on: [self-hosted, nebula]
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.3', '8.4']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up PHP ${{ matrix.php }}
+        # Not shivammathur/setup-php: on a macOS runner it shells out to Homebrew and hung for
+        # 19 minutes in nebula-frontend. PHP comes from the box's Cellar, so adding a matrix
+        # leg needs `brew install php@X` on the runner first.
+        run: |
+          BREW_PHP="/opt/homebrew/opt/php@${{ matrix.php }}/bin"
+          if [ ! -x "$BREW_PHP/php" ]; then
+            echo "::error::php@${{ matrix.php }} is not installed on this runner. Run 'brew install php@${{ matrix.php }}'."
+            exit 1
+          fi
+          echo "$BREW_PHP" >> "$GITHUB_PATH"
+
+      - name: Show the runner and interpreter in use
+        run: echo "runner=$RUNNER_NAME" && php -v && composer --version
+
+      - name: magento2-seed unit tests
+        working-directory: src/magento2-seed
+        run: |
+          composer config repositories.mage-os composer https://mirror.mage-os.org/
+          composer update --no-plugins --no-interaction --no-progress
+          vendor/bin/phpunit
+
+      - name: Nebula_SampleData unit tests (root dev harness, composer.json and phpunit.xml.dist)
+        run: |
+          composer update --no-plugins --no-interaction --no-progress
+          vendor/bin/phpunit
+
+  install:
+    name: one-command install
+    needs: gates
+    runs-on: [self-hosted, nebula]
+    timeout-minutes: 60
+    env:
+      DB_NAME: ci_sample_${{ github.run_id }}_${{ github.run_attempt }}
+      OS_PREFIX: ci_sample_${{ github.run_id }}_${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          path: sample
+
+      - name: Name the disposable shop
+        run: echo "WORK=$RUNNER_TEMP/sample-install-${{ github.run_id }}-${{ github.run_attempt }}" >> "$GITHUB_ENV"
+
+      - name: Set up PHP 8.4
+        run: |
+          BREW_PHP="/opt/homebrew/opt/php@8.4/bin"
+          if [ ! -x "$BREW_PHP/php" ]; then
+            echo "::error::php@8.4 is not installed on this runner. Run 'brew install php@8.4'."
+            exit 1
+          fi
+          echo "$BREW_PHP" >> "$GITHUB_PATH"
+          INI_DIR="$RUNNER_TEMP/php-ini"
+          mkdir -p "$INI_DIR"
+          echo "memory_limit=4G" > "$INI_DIR/zz-ci.ini"
+          echo "PHP_INI_SCAN_DIR=:$INI_DIR" >> "$GITHUB_ENV"
+
+      - name: Token for the Suite source repositories
+        id: suite
+        uses: actions/create-github-app-token@v2
+        with:
+          app-id: ${{ secrets.SUITE_APP_ID }}
+          private-key: ${{ secrets.SUITE_APP_KEY }}
+          owner: Nebula-Suite
+          repositories: nebula-admin,nebula-storefront,module-nebula-seo,nebula-admin-skins,module-nebula-cookie-consent,nebula-dev-tools
+
+      # TODO(consolidation): once Nebula-Suite/admin and Nebula-Suite/frontend replace nebula-admin
+      # and nebula-storefront, check those out here (same paths). ci-install.sh path_repos already
+      # reads their src/<dir> layout as well as the current code/ and packages/ layouts.
+      - name: Check out nebula-admin
+        uses: actions/checkout@v4
+        with:
+          repository: Nebula-Suite/nebula-admin
+          ref: main
+          token: ${{ steps.suite.outputs.token }}
+          persist-credentials: false
+          path: src/nebula-admin
+
+      - name: Check out nebula-storefront
+        uses: actions/checkout@v4
+        with:
+          repository: Nebula-Suite/nebula-storefront
+          ref: main
+          token: ${{ steps.suite.outputs.token }}
+          persist-credentials: false
+          path: src/nebula-storefront
+
+      - name: Check out module-nebula-seo
+        uses: actions/checkout@v4
+        with:
+          repository: Nebula-Suite/module-nebula-seo
+          ref: main
+          token: ${{ steps.suite.outputs.token }}
+          persist-credentials: false
+          path: src/module-nebula-seo
+
+      - name: Check out nebula-admin-skins
+        uses: actions/checkout@v4
+        with:
+          repository: Nebula-Suite/nebula-admin-skins
+          ref: main
+          token: ${{ steps.suite.outputs.token }}
+          persist-credentials: false
+          path: src/nebula-admin-skins
+
+      - name: Check out module-nebula-cookie-consent
+        uses: actions/checkout@v4
+        with:
+          repository: Nebula-Suite/module-nebula-cookie-consent
+          ref: main
+          token: ${{ steps.suite.outputs.token }}
+          persist-credentials: false
+          path: src/module-nebula-cookie-consent
+
+      - name: Harness from the private nebula-dev-tools
+        env:
+          GIT_CONFIG_COUNT: "2"
+          GIT_CONFIG_KEY_0: url.https://x-access-token:${{ steps.suite.outputs.token }}@github.com/.insteadOf
+          GIT_CONFIG_VALUE_0: https://github.com/
+          GIT_CONFIG_KEY_1: credential.helper
+          GIT_CONFIG_VALUE_1: ""
+        run: |
+          PIN="$(grep -vE '^\s*#|^\s*$' src/nebula-admin/dev-tools/nebula-dev-tools.pin | head -1)"
+          rm -rf "$RUNNER_TEMP/nebula-dev-tools"
+          git clone --quiet https://github.com/Nebula-Suite/nebula-dev-tools "$RUNNER_TEMP/nebula-dev-tools"
+          git -C "$RUNNER_TEMP/nebula-dev-tools" checkout --quiet "$PIN"
+          test -d "$RUNNER_TEMP/nebula-dev-tools/admin"
+          cp -R "$RUNNER_TEMP/nebula-dev-tools/admin/." src/nebula-admin/dev-tools/
+
+      - name: Check out the StoreInfo modules
+        run: |
+          for module in magento2-storeinfo-menus magento2-storeinfo-usps; do
+            rm -rf "src/$module"
+            git clone --quiet "https://github.com/Siteation/$module" "src/$module"
+            git -C "src/$module" checkout --quiet "$(git -C "src/$module" tag --list '2.*' --sort=-v:refname | head -1)"
+          done
+
+      - name: Clean Magento with Nebula Free
+        run: bash sample/dev-tools/ci-install.sh baseline
+
+      - name: setup:upgrade installs nothing, nebula:sample-data:deploy installs
+        run: bash sample/dev-tools/ci-install.sh install
+
+      - name: Idempotent on a second deploy and on setup:upgrade
+        run: bash sample/dev-tools/ci-install.sh again
+
+      - name: The 1.1 command names still work
+        run: bash sample/dev-tools/ci-install.sh aliases
+
+      - name: Upgrade refreshes unedited content and keeps edited
+        run: bash sample/dev-tools/ci-install.sh refresh
+
+      - name: Skip switches stop the refresh on upgrade and nothing else
+        run: bash sample/dev-tools/ci-install.sh skip
+
+      - name: Lifting the skip brings the refresh back, deploy ignores it
+        run: bash sample/dev-tools/ci-install.sh unskip
+
+      - name: Deleted block and page stay deleted on upgrade
+        run: bash sample/dev-tools/ci-install.sh deleted-stays-gone
+
+      - name: Remove returns to the baseline
+        run: bash sample/dev-tools/ci-install.sh remove
+
+      - name: Upgrade after remove does not bring the sample back
+        run: bash sample/dev-tools/ci-install.sh upgrade-after-remove
+
+      - name: Drop the disposable shop
+        if: always()
+        run: bash sample/dev-tools/ci-install.sh cleanup
+
+  rerun:
+    name: re-run over an older sample
+    needs: gates
+    runs-on: [self-hosted, nebula]
+    timeout-minutes: 60
+    env:
+      # The last sample before the Hollin Yard to Brandt rename (#19), nebula-sample b3efc5e,
+      # as the mirror commits this repository carries in its history (src/<dir> subtree merges).
+      SAMPLE_FROM_META: 4209812fd75904683c75ce622ccddb196599947a
+      SAMPLE_FROM_THEME: 406bb87d71c332fae19d56de9435b5ac3a3ef466
+      SAMPLE_FROM_DATA: e4a8e0cc7423834ae6c40b25aabac17819c02686
+      # The last magento2-seed commit before the rename to nebula/magento2-seed (#163), in the
+      # src/magento2-seed history.
+      SEED_FROM: 30d005006bb7cdd59b94fbdf9c28489943f477fd
+      DB_NAME: ci_rerun_${{ github.run_id }}_${{ github.run_attempt }}
+      OS_PREFIX: ci_rerun_${{ github.run_id }}_${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          path: sample
+          fetch-depth: 0
+
+      - name: Name the disposable shop
+        run: echo "WORK=$RUNNER_TEMP/sample-rerun-${{ github.run_id }}-${{ github.run_attempt }}" >> "$GITHUB_ENV"
+
+      - name: Set up PHP 8.4
+        run: |
+          BREW_PHP="/opt/homebrew/opt/php@8.4/bin"
+          if [ ! -x "$BREW_PHP/php" ]; then
+            echo "::error::php@8.4 is not installed on this runner. Run 'brew install php@8.4'."
+            exit 1
+          fi
+          echo "$BREW_PHP" >> "$GITHUB_PATH"
+          INI_DIR="$RUNNER_TEMP/php-ini"
+          mkdir -p "$INI_DIR"
+          echo "memory_limit=4G" > "$INI_DIR/zz-ci.ini"
+          echo "PHP_INI_SCAN_DIR=:$INI_DIR" >> "$GITHUB_ENV"
+
+      - name: Token for the Suite source repositories
+        id: suite
+        uses: actions/create-github-app-token@v2
+        with:
+          app-id: ${{ secrets.SUITE_APP_ID }}
+          private-key: ${{ secrets.SUITE_APP_KEY }}
+          owner: Nebula-Suite
+          repositories: nebula-admin,nebula-storefront,module-nebula-seo,nebula-admin-skins,module-nebula-cookie-consent,nebula-dev-tools
+
+      # TODO(consolidation): once Nebula-Suite/admin and Nebula-Suite/frontend replace nebula-admin
+      # and nebula-storefront, check those out here (same paths). ci-install.sh path_repos already
+      # reads their src/<dir> layout as well as the current code/ and packages/ layouts.
+      - name: Check out nebula-admin
+        uses: actions/checkout@v4
+        with:
+          repository: Nebula-Suite/nebula-admin
+          ref: main
+          token: ${{ steps.suite.outputs.token }}
+          persist-credentials: false
+          path: src/nebula-admin
+
+      - name: Check out nebula-storefront
+        uses: actions/checkout@v4
+        with:
+          repository: Nebula-Suite/nebula-storefront
+          ref: main
+          token: ${{ steps.suite.outputs.token }}
+          persist-credentials: false
+          path: src/nebula-storefront
+
+      - name: Check out module-nebula-seo
+        uses: actions/checkout@v4
+        with:
+          repository: Nebula-Suite/module-nebula-seo
+          ref: main
+          token: ${{ steps.suite.outputs.token }}
+          persist-credentials: false
+          path: src/module-nebula-seo
+
+      - name: Check out nebula-admin-skins
+        uses: actions/checkout@v4
+        with:
+          repository: Nebula-Suite/nebula-admin-skins
+          ref: main
+          token: ${{ steps.suite.outputs.token }}
+          persist-credentials: false
+          path: src/nebula-admin-skins
+
+      - name: Check out module-nebula-cookie-consent
+        uses: actions/checkout@v4
+        with:
+          repository: Nebula-Suite/module-nebula-cookie-consent
+          ref: main
+          token: ${{ steps.suite.outputs.token }}
+          persist-credentials: false
+          path: src/module-nebula-cookie-consent
+
+      - name: Harness from the private nebula-dev-tools
+        env:
+          GIT_CONFIG_COUNT: "2"
+          GIT_CONFIG_KEY_0: url.https://x-access-token:${{ steps.suite.outputs.token }}@github.com/.insteadOf
+          GIT_CONFIG_VALUE_0: https://github.com/
+          GIT_CONFIG_KEY_1: credential.helper
+          GIT_CONFIG_VALUE_1: ""
+        run: |
+          PIN="$(grep -vE '^\s*#|^\s*$' src/nebula-admin/dev-tools/nebula-dev-tools.pin | head -1)"
+          rm -rf "$RUNNER_TEMP/nebula-dev-tools"
+          git clone --quiet https://github.com/Nebula-Suite/nebula-dev-tools "$RUNNER_TEMP/nebula-dev-tools"
+          git -C "$RUNNER_TEMP/nebula-dev-tools" checkout --quiet "$PIN"
+          test -d "$RUNNER_TEMP/nebula-dev-tools/admin"
+          cp -R "$RUNNER_TEMP/nebula-dev-tools/admin/." src/nebula-admin/dev-tools/
+
+      - name: Check out the StoreInfo modules
+        run: |
+          for module in magento2-storeinfo-menus magento2-storeinfo-usps; do
+            rm -rf "src/$module"
+            git clone --quiet "https://github.com/Siteation/$module" "src/$module"
+            git -C "src/$module" checkout --quiet "$(git -C "src/$module" tag --list '2.*' --sort=-v:refname | head -1)"
+          done
+
+      - name: Clean Magento with Nebula Free
+        run: bash sample/dev-tools/ci-install.sh baseline
+
+      - name: Install the older sample
+        run: bash sample/dev-tools/ci-install.sh install
+
+      - name: Re-run with this version (deploy) renames instead of duplicating
+        run: time bash sample/dev-tools/ci-install.sh rerun
+
+      - name: Drop the disposable shop
+        if: always()
+        run: bash sample/dev-tools/ci-install.sh cleanup

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Root dev harness: the Nebula_SampleData unit tests. composer update, then vendor/bin/phpunit.
+     src/magento2-seed runs its own suite with its own phpunit.xml.dist and vendor/. -->
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+         failOnWarning="true"
+         failOnRisky="true"
+         failOnEmptyTestSuite="true">
+    <testsuites>
+        <testsuite name="sample-data">
+            <directory>src/nebula-sample-data/Test/Unit</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>

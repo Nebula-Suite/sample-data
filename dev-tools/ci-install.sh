@@ -4,10 +4,9 @@
 # returns to the baseline, the 1.1 names still work, and the skip switches only stop the
 # content refresh on setup:upgrade.
 # Expects WORK, DB_NAME and OS_PREFIX in the environment, this repository checked out as sample/,
-# and the other sources checked out beside it: src/nebula-admin, src/nebula-storefront,
-# src/module-nebula-seo, src/nebula-admin-skins, src/module-nebula-cookie-consent,
-# src/magento2-storeinfo-menus, src/magento2-storeinfo-usps. The seed engine comes from this
-# repository (sample/src/magento2-seed).
+# and the other sources checked out beside it: Nebula-Suite/admin as src/nebula-admin,
+# Nebula-Suite/frontend as src/nebula-storefront, src/magento2-storeinfo-menus and
+# src/magento2-storeinfo-usps. The seed engine comes from this repository (sample/src/magento2-seed).
 # No token is needed here: every package comes from a path repository.
 # SAMPLE_FROM_META, SAMPLE_FROM_THEME and SAMPLE_FROM_DATA (commits of the mirror histories this
 # repository carries) make baseline install the packages as they were then, so the rerun step can
@@ -150,9 +149,16 @@ for f in sorted(glob.glob(str(admin / 'code/Nebula/*/composer.json')) + glob.glo
     add(Path(f).parent, {c['name']: admin_version})
 
 storefront = ws / 'src/nebula-storefront'
+# Nebula-Suite/frontend pins released packages in its root path repository ("versions"). The stack
+# needs product-label-storefront ^1.4, which 1.0.0 would not satisfy. Branch pins (x.y.x-dev) stay 1.0.0.
+storefront_versions = {}
+storefront_root = storefront / 'composer.json'
+if storefront_root.is_file():
+    for repo in json.loads(storefront_root.read_text()).get('repositories', []):
+        storefront_versions.update({n: v for n, v in repo.get('options', {}).get('versions', {}).items() if not v.endswith('-dev')})
 for f in sorted(glob.glob(str(storefront / 'packages/*/composer.json')) + glob.glob(str(storefront / 'src/*/composer.json'))):
     name = json.loads(Path(f).read_text())['name']
-    add(Path(f).parent, {name: '1.0.0'})
+    add(Path(f).parent, {name: storefront_versions.get(name, '1.0.0')})
 
 # The seed engine is a package of this repository (src/magento2-seed), copied with the others.
 seed = sample_packages / 'magento2-seed'
@@ -161,10 +167,7 @@ add(seed, {json.loads((seed / 'composer.json').read_text())['name']: '1.2.0'})
 if os.environ.get('SEED_FROM'):
     add(seed_before, {json.loads((seed_before / 'composer.json').read_text())['name']: '1.2.0'})
 
-seo = ws / 'src/module-nebula-seo'
-add(seo, {json.loads((seo / 'composer.json').read_text())['name']: '1.0.0'})
-
-for name in ('nebula-admin-skins', 'module-nebula-cookie-consent'):
+for name in ('module-nebula-seo', 'nebula-admin-skins', 'module-nebula-cookie-consent'):
     pkg = ws / 'src' / name
     if not (pkg / 'composer.json').is_file():
         print('skip path repository, not checked out: src/' + name, file=sys.stderr)

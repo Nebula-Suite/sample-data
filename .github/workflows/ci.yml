@@ -132,55 +132,28 @@ jobs:
           app-id: ${{ secrets.SUITE_APP_ID }}
           private-key: ${{ secrets.SUITE_APP_KEY }}
           owner: Nebula-Suite
-          repositories: nebula-admin,nebula-storefront,module-nebula-seo,nebula-admin-skins,module-nebula-cookie-consent,nebula-dev-tools
+          repositories: admin,frontend,nebula-dev-tools
 
       # TODO(consolidation): once Nebula-Suite/admin and Nebula-Suite/frontend replace nebula-admin
       # and nebula-storefront, check those out here (same paths). ci-install.sh path_repos already
       # reads their src/<dir> layout as well as the current code/ and packages/ layouts.
-      - name: Check out nebula-admin
+      - name: Check out admin
         uses: actions/checkout@v4
         with:
-          repository: Nebula-Suite/nebula-admin
+          repository: Nebula-Suite/admin
           ref: main
           token: ${{ steps.suite.outputs.token }}
           persist-credentials: false
           path: src/nebula-admin
 
-      - name: Check out nebula-storefront
+      - name: Check out frontend
         uses: actions/checkout@v4
         with:
-          repository: Nebula-Suite/nebula-storefront
+          repository: Nebula-Suite/frontend
           ref: main
           token: ${{ steps.suite.outputs.token }}
           persist-credentials: false
           path: src/nebula-storefront
-
-      - name: Check out module-nebula-seo
-        uses: actions/checkout@v4
-        with:
-          repository: Nebula-Suite/module-nebula-seo
-          ref: main
-          token: ${{ steps.suite.outputs.token }}
-          persist-credentials: false
-          path: src/module-nebula-seo
-
-      - name: Check out nebula-admin-skins
-        uses: actions/checkout@v4
-        with:
-          repository: Nebula-Suite/nebula-admin-skins
-          ref: main
-          token: ${{ steps.suite.outputs.token }}
-          persist-credentials: false
-          path: src/nebula-admin-skins
-
-      - name: Check out module-nebula-cookie-consent
-        uses: actions/checkout@v4
-        with:
-          repository: Nebula-Suite/module-nebula-cookie-consent
-          ref: main
-          token: ${{ steps.suite.outputs.token }}
-          persist-credentials: false
-          path: src/module-nebula-cookie-consent
 
       - name: Harness from the private nebula-dev-tools
         env:
@@ -285,55 +258,28 @@ jobs:
           app-id: ${{ secrets.SUITE_APP_ID }}
           private-key: ${{ secrets.SUITE_APP_KEY }}
           owner: Nebula-Suite
-          repositories: nebula-admin,nebula-storefront,module-nebula-seo,nebula-admin-skins,module-nebula-cookie-consent,nebula-dev-tools
+          repositories: admin,frontend,nebula-dev-tools
 
       # TODO(consolidation): once Nebula-Suite/admin and Nebula-Suite/frontend replace nebula-admin
       # and nebula-storefront, check those out here (same paths). ci-install.sh path_repos already
       # reads their src/<dir> layout as well as the current code/ and packages/ layouts.
-      - name: Check out nebula-admin
+      - name: Check out admin
         uses: actions/checkout@v4
         with:
-          repository: Nebula-Suite/nebula-admin
+          repository: Nebula-Suite/admin
           ref: main
           token: ${{ steps.suite.outputs.token }}
           persist-credentials: false
           path: src/nebula-admin
 
-      - name: Check out nebula-storefront
+      - name: Check out frontend
         uses: actions/checkout@v4
         with:
-          repository: Nebula-Suite/nebula-storefront
+          repository: Nebula-Suite/frontend
           ref: main
           token: ${{ steps.suite.outputs.token }}
           persist-credentials: false
           path: src/nebula-storefront
-
-      - name: Check out module-nebula-seo
-        uses: actions/checkout@v4
-        with:
-          repository: Nebula-Suite/module-nebula-seo
-          ref: main
-          token: ${{ steps.suite.outputs.token }}
-          persist-credentials: false
-          path: src/module-nebula-seo
-
-      - name: Check out nebula-admin-skins
-        uses: actions/checkout@v4
-        with:
-          repository: Nebula-Suite/nebula-admin-skins
-          ref: main
-          token: ${{ steps.suite.outputs.token }}
-          persist-credentials: false
-          path: src/nebula-admin-skins
-
-      - name: Check out module-nebula-cookie-consent
-        uses: actions/checkout@v4
-        with:
-          repository: Nebula-Suite/module-nebula-cookie-consent
-          ref: main
-          token: ${{ steps.suite.outputs.token }}
-          persist-credentials: false
-          path: src/module-nebula-cookie-consent
 
       - name: Harness from the private nebula-dev-tools
         env:

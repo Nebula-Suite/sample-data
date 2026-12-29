@@ -6,7 +6,13 @@ All notable changes to this package are documented here. The format is based on 
 
 ### Changed
 
+* A category whose node names no `available_sort_by` stores none, so it offers the shop's sort options (Position, Name, Price) instead of Position only. Categories an earlier run seeded keep their stored value.
 * The source moved to [Nebula-Suite/sample-data](https://github.com/Nebula-Suite/sample-data/tree/main/src/magento2-seed) (`src/magento2-seed`). This repository is now its read-only mirror, and its CI checks (composer validate, PHP lint and the unit suite) run there.
+
+### Fixed
+
+* A second run of a default view profile keeps a locale the merchant changed.
+* Store views the merchant added on the same root category keep their category URLs, and get them back when an earlier run removed them.
 
 ## 1.1.0
 

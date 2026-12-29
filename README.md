@@ -41,8 +41,8 @@ bin/magento nebula:sample-data:verify
 
 ## Splits
 
-`dev-tools/splits.json` lists each `src/<dir>` and its mirror `Nebula-Suite/<dir>`. On every push to `main` and every tag, `.github/workflows/split.yml` calls the shared engine in `Nebula-Suite/nebula-dev-tools`, which runs `git subtree split --prefix src/<dir>` and fast-forwards the mirror's `main` (it never force-pushes). This repository therefore carries each mirror's full history, merged in with `git subtree add`. Every package README must link `github.com/Nebula-Suite/sample-data/tree/main/src/<dir>`, and no package may contain symlinks or `.github/workflows`; `dev-tools/check-splits.py` checks all of that before the engine does.
+`dev-tools/splits.json` lists each `src/<dir>` and its mirror `Nebula-Suite/<dir>`. On every push to `main` and every tag, `.github/workflows/split.yml` calls `.github/workflows/split-engine.yml`, which runs `git subtree split --prefix src/<dir>` and fast-forwards the mirror's `main` (it never force-pushes). This repository therefore carries each mirror's full history, merged in with `git subtree add`. Every package README must link `github.com/Nebula-Suite/sample-data/tree/main/src/<dir>`, and no package may contain symlinks or `.github/workflows`; `dev-tools/check-splits.py` checks all of that before the engine does.
 
 ## License
 
-Free and open source under the dual [OSL 3.0](https://opensource.org/license/osl-3-0) and [AFL 3.0](https://opensource.org/license/afl-3-0) licenses. Copyright (c) 2026 Qoliber and Siteation. See [LICENSE](LICENSE).
+Free and open source under the dual [OSL 3.0](https://opensource.org/license/osl-3-0) and [AFL 3.0](https://opensource.org/license/afl-3-0) licenses. Copyright (c) 2026 Nebula. See [LICENSE](LICENSE).

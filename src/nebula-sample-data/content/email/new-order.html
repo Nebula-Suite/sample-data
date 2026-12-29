@@ -5,6 +5,6 @@
   <li>Parcels placed before 3 pm leave the yard the same day.</li>
   <li>Pallet and long load deliveries get a call to confirm the delivery window.</li>
 </ul>
-{{layout handle="sales_email_order_items" order=$order area="frontend"}}
+{{layout handle="sales_email_order_items" order_id=$order_id area="frontend"}}
 <p>Delivering to:<br>{{var formattedShippingAddress|raw}}</p>
 <p>Need to change something? Reply to this email or call the trade counter.</p>

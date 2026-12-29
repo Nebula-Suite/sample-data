@@ -12,10 +12,17 @@ concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+# A pull request from a fork must never reach the self-hosted runners, they share a machine with
+# development shops. Its gates and unit tests run on GitHub's runners, without secrets. The two
+# install jobs need services on the Mac and are skipped, which a required check counts as passed.
+# A fork can edit this file, so the real guard is the approval of outside contributors' runs.
+env:
+  FORK_PR: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository }}
+
 jobs:
   gates:
     name: gates (php ${{ matrix.php }})
-    runs-on: [self-hosted, nebula]
+    runs-on: ${{ fromJSON((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository) && '["ubuntu-latest"]' || '["self-hosted","nebula"]') }}
     strategy:
       fail-fast: false
       matrix:
@@ -25,7 +32,14 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Set up PHP ${{ matrix.php }} (fork)
+        if: env.FORK_PR == 'true'
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+
       - name: Set up PHP ${{ matrix.php }}
+        if: env.FORK_PR != 'true'
         run: |
           BREW_PHP="/opt/homebrew/opt/php@${{ matrix.php }}/bin"
           if [ ! -x "$BREW_PHP/php" ]; then
@@ -58,7 +72,7 @@ jobs:
     # Ported from the standalone magento2-seed CI (unit job), plus the Nebula_SampleData tests.
     # The Mage-OS mirror serves magento/* without repo.magento.com credentials.
     name: unit (php ${{ matrix.php }})
-    runs-on: [self-hosted, nebula]
+    runs-on: ${{ fromJSON((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository) && '["ubuntu-latest"]' || '["self-hosted","nebula"]') }}
     strategy:
       fail-fast: false
       matrix:
@@ -68,7 +82,14 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Set up PHP ${{ matrix.php }} (fork)
+        if: env.FORK_PR == 'true'
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+
       - name: Set up PHP ${{ matrix.php }}
+        if: env.FORK_PR != 'true'
         # Not shivammathur/setup-php: on a macOS runner it shells out to Homebrew and hung for
         # 19 minutes in nebula-frontend. PHP comes from the box's Cellar, so adding a matrix
         # leg needs `brew install php@X` on the runner first.
@@ -98,6 +119,7 @@ jobs:
   install:
     name: one-command install
     needs: gates
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: [self-hosted, nebula]
     timeout-minutes: 60
     env:
@@ -242,6 +264,7 @@ jobs:
   rerun:
     name: re-run over an older sample
     needs: gates
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: [self-hosted, nebula]
     timeout-minutes: 60
     env:

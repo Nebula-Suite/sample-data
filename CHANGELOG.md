@@ -20,6 +20,7 @@ All notable changes to the sample packages (`nebula/sample`, `nebula/sample-data
 ### Fixed
 
 * The sample order, invoice, shipment and credit memo emails pass database ids to their item blocks, so the products show again on Magento 2.4.9. The shipment email also shows the tracking numbers its text refers to.
+* A deploy no longer overwrites the body of a sample email template that was edited. It updates a body only when it is still one the sample shipped, and names the template it leaves alone.
 * The deploy and remove commands get the installer through a proxy again, so other `bin/magento` commands do not build it.
 
 ## 1.1.0

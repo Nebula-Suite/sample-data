@@ -209,6 +209,42 @@ class OrderGeneratorTest extends TestCase
         self::assertLessThan(strtotime('2026-01-08'), $refunds[1]);
     }
 
+    public function testEveryEighthPaidOrderIsDatedOnOneOfTheLastSevenDays(): void
+    {
+        $this->documentIds = ['sales_invoice' => [3]];
+        $now = time();
+
+        $this->generator()->generate($this->context(57, [1, 1]), new BufferedOutput());
+
+        $dates = $this->orderDates();
+        foreach (range(1, 7) as $day) {
+            self::assertEqualsWithDelta($now - $day * 86400, $dates[($day - 1) * 8], 60);
+        }
+        self::assertCount(7, array_filter($dates, static fn (int $date): bool => $date > strtotime('2026-01-08')));
+    }
+
+    public function testRefundedOrdersAreNotDatedAsRecentSales(): void
+    {
+        $this->documentIds = ['sales_invoice' => [3], 'sales_creditmemo' => [8]];
+
+        $this->generator()->generate($this->context(2, [1, 1]), new BufferedOutput());
+
+        self::assertLessThan(strtotime('2026-01-08'), $this->orderDates()[1]);
+    }
+
+    /** @return list<int> */
+    private function orderDates(): array
+    {
+        $dates = [];
+        foreach ($this->updates as $update) {
+            if ($update['table'] === 'sales_order') {
+                $dates[] = strtotime($update['values']['created_at']);
+            }
+        }
+
+        return $dates;
+    }
+
     /**
      * @param int[] $itemsRange
      * @param array{min: int, max: int}|null $perCustomer

@@ -154,70 +154,25 @@ jobs:
           app-id: ${{ secrets.SUITE_APP_ID }}
           private-key: ${{ secrets.SUITE_APP_KEY }}
           owner: Nebula-Suite
-          repositories: nebula-admin,nebula-storefront,module-nebula-seo,nebula-admin-skins,module-nebula-cookie-consent,nebula-dev-tools
+          repositories: admin,frontend
 
-      # TODO(consolidation): once Nebula-Suite/admin and Nebula-Suite/frontend replace nebula-admin
-      # and nebula-storefront, check those out here (same paths). ci-install.sh path_repos already
-      # reads their src/<dir> layout as well as the current code/ and packages/ layouts.
-      - name: Check out nebula-admin
+      - name: Check out admin
         uses: actions/checkout@v4
         with:
-          repository: Nebula-Suite/nebula-admin
+          repository: Nebula-Suite/admin
           ref: main
           token: ${{ steps.suite.outputs.token }}
           persist-credentials: false
           path: src/nebula-admin
 
-      - name: Check out nebula-storefront
+      - name: Check out frontend
         uses: actions/checkout@v4
         with:
-          repository: Nebula-Suite/nebula-storefront
+          repository: Nebula-Suite/frontend
           ref: main
           token: ${{ steps.suite.outputs.token }}
           persist-credentials: false
           path: src/nebula-storefront
-
-      - name: Check out module-nebula-seo
-        uses: actions/checkout@v4
-        with:
-          repository: Nebula-Suite/module-nebula-seo
-          ref: main
-          token: ${{ steps.suite.outputs.token }}
-          persist-credentials: false
-          path: src/module-nebula-seo
-
-      - name: Check out nebula-admin-skins
-        uses: actions/checkout@v4
-        with:
-          repository: Nebula-Suite/nebula-admin-skins
-          ref: main
-          token: ${{ steps.suite.outputs.token }}
-          persist-credentials: false
-          path: src/nebula-admin-skins
-
-      - name: Check out module-nebula-cookie-consent
-        uses: actions/checkout@v4
-        with:
-          repository: Nebula-Suite/module-nebula-cookie-consent
-          ref: main
-          token: ${{ steps.suite.outputs.token }}
-          persist-credentials: false
-          path: src/module-nebula-cookie-consent
-
-      - name: Harness from the private nebula-dev-tools
-        env:
-          GIT_CONFIG_COUNT: "2"
-          GIT_CONFIG_KEY_0: url.https://x-access-token:${{ steps.suite.outputs.token }}@github.com/.insteadOf
-          GIT_CONFIG_VALUE_0: https://github.com/
-          GIT_CONFIG_KEY_1: credential.helper
-          GIT_CONFIG_VALUE_1: ""
-        run: |
-          PIN="$(grep -vE '^\s*#|^\s*$' src/nebula-admin/dev-tools/nebula-dev-tools.pin | head -1)"
-          rm -rf "$RUNNER_TEMP/nebula-dev-tools"
-          git clone --quiet https://github.com/Nebula-Suite/nebula-dev-tools "$RUNNER_TEMP/nebula-dev-tools"
-          git -C "$RUNNER_TEMP/nebula-dev-tools" checkout --quiet "$PIN"
-          test -d "$RUNNER_TEMP/nebula-dev-tools/admin"
-          cp -R "$RUNNER_TEMP/nebula-dev-tools/admin/." src/nebula-admin/dev-tools/
 
       - name: Check out the StoreInfo modules
         run: |
@@ -308,70 +263,25 @@ jobs:
           app-id: ${{ secrets.SUITE_APP_ID }}
           private-key: ${{ secrets.SUITE_APP_KEY }}
           owner: Nebula-Suite
-          repositories: nebula-admin,nebula-storefront,module-nebula-seo,nebula-admin-skins,module-nebula-cookie-consent,nebula-dev-tools
+          repositories: admin,frontend
 
-      # TODO(consolidation): once Nebula-Suite/admin and Nebula-Suite/frontend replace nebula-admin
-      # and nebula-storefront, check those out here (same paths). ci-install.sh path_repos already
-      # reads their src/<dir> layout as well as the current code/ and packages/ layouts.
-      - name: Check out nebula-admin
+      - name: Check out admin
         uses: actions/checkout@v4
         with:
-          repository: Nebula-Suite/nebula-admin
+          repository: Nebula-Suite/admin
           ref: main
           token: ${{ steps.suite.outputs.token }}
           persist-credentials: false
           path: src/nebula-admin
 
-      - name: Check out nebula-storefront
+      - name: Check out frontend
         uses: actions/checkout@v4
         with:
-          repository: Nebula-Suite/nebula-storefront
+          repository: Nebula-Suite/frontend
           ref: main
           token: ${{ steps.suite.outputs.token }}
           persist-credentials: false
           path: src/nebula-storefront
-
-      - name: Check out module-nebula-seo
-        uses: actions/checkout@v4
-        with:
-          repository: Nebula-Suite/module-nebula-seo
-          ref: main
-          token: ${{ steps.suite.outputs.token }}
-          persist-credentials: false
-          path: src/module-nebula-seo
-
-      - name: Check out nebula-admin-skins
-        uses: actions/checkout@v4
-        with:
-          repository: Nebula-Suite/nebula-admin-skins
-          ref: main
-          token: ${{ steps.suite.outputs.token }}
-          persist-credentials: false
-          path: src/nebula-admin-skins
-
-      - name: Check out module-nebula-cookie-consent
-        uses: actions/checkout@v4
-        with:
-          repository: Nebula-Suite/module-nebula-cookie-consent
-          ref: main
-          token: ${{ steps.suite.outputs.token }}
-          persist-credentials: false
-          path: src/module-nebula-cookie-consent
-
-      - name: Harness from the private nebula-dev-tools
-        env:
-          GIT_CONFIG_COUNT: "2"
-          GIT_CONFIG_KEY_0: url.https://x-access-token:${{ steps.suite.outputs.token }}@github.com/.insteadOf
-          GIT_CONFIG_VALUE_0: https://github.com/
-          GIT_CONFIG_KEY_1: credential.helper
-          GIT_CONFIG_VALUE_1: ""
-        run: |
-          PIN="$(grep -vE '^\s*#|^\s*$' src/nebula-admin/dev-tools/nebula-dev-tools.pin | head -1)"
-          rm -rf "$RUNNER_TEMP/nebula-dev-tools"
-          git clone --quiet https://github.com/Nebula-Suite/nebula-dev-tools "$RUNNER_TEMP/nebula-dev-tools"
-          git -C "$RUNNER_TEMP/nebula-dev-tools" checkout --quiet "$PIN"
-          test -d "$RUNNER_TEMP/nebula-dev-tools/admin"
-          cp -R "$RUNNER_TEMP/nebula-dev-tools/admin/." src/nebula-admin/dev-tools/
 
       - name: Check out the StoreInfo modules
         run: |

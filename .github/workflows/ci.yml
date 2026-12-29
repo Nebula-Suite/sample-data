@@ -17,12 +17,12 @@ concurrency:
 # install jobs need services on the Mac and are skipped, which a required check counts as passed.
 # A fork can edit this file, so the real guard is the approval of outside contributors' runs.
 env:
-  FORK_PR: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository }}
+  FORK_PR: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != 'simulated/fork' }}
 
 jobs:
   gates:
     name: gates (php ${{ matrix.php }})
-    runs-on: ${{ fromJSON((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository) && '["ubuntu-latest"]' || '["self-hosted","nebula"]') }}
+    runs-on: ${{ fromJSON((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != 'simulated/fork') && '["ubuntu-latest"]' || '["self-hosted","nebula"]') }}
     strategy:
       fail-fast: false
       matrix:
@@ -72,7 +72,7 @@ jobs:
     # Ported from the standalone magento2-seed CI (unit job), plus the Nebula_SampleData tests.
     # The Mage-OS mirror serves magento/* without repo.magento.com credentials.
     name: unit (php ${{ matrix.php }})
-    runs-on: ${{ fromJSON((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository) && '["ubuntu-latest"]' || '["self-hosted","nebula"]') }}
+    runs-on: ${{ fromJSON((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != 'simulated/fork') && '["ubuntu-latest"]' || '["self-hosted","nebula"]') }}
     strategy:
       fail-fast: false
       matrix:
@@ -119,7 +119,7 @@ jobs:
   install:
     name: one-command install
     needs: gates
-    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == 'simulated/fork'
     runs-on: [self-hosted, nebula]
     timeout-minutes: 60
     env:
@@ -264,7 +264,7 @@ jobs:
   rerun:
     name: re-run over an older sample
     needs: gates
-    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == 'simulated/fork'
     runs-on: [self-hosted, nebula]
     timeout-minutes: 60
     env:

@@ -201,7 +201,7 @@
     padding-block-end: 1.5rem;
 }
 
-:root[data-nft-skin|="sample"] .page-header a > img {
+:root[data-nft-skin|="sample"] .page-header a > img[fetchpriority] {
     max-width: none;
     max-height: 2.875rem;
 }
@@ -215,7 +215,7 @@
         padding-block-end: 0;
     }
 
-    :root[data-nft-skin|="sample"] .page-header a > img {
+    :root[data-nft-skin|="sample"] .page-header a > img[fetchpriority] {
         max-height: 3.25rem;
     }
 }

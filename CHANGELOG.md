@@ -6,6 +6,7 @@ All notable changes to the sample packages (`nebula/sample`, `nebula/sample-data
 
 ### Changed
 
+* The button styles also accept the flat class names (`nebula-btn-primary` next to `nebula-btn--primary`, and the same for the other variants). The old names keep working.
 * The source moved to `Nebula-Suite/sample-data`. `nebula-sample` and the standalone `magento2-seed` repository are consolidated into it: every package lives under `src/<mirror>` and is still published to its read-only mirror (`nebula-sample-meta`, `nebula-sample-theme`, `nebula-sample-data`, and now `magento2-seed`), with each mirror's history carried over.
 * The content set is plain files in `src/nebula-sample-data/content`. There is no root `content/` and no link, so the mirror is a plain subtree split.
 * `setup:upgrade` no longer installs the sample. Run `bin/magento nebula:sample-data:deploy` after it. The `InstallSample` data patch stays but only prints that hint. Its revert removes the sample only when it is installed. Shops that already have the sample keep it and are not affected.

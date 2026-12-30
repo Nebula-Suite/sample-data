@@ -632,7 +632,8 @@
     text-transform: var(--eyebrow-transform);
 }
 
-:root[data-nft-skin|="sample"] .nebula-link-row .nebula-btn--link {
+:root[data-nft-skin|="sample"] .nebula-link-row .nebula-btn--link,
+:root[data-nft-skin|="sample"] .nebula-link-row .nebula-btn-link {
     display: inline-block;
     padding: 0.5rem 1rem;
     border: 1px solid var(--color-fg);
@@ -643,7 +644,8 @@
     text-decoration: none;
 }
 
-:root[data-nft-skin|="sample"] .nebula-link-row .nebula-btn--link:hover {
+:root[data-nft-skin|="sample"] .nebula-link-row .nebula-btn--link:hover,
+:root[data-nft-skin|="sample"] .nebula-link-row .nebula-btn-link:hover {
     background: var(--color-fg);
     color: var(--color-bg);
     text-decoration: none;
@@ -703,11 +705,13 @@
     line-height: 1.25rem;
 }
 
-:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--primary {
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--primary,
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn-primary {
     padding: 1rem 1.5rem;
 }
 
-:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--secondary {
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--secondary,
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn-secondary {
     padding: 0 0 0.125rem;
     border: 0;
     border-block-end: 1px solid currentColor;
@@ -1108,7 +1112,8 @@
     text-decoration: none;
 }
 
-:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--primary {
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--primary,
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn-primary {
     border: 1px solid transparent;
     border-radius: var(--radius-control);
     background: var(--color-primary);
@@ -1116,11 +1121,13 @@
     font-weight: 600;
 }
 
-:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--primary::after {
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--primary::after,
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn-primary::after {
     content: var(--banner-btn-arrow);
 }
 
-:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--secondary {
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn--secondary,
+:root[data-nft-skin|="sample"] .cms-index-index .nebula-banner .nebula-btn-secondary {
     color: #ffffff;
 }
 
@@ -1300,7 +1307,8 @@
     color: var(--construction-ink-muted);
 }
 
-:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-backdrop--dark .nebula-btn--secondary {
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-backdrop--dark .nebula-btn--secondary,
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-banner-backdrop--dark .nebula-btn-secondary {
     color: #ffffff;
 }
 
@@ -1323,7 +1331,8 @@
     gap: 0.75rem;
 }
 
-:root[data-nft-skin|="sample"] .cms-page-view .nebula-btn--primary {
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-btn--primary,
+:root[data-nft-skin|="sample"] .cms-page-view .nebula-btn-primary {
     display: inline-flex;
     padding: 0.75rem 1.25rem;
     border: 1px solid transparent;

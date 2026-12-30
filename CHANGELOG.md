@@ -4,6 +4,10 @@ All notable changes to the sample packages (`nebula/sample`, `nebula/sample-data
 
 ## Unreleased
 
+### Fixed
+
+* The sample theme no longer lifts the header logo's width limit. A wide logo now keeps the storefront theme's caps instead of running under the header icons on phones.
+
 ### Changed
 
 * The button styles also accept the flat class names (`nebula-btn-primary` next to `nebula-btn--primary`, and the same for the other variants). The old names keep working.

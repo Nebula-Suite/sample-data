@@ -202,7 +202,6 @@
 }
 
 :root[data-nft-skin|="sample"] .page-header a > img[fetchpriority] {
-    max-width: none;
     max-height: 2.875rem;
 }
 

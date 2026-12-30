@@ -149,13 +149,13 @@ for f in sorted(glob.glob(str(admin / 'code/Nebula/*/composer.json')) + glob.glo
     add(Path(f).parent, {c['name']: admin_version})
 
 storefront = ws / 'src/nebula-storefront'
-# Nebula-Suite/frontend pins released packages in its root path repository ("versions"). The stack
-# needs product-label-storefront ^1.4, which 1.0.0 would not satisfy. Branch pins (x.y.x-dev) stay 1.0.0.
+# Nebula-Suite/frontend names each package's version in its root path repository ("versions"), and
+# constraints on a later minor need it: 1.3.x-dev is registered as 1.3.0.
 storefront_versions = {}
 storefront_root = storefront / 'composer.json'
 if storefront_root.is_file():
     for repo in json.loads(storefront_root.read_text()).get('repositories', []):
-        storefront_versions.update({n: v for n, v in repo.get('options', {}).get('versions', {}).items() if not v.endswith('-dev')})
+        storefront_versions.update({n: v.replace('.x-dev', '.0') for n, v in repo.get('options', {}).get('versions', {}).items()})
 for f in sorted(glob.glob(str(storefront / 'packages/*/composer.json')) + glob.glob(str(storefront / 'src/*/composer.json'))):
     name = json.loads(Path(f).read_text())['name']
     add(Path(f).parent, {name: storefront_versions.get(name, '1.0.0')})

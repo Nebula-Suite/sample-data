@@ -1576,10 +1576,16 @@
     padding: 0;
 }
 
+/* Only a fallback for shops whose card styles set no fill. Unlayered, it would beat the colours chosen on a tile, row or column. */
+@layer base {
+    :root[data-nft-skin|="sample"] .cms-page-view .nebula-card--boxed {
+        background-color: var(--color-surface);
+    }
+}
+
 :root[data-nft-skin|="sample"] .cms-page-view .nebula-card--boxed {
     border: 1px solid var(--color-border);
     border-radius: var(--radius-control);
-    background: var(--color-surface);
 }
 
 :root[data-nft-skin|="sample"] .cms-page-view .nebula-card-body {
@@ -1592,7 +1598,8 @@
 
 :root[data-nft-skin|="sample"] .cms-page-view .nebula-card:not(.construction-project) .nebula-card-eyebrow {
     margin: 0 0 1rem;
-    color: var(--color-muted);
+    color: var(--nebula-card-eyebrow-color, var(--color-muted));
+    opacity: var(--nebula-card-eyebrow-opacity, 1);
     font-family: var(--font-accent);
     font-size: var(--eyebrow-size);
     letter-spacing: var(--eyebrow-letter-spacing);

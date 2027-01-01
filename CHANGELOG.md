@@ -6,6 +6,7 @@ All notable changes to the sample packages (`nebula/sample`, `nebula/sample-data
 
 ### Fixed
 
+* Boxed tiles in the sample theme show the colour chosen on the tile, row or column. The theme painted them white again, which left light text on a white tile. The small label above the title follows the chosen colour too and is no longer faded.
 * The sample theme no longer lifts the header logo's width limit. A wide logo now keeps the storefront theme's caps instead of running under the header icons on phones.
 
 ### Changed

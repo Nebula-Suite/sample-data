@@ -1,3 +1,6 @@
+/* This sheet can load before every other one that names the layers, and the first name seen sets the order. */
+@layer properties, theme, base, nft-prose, components, utilities;
+
 /* Linked on every skin; a face downloads only when the construction skin's declared fonts name it. */
 @font-face {
     font-family: "IBM Plex Sans";
